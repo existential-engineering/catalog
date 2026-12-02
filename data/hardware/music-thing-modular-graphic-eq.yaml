@@ -1,0 +1,59 @@
+id: If_NBOrN8o0vgCfpMrrmr
+name: Graphic EQ
+manufacturer: music-thing-modular
+primaryCategory: equalizer
+categories:
+  - modular
+  - analog
+capabilities:
+  - equalization
+url: https://musicthing.co.uk/Graphic-EQ/
+description: Graphic EQ is a compact, clean, seven band Eurorack graphic equaliser
+details: |-
+  Graphic EQ is a simple, compact seven band graphic equaliser for Eurorack. It was inspired by the Boss GE-7 pedal, but uses low-noise circuitry and covers a much broader frequency range. The starting point was a post by rhizomatik on ModWiggler that suggested building an EQ around the Boss pedal design. On the panel, the faders boost when pushed up and to the left and cut when pushed down and to the right; the designer notes that 'up and right' might have felt more logical, but that realisation came too late to change.
+
+  Noise is the main problem with the original Boss GE-7. A seven band equaliser needs at least nine op-amps, and in 1981 op-amps drew a fair amount of power, so to run the pedal from a 9V battery its designers used TL022 chips that drew only 10mA in total but had poor noise specifications. Cutting frequencies worked fine on that circuit, while boosting high frequencies added a lot of hiss. This module is much quieter: it uses NE5532 op-amps and follows a design from Douglas Self's 'Small Signal Audio Design'. The 5532 is not a boutique audiophile chip, but it is clean and suits this context well.
+
+  The five NE5532s draw 7.8mA each, 39mA from the chips in total, which generates a little warmth that can sometimes be felt on the panel. With seven LEDs, total current draw is around 77mA. The LEDs sit in sockets in the sliders, so they can be pulled out or replaced to reduce draw or change the look, and substituting TL072s for the 5532s brings the draw down to about 14mA.
+
+  The default EQ range is a general hi-fi spread, with some bass shaping and a wide 16kHz boost to add 'air'. The range can be modified by changing a few resistors and capacitors, which the page describes as fiddly work because frequency, gain range and Q are all interdependent. The board provides three spaces for tuning capacitors on each channel so values can be combined and experimented with, and many of those positions are left empty in the default build. The page also lists band frequencies gathered while researching the module, from the Boss GE-7, Douglas Self's book, the API 560, Make Noise FxD, Verbos Bark Filter, Buchla 296, Serge Resonant EQ and Moog 914 Filter Bank.
+
+  Patching the output back into the input makes the module feed back and oscillate at its centre frequencies, which also reveals how closely the fitted components match the calculated values; inverting or boosting the signal in the feedback loop changes the result. The page notes that the pre-built kit is a dense board, so its assembly instructions should be followed carefully around the small components.
+io:
+  - key: X3eTef6k
+    name: Audio Input
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: l8dAnIG9
+    name: Audio Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: IxPRCZfS
+    name: Eurorack Power Header (16-pin)
+    signalFlow: input
+    category: power
+    type: power
+    connection: idc
+    maxConnections: 1
+    position: Bottom
+links:
+  - url: https://github.com/TomWhitwell/Graphic/
+    type: resource
+    title: Graphic EQ project repository
+videos:
+  - provider: youtube
+    videoId: UOzfUe6o-qc
+  - provider: youtube
+    videoId: lcR8zWEXC9I
+  - provider: youtube
+    videoId: GfTwtb2YZt0
+  - provider: youtube
+    videoId: W9cRXlotMQ0

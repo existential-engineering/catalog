@@ -1,0 +1,48 @@
+id: tXxBe5xsyaamA8ZL8PzQT
+name: Volts
+manufacturer: music-thing-modular
+primaryCategory: utility
+categories:
+  - modular
+  - expander
+url: https://musicthing.co.uk/Turing-Volts-Expander/
+description: steerable CV output with five pots
+details: |-
+  Volts is a simple, low parts count, low current expander for the Music Thing Modular Turing Machine random sequencer, in 4 HP. It connects around the back with a 16-way ribbon cable and works with any Turing Machine, either a Mk2 or a Mk1 fitted with the backpack.
+
+  The module behaves as a variable 5-bit digital-to-analogue converter. It takes five bits from the Turing Machine GATES expansion port, runs them through five potentiometers and gives one summed voltage output. Tweaking the five potentiometers sets up another voltage output from the Turing Machine, which can be a different melodic sequence, related to but different from the main output.
+
+  Multiple Volts expanders can be daisychained from one Turing sequencer to give melodically different outputs that are all related to, and change with, the main Turing sequence. A fully operational Turing Machine with Pulses and Volts can also be tried out in the free VCV Rack software.
+
+  Volts is a very straightforward through-hole DIY build and is described as a good project for a first build. The page points builders who get stuck to the Volts GitHub issue list or the main Turing Machine issue list, noting that very few people have had difficulty with the module. Volts is a shrunken version of the original Voltages expander, and was designed in one day while on holiday in Cornwall.
+io:
+  - key: 0SulLfWb
+    name: CV Output
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: Y6du9X7i
+    name: Turing Machine Expansion Header (16-way ribbon)
+    signalFlow: input
+    category: power
+    type: power
+    connection: idc
+    maxConnections: 1
+    position: Bottom
+links:
+  - url: https://github.com/TomWhitwell/Volts
+    type: resource
+    title: Volts GitHub repository
+videos:
+  - provider: youtube
+    videoId: -Q6dXbtNh0Q
+    title: Mylar Melodies Ten Years of Turing
+  - provider: youtube
+    videoId: Le26BIqB8Y8
+    title: DivKid explains the Turing Machine & expanders
+  - provider: youtube
+    videoId: WT1mrKtJPiA
+    title: Mega Turing workout from Mylar Melodies

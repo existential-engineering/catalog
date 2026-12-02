@@ -1,0 +1,138 @@
+id: qSCKrtb21NZPeKhD4t3Mf
+name: Startup
+manufacturer: music-thing-modular
+primaryCategory: mixer
+categories:
+  - modular
+  - headphone-amp
+  - utility
+  - stereo
+url: https://musicthing.co.uk/Startup/
+description: Startup is a headphone amp, mixer & clock in 4hp, perfect for a
+  small Eurorack case
+details: |-
+  Startup is designed as the output module for a small Eurorack case, and it does three things in a 4 HP panel. It is a five channel output mixer with a spare channel for stereo signals such as a Korg Volca or a phone, a clean low noise headphone amp with two outputs, and a tap tempo clock whose second channel gives divided or multiplied clocks.
+
+  The mixer is unusual in having no knobs: relative volumes are set by patching. The top row of inputs is loudest, the second row is quieter, and the single mono input on the third row is quieter still, which allows a raw oscillator square wave to sit alongside a quieter sounding sine wave or the complex output of a Radio Music module. A signal patched into a right hand input is mono, placed in the centre of the stereo image, while patching anything into the left hand input splits the signal into stereo, closer to a 10 o'clock and 2 o'clock spread than a hard left and right split. Mixing by patching is a different discipline from mixing by turning knobs, so the balance is found with other techniques: opening or closing a filter, tweaking resonance, lengthening or shortening an envelope, choosing a different waveform, changing octave range, or adding and removing reverb. One stated inspiration is an interview with the Scottish folk band Aberfeldy about recording an album acoustically with a single microphone, where the band mixed by moving around the room.
+
+  The headphone amp is a powerful, low noise amplifier based on the well known Cmoy circuit, with the advantage of running on plus and minus 12V rather than a 9V battery. It should drive any headphones with ease and can also be used as a line out. Both outputs share one amp, so some volume drop or other oddness is expected when two pairs of headphones are connected, and the page warns that volume levels need care because modular synths can produce unpredictable signals.
+
+  The clock takes a little getting used to, and the PDF quick start manual is recommended as the starting point. Tapping the left hand button twice sets a tempo, with the Mode light indicating whether tap tempo is listening. The fastest rate is as fast as the user can tap and the slowest is one pulse every three seconds. The Diviply output produces a clock related to the main tap clock: tapping the right hand button selects a faster division or multiplication and holding it selects a slower clock, with the Mode light blinking when the division changes. The divider has two modes, even ratios of 2, 4, 8 and 16 when the mode light is off and odd ratios of 1, 3 and 6 when it is on, switched by holding Tap. In place of the longest odd divisions sit four phase modes, where the Diviply output lags behind the Tap output and catches up every 8, 16, 48 or 96 pulses, so Diviply sends seven pulses in the time Tap sends eight.
+
+  Startup is supplied as a pre-populated PCB with surface mount components already fitted, together with a kit of thru-hole parts. It is a dense board with a large number of sockets but a satisfying and quick build. It is described as not ideal for a first build, although first time solderers have successfully built the module at workshops.
+specs: |-
+  - Width: 4 HP
+  - Format: Eurorack module
+  - Power: plus and minus 12V from the Eurorack bus
+  - Mixer: 5 channel output mixer with a spare channel for stereo signals
+  - Mixer level set by patch position: top row loudest, second row quieter, third row mono input quietest
+  - Stereo imaging: right hand input is mono and centred, left hand input splits the signal into a roughly 10 o'clock and 2 o'clock spread
+  - Headphone amp: Cmoy-based low noise amplifier, two outputs sharing one amp, usable as a line out
+  - Clock: tap tempo set with two taps, fastest rate as fast as the user can tap, slowest one pulse every three seconds
+  - Diviply divisions: even mode ratios of 2, 4, 8 and 16; odd mode ratios of 1, 3 and 6, switched by holding Tap
+  - Phase modes: four modes where Diviply catches up with Tap every 8, 16, 48 or 96 pulses
+  - Controls: Tap button, Diviply button, Mode indicator light
+  - Build: pre-populated surface mount PCB supplied with a kit of thru-hole parts
+  - Documentation: PDF quick start manual
+io:
+  - key: dq4nsG3w
+    name: Mixer Input 1 (Top Row, Left)
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: m0Dws90V
+    name: Mixer Input 2 (Top Row, Right)
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: vEZhy8jz
+    name: Mixer Input 3 (Second Row, Left)
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: mqUmaciw
+    name: Mixer Input 4 (Second Row, Right)
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: PtbREtC8
+    name: Mixer Input 5 (Third Row, Mono)
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: VDKlJPUl
+    name: Stereo Input (Spare Channel)
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: j7xerZWC
+    name: Headphone Output 1
+    signalFlow: output
+    category: audio
+    type: headphone
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: MqdQsrZZ
+    name: Headphone Output 2
+    signalFlow: output
+    category: audio
+    type: headphone
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: WU78xNrD
+    name: Tap Clock Output
+    signalFlow: output
+    category: audio
+    type: clock
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: RrRMD0ZL
+    name: Diviply Clock Output
+    signalFlow: output
+    category: audio
+    type: clock
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: 1ujdEkP8
+    name: Eurorack Power Header (16-pin)
+    signalFlow: input
+    category: power
+    type: power
+    connection: idc
+    maxConnections: 1
+    position: Bottom
+links:
+  - url: https://github.com/tomwhitwell
+    type: resource
+    title: Tom Whitwell on GitHub
+videos:
+  - provider: youtube
+    videoId: gIzSZH6oqeM
+  - provider: youtube
+    videoId: UX0aK-eW-f0
+  - provider: youtube
+    videoId: sXLgyEtYVaE
+  - provider: youtube
+    videoId: WWrpz-62uUw

@@ -1,0 +1,73 @@
+id: eb-QuambZy1nYEOzez0dT
+name: Simple EQ
+manufacturer: music-thing-modular
+primaryCategory: equalizer
+categories:
+  - modular
+  - analog
+capabilities:
+  - equalization
+url: https://musicthing.co.uk/Simple-EQ/
+description: "Simple EQ is a bit like a Seventies stereo. Two channels: One with
+  bass & treble, one with tilt"
+details: |-
+  Simple EQ is a two-channel Eurorack tone control module in the style of the controls found on an old hifi. The top channel carries Baxandall bass and treble controls. The bottom channel carries a tilt control of the kind fitted to Quad 44 hi-fi amplifiers in the 1970s: turned to the right it gently boosts signals above 1kHz while cutting below, and turned to the left it gently boosts below 1kHz while cutting above.
+
+  Like the Graphic EQ, the module is built around NE5532 op-amps and follows a design from Douglas Self's 'Small Signal Audio Design'. The result is a clean, simple circuit with very little noise.
+
+  The circuit is arranged so that a full-range sine wave of 10V point to point, pushed through at a frequency that is being boosted, will clip. Away from that there is a reasonable amount of headroom and a large amount of boost available, which gives the module just enough range to push sounds into distortion and makes it work well inside a feedback loop.
+
+  Construction uses a handful of relatively large 1206 capacitors and resistors, which makes it a good first project for learning SMD soldering, and it ships with a detailed build guide from Thonk. An illustrated build guide and demo by Mesomesona in Tokyo is also available. The build is fairly simple, and the suggested route for help is the project's GitHub issue list, including closed issues as well as open ones.
+specs: |-
+  - Op-amps: NE5532
+  - Circuit design: based on a design in Douglas Self's 'Small Signal Audio Design'
+  - Channels: 2 (top channel Baxandall bass and treble, bottom channel tilt)
+  - Tilt control: pivot at 1kHz, boosts above while cutting below when turned right, boosts below while cutting above when turned left
+  - Headroom: a full-range 10V point-to-point sine wave clips at a boosted frequency, with reasonable headroom otherwise
+  - Construction: SMD, 1206 capacitors and resistors
+  - Build documentation: detailed build guide from Thonk
+io:
+  - key: N4sjHJz8
+    name: Baxandall Channel Input
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: U60yzIWj
+    name: Baxandall Channel Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: UsbJyrbH
+    name: Tilt Channel Input
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: Btpq8mlQ
+    name: Tilt Channel Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: aNEXrtYE
+    name: Eurorack Power Header (16-pin)
+    signalFlow: input
+    category: power
+    type: power
+    connection: idc
+    maxConnections: 1
+    position: Bottom
+links:
+  - url: https://github.com/TomWhitwell/SimpleEQ
+    type: resource
+    title: Simple EQ on GitHub (source and issue list)

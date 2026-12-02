@@ -1,0 +1,111 @@
+id: 3Tkp0-1vamGGS1d1XoVlG
+name: Control
+manufacturer: music-thing-modular
+primaryCategory: utility
+categories:
+  - modular
+url: https://musicthing.co.uk/Control/
+description: Control is four big finger-friendly knobs for precise & playable tweaking
+details: |-
+  Control is a Eurorack module built on the observation that many modular synthesizers are missing controls big enough to be fun to use. It is an absurdly simple design: four big knobs that output voltages. Connecting those voltages to a module gives high-precision, intuitive control, and connecting them to several modules at once gives interesting, repeatable confusion. The thinking behind it is set out in a longer piece on human-sized musical interfaces, which touches on NASA guidelines, the cult of vintage test equipment and DJs suffering from hot knobs.
+
+  The voltage on each channel can be 0 to 5V (switch in the middle), 0 to 10V (up), or -5V to +5V (down). The first two channels, the top two knobs, also work as attenuators when something is plugged into the leftmost sockets. An attenuating channel should be kept in the 0 to 5V range, since the other ranges introduce gain or offset, which may or may not be wanted.
+
+  Two extra outputs sit alongside the four channels. Change outputs just the changes as they happen, so a knob turned quickly to the right produces a little burst of positive voltage, and four knobs turned quickly anti-clockwise produce a chunky pulse of negative voltage. Patching Change into an input creates a primitive clock. Diff is a difference rectifier inspired by NonlinearCircuits, with a slightly different circuit: it compares the difference between channels 1 and 2, and between 3 and 4, then outputs the difference between those two differences. The aim is a bumpy, unpredictable voltage between 0 and 10V that is not random but not easily predictable either.
+
+  Each knob has its own bi-colour LED giving visual feedback on how much voltage is being output, and there are LED indicators for the Change and Diff outputs as well. The circuit is not designed to be super precise. It works best patched into a bunch of points in a complex patch, so the player can sit back, listen, and make small or big movements with the knobs.
+
+  The pots are a bit special: high quality TT Electronics P260T units, as used in SynthTech modules and many 5U synths, with steel shafts bolted to the front panel. The build is relatively simple, because all PCB components are pre-soldered SMD, leaving mainly LEDs, pots and a slightly fiddly mechanical process, and build videos cover the assembly.
+io:
+  - key: 7C4STfVU
+    name: Channel 1 Input (Attenuator)
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: fYhdl4Kq
+    name: Channel 2 Input (Attenuator)
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: af8BS547
+    name: Channel 1 Output
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: f2pcKdmJ
+    name: Channel 2 Output
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: HbFS88rv
+    name: Channel 3 Output
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: SdC2fCgu
+    name: Channel 4 Output
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: abhg8oAj
+    name: Change Output
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: GnEh8PGf
+    name: Diff Output
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: JYeR8g6R
+    name: Eurorack Power Header (16-pin)
+    signalFlow: input
+    category: power
+    type: power
+    connection: idc
+    maxConnections: 1
+    position: Bottom
+links:
+  - url: https://nonlinearcircuits.blogspot.com/2012/11/neuron-difference-rectifier-pcbs.html
+    type: resource
+    title: NonlinearCircuits difference rectifier (Diff circuit inspiration)
+  - url: https://github.com/tomwhitwell
+    type: resource
+    title: Tom Whitwell on GitHub
+videos:
+  - provider: youtube
+    videoId: DF2raEQU9Zg
+    title: Hainbach using Control in his Small Wall of Test Equipment
+  - provider: youtube
+    videoId: uJXkvtaTrFw
+    title: Build video from Synth DIY Guy
+  - provider: youtube
+    videoId: qls51A1kAvI
+    title: Detailed build video by the designer
+  - provider: youtube
+    videoId: vRWVPjUEyNo
+    title: Marcus Fischer playing a prototype Control

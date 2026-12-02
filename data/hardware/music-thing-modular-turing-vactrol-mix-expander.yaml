@@ -1,0 +1,117 @@
+id: T_01VNBft-H3PFiCR6DAW
+name: Vactrol Mix
+manufacturer: music-thing-modular
+primaryCategory: mixer
+categories:
+  - modular
+  - expander
+  - discontinued
+url: https://musicthing.co.uk/Turing-Vactrol-Mix-Expander/
+description: random looping mix sequencer
+details: |-
+  The Vactrol Mix is a 4 in, 2 out vactrol matrix mixer that acts as an expander for the Music Thing Modular Turing Machine. It connects to the host module around the back with a 16-pin ribbon cable, and the Turing Machine drives its routing rather than any sequencing control of its own.
+
+  Four inputs take audio or CV sources, and the four knobs set the level for each one. Next to each knob sits a pair of LEDs that shows where that channel is going: when the left LED is lit the signal goes to the left output, and when the right one is lit it goes to the right output. Both outputs are doubled (multed) so that feedback loops are easier to patch.
+
+  The mixing elements are vactrols, electro-optical parts that shine a light onto a light-dependent resistor. Modern vactrols pair an LED with a cadmium LDR sealed together in a small black plastic box, and because the LDR reacts relatively slowly the signals cut together smoothly with no clicks or pops. The page traces their history from the optical soundtracks of the first sound films in the 1920s through studio compressors, the tremolo in Fender guitar amps and many of Don Buchla's 1970s synth designs.
+
+  Feedback is where the module becomes most interesting. Sending the bottom left and right outputs to an output mixer and the top left and right outputs to spring reverbs or delays, then patching those returns back into input channels, yields snippets of feedback, and the main clock speed has a large effect because feedback takes a while to build up. The Vactrol Mix is DC coupled as well, so it can rhythmically cut up DC sources, mix LFOs at different speeds with audio-rate oscillators, or frequency modulate a pair of oscillators from the two outputs.
+
+  The design was inspired by Grant Richter's Cadavre Exquis voltage controlled mixer, which took its name from Andre Breton's surrealist game Exquisite Corpse, and the same Richter mixer inspired the RxMx module by Make Noise. The Vactrol Mix is a very straightforward through-hole DIY build, with the project's GitHub issue list (closed issues included) suggested as the first place to look when a build goes wrong. It is no longer available for sale, because RoHS regulations in the UK and EU cover the cadmium that vactrols contain.
+specs: |-
+  - - Format: Eurorack expander module for the Music Thing Modular Turing Machine
+  - - Host connection: 16-pin ribbon cable to the Turing Machine, around the back of the panel
+  - - Matrix: 4 inputs, 2 outputs, vactrol-based (LED plus cadmium light-dependent resistor)
+  - - Inputs: 4 for audio or CV sources, each with a level knob
+  - - Outputs: left and right, each doubled (multed) for patching feedback loops
+  - - Indicators: a pair of LEDs per channel showing left or right routing, controlled by the Turing Machine
+  - - Signal path: DC coupled, so CV and audio-rate sources can both be mixed and cut
+  - - Build: through-hole DIY
+  - - Availability: no longer sold, as RoHS regulations in the UK and EU cover the cadmium in vactrols
+io:
+  - key: NaUopSkA
+    name: Input 1
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: rEFUAoHJ
+    name: Input 2
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: XVlCohB6
+    name: Input 3
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: WY0GJg22
+    name: Input 4
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: wBM7M8mS
+    name: Left Output (Top)
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: CJUGAVbk
+    name: Right Output (Top)
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: 7qp7Fnay
+    name: Left Output (Bottom)
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: i1s3zdgM
+    name: Right Output (Bottom)
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: VOhI4VDf
+    name: Turing Machine Expander Header (16-pin)
+    signalFlow: input
+    category: power
+    type: power
+    connection: idc
+    maxConnections: 1
+    position: Top
+links:
+  - url: https://github.com/TomWhitwell/TuringMixExpander
+    type: resource
+    title: TuringMixExpander on GitHub
+videos:
+  - provider: youtube
+    videoId: -Q6dXbtNh0Q
+    title: Mylar Melodies Ten Years of Turing
+  - provider: youtube
+    videoId: Le26BIqB8Y8
+    title: DivKid explains the Turing Machine & expanders
+  - provider: youtube
+    videoId: WT1mrKtJPiA
+    title: Mega Turing workout from Mylar Melodies

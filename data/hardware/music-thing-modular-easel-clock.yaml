@@ -1,0 +1,47 @@
+id: DlogTWfsvUeR2OJGByFs-
+name: Easel Clock
+manufacturer: music-thing-modular
+primaryCategory: utility
+categories:
+  - analog
+url: https://musicthing.co.uk/Easel-Clock/
+description: gets clocks in and out of a Buchla Music Easel
+details: |-
+  Easel Clock is a compact, ready-assembled expansion card that gets clock signals in and out of the Buchla Music Easel. It takes a clock input, scales the pulse correctly, and lets that pulse be sent on to drive the sequencer, random clock, envelope generator or pulser. There is no MIDI involved anywhere on the card, only pure analog pulses.
+
+  The clock arriving at the input can come from a wide range of external gear. Sources named on the product page include a Korg Volca, a Roland Boutique, a Teenage Engineering Pocket Operator, a Eurorack synth or a vintage drum machine.
+
+  At the same time the card takes the Pulser clock, scales it to a safe +5V level, and outputs it through a 3.5mm socket so it can drive other devices such as Volcas, Boutiques or Pocket Operators. The In/Out switches have no effect on that clock output.
+
+  The clock input arrives at the 3.5mm input socket on the left, and the In/Out switches select where that clock is sent around the Easel: In means connected, Out means not connected. The switches themselves are high quality Grayhill parts. The product page notes that this switch labelling is not completely clear.
+
+  Because of the internal normalisation on the Music Easel, the behaviour is not always intuitive. For example, sending the external clock to the Pulser while the Sequencer is driven by the Pulser means the Sequence switch on the expander will not do anything. As with any Easel expander, the card only works when the Easel's Control switch is set to remote, prog board or both.
+specs: |-
+  - Format: Buchla Music Easel expansion card (ready assembled)
+  - Clock input: 3.5mm socket on the left, pulse scaled for the Easel
+  - Clock output: Pulser clock scaled to a safe +5V level on a 3.5mm socket
+  - Signal type: analog pulses only, no MIDI
+  - Controls: Grayhill In/Out switches routing the input clock to the sequencer, random clock, envelope generator or pulser
+  - Requirement: Easel Control switch must be set to remote, prog board or both
+  - Note: the In/Out switches do not affect the clock output
+  - Documentation: a schematic is published for the card
+io:
+  - key: 7xYQOOzS
+    name: Clock Input
+    signalFlow: input
+    category: audio
+    type: clock
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Left
+  - key: oDBEg7nc
+    name: Clock Output
+    signalFlow: output
+    category: audio
+    type: clock
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Right
+videos:
+  - provider: youtube
+    videoId: oQ4YxzqBHhQ

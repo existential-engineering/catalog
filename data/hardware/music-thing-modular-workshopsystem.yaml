@@ -1,0 +1,567 @@
+id: W0VQWjPNTDIeedy6bjJUy
+name: Workshop System
+manufacturer: music-thing-modular
+primaryCategory: synthesizer
+categories:
+  - modular
+  - analog
+  - hybrid
+  - filter
+  - ring-modulator
+  - mixer
+  - sequencer
+capabilities:
+  - subtractive-synthesis
+  - filter
+  - ring-modulation
+  - sequencing
+  - reverb
+url: https://musicthing.co.uk/workshopsystem/
+description: Workshop System is a complete DIY modular synth that’s smaller than
+  a hardback book
+details: |-
+  The Workshop System is an analogue modular synth and a powerful audio computer, described by its maker as a complete DIY modular synth smaller than a hardback book. It was designed for the Dyski Sound Maps Residency in April 2024, and it comes with its own case, from which the modules can also be removed.
+
+  The design brief was to be useful and open: a genre-neutral toolkit, a little box of ways to make and manipulate music and sound, and a patchable, hackable, code-able modular synth that can be used in many different ways. It is also meant to work with equipment the player already owns, so a phone, a drum machine, a laptop, guitar pedals or a microphone can all be plugged in.
+
+  Fourteen modules sit on the panel. Two SineSquare oscillators are simple vintage-style oscillators made of 1970s tech, and two Humpback filters are similarly vintage-style filters designed by Philip Goulding of God's Box. Two Slopes modules work as attack and decay envelopes, LFOs and portamento generators. Ring Mod is a ring modulator connected to the two sines that also works as a simple VCA, and 4 Voltages is a minimum viable keyboard with four voltage outputs, one knob and four pushbuttons.
+
+  Computer is a multi-function module with knobs, a switch and audio, CV and pulse ins and outs, driven by tiny program cards that are completely hackable. The system ships with at least four cards, including a USB MIDI card, a Turing Machine sequencer, a Reverb card and a blank card, and a card is loaded by inserting it and tapping a small button. computer.musicthing.co.uk is described as a fast expanding collection of free program cards to download, and anyone who writes code can make, share or sell their own.
+
+  The remaining modules handle interfacing and output. Stereo In takes a 3.5mm stereo input and boosts it to modular level, Stompbox is an interface for guitar pedals with blend and feedback controls, and Amplifier combines a piezo contact mic behind the panel with the transistor-based input circuit from a MiniMoog, in other words a Mikrophonie and a Mini Drive. Mix is a simple output mixer with two stereo channels, two mono channels and a powerful headphone amp or line out, while the PSU behind the panel runs from USB-C PD power or professional 15 to 25V barrel connectors, including battery powerbanks and laptop adaptors.
+specs: |-
+  - Modules: 14
+  - Width: 42 HP (when the back panel PSU is removed and the modules are mounted in a Eurorack case)
+  - Current draw: around 250mA
+  - Power: USB-C supply capable of 15 Volts (USB-C PD), or professional 15-25V barrel connector
+  - Power source: works from battery powerbanks and laptop adaptors
+  - Case: included; modules can be removed from the case
+  - Pedal power: 9V power outlet for guitar pedals below the Stompbox module
+  - Program cards: at least four supplied (USB MIDI, Turing Machine sequencer, Reverb, blank); hundreds of free programs can be written onto blank cards
+  - Assembly: DIY build takes 3-4 hours with a real-time build guide video; pre-assembled kits also available
+  - Patch cables: required, the system makes no sound at all before being patched
+  - Normalisation: the two oscillators cross-modulate and are patched to the Ring Mod, and the top filter High/Band Pass flows into the bottom filter input
+io:
+  - key: 8UrkWa7A
+    name: Computer CV/Audio Input 1
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: VUAQDS77
+    name: Computer CV/Audio Input 2
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: GUD0tAIk
+    name: Computer CV/Audio Output 1
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: y9euMJJs
+    name: Computer CV/Audio Output 2
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: ZBLXfieE
+    name: Computer CV Input 1
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: pitZYY9C
+    name: Computer CV Input 2
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: XJChYoo7
+    name: Computer CV Output 1
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: blqfDqxD
+    name: Computer CV Output 2
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: hixyUMbL
+    name: Computer Pulse Input 1
+    signalFlow: input
+    category: audio
+    type: clock
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: 9R2KDqSi
+    name: Computer Pulse Input 2
+    signalFlow: input
+    category: audio
+    type: clock
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: 2evFU8fL
+    name: Computer Pulse Output 1
+    signalFlow: output
+    category: audio
+    type: clock
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: mNrfYmfx
+    name: Computer Pulse Output 2
+    signalFlow: output
+    category: audio
+    type: clock
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: mPAMiEv3
+    name: Computer USB-C Data Port
+    signalFlow: bidirectional
+    category: digital
+    type: usb
+    connection: usb-c
+    maxConnections: 1
+    position: Bottom
+  - key: uTtLWAt8
+    name: Computer Program Card Slot
+    signalFlow: bidirectional
+    category: digital
+    type: proprietary
+    connection: card-slot
+    maxConnections: 1
+    position: Top
+  - key: X8Tux3jX
+    name: Top Oscillator Pitch Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: G1VmpfFu
+    name: Top Oscillator FM Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: Ukb0tH30
+    name: Top Oscillator Square Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: QvNQq1YU
+    name: Top Oscillator Sine Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: GQq7aSpF
+    name: Bottom Oscillator Pitch Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: qMCjrJXB
+    name: Bottom Oscillator FM Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: 1tXQsv2z
+    name: Bottom Oscillator Square Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: bPUfbzcx
+    name: Bottom Oscillator Sine Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: 8lHu4O0u
+    name: Stereo In Input (3.5mm stereo)
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: HHxossxK
+    name: Stereo In Output 1
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: NVMNVVqg
+    name: Stereo In Output 2
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: Uq0m9GSz
+    name: Ring Mod Input 1
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: zFKFVlLV
+    name: Ring Mod Input 2
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: fSXY3lCX
+    name: Ring Mod Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: orJ6iw3K
+    name: Stompbox Input
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: zHQajiIo
+    name: Stompbox Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: pzai4T9N
+    name: Stompbox Pedal Send
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: W7ARwGmN
+    name: Stompbox Pedal Return
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: VJIwD0Oy
+    name: Stompbox 9V Pedal Power Outlet
+    signalFlow: output
+    category: power
+    type: power
+    connection: barrel
+    maxConnections: 1
+    position: Bottom
+  - key: d8wagLNk
+    name: Amplifier Instrument Input
+    signalFlow: input
+    category: audio
+    type: instrument
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: m8ER5I3z
+    name: Amplifier Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: iNzYO3Ui
+    name: 4 Voltages Output 1
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: TnusJlSw
+    name: 4 Voltages Output 2
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: F7tLn8Pm
+    name: 4 Voltages Output 3
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: Pvt6zygg
+    name: 4 Voltages Output 4
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: 1zkAxenl
+    name: Top Filter Input
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: s9TQiRWf
+    name: Top Filter FM Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: PLXVnqWh
+    name: Top Filter Low Pass Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: ayMjBS6Y
+    name: Top Filter Band Pass / High Pass Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: mzqIkaAP
+    name: Bottom Filter Input
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: kdz48evu
+    name: Bottom Filter FM Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: jUGO7k0h
+    name: Bottom Filter Low Pass Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: 616iDXNg
+    name: Bottom Filter Band Pass / High Pass Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: 5BDComiV
+    name: Top Slope Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: Gd8QsFUW
+    name: Top Slope Output
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: wbLMk2Jc
+    name: Top Slope CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: cdXXKR0Z
+    name: Bottom Slope Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: HhP8J7Et
+    name: Bottom Slope Output
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: BjLKiUd1
+    name: Bottom Slope CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: WWWxxbYs
+    name: Mix Input 1
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: 3aDKbSXT
+    name: Mix Input 2
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: pc4cX7UR
+    name: Mix Input 3
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: JblDiFaQ
+    name: Mix Input 4
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: XUIQWFC3
+    name: Mix Left Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: a13MISxi
+    name: Mix Right Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: qsUHlY0G
+    name: Mix Headphone Output 1
+    signalFlow: output
+    category: audio
+    type: headphone
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: byC7THbF
+    name: Mix Headphone Output 2
+    signalFlow: output
+    category: audio
+    type: headphone
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: L8EUckky
+    name: PSU USB-C Power Input (USB-C PD)
+    signalFlow: input
+    category: power
+    type: power
+    connection: usb-c
+    maxConnections: 1
+    position: Right
+  - key: GdqaqH58
+    name: PSU DC Power Input (15-25V)
+    signalFlow: input
+    category: power
+    type: power
+    connection: barrel
+    maxConnections: 1
+    position: Right
+links:
+  - url: https://github.com/tomwhitwell
+    type: resource
+    title: Tom Whitwell on GitHub
+  - url: https://workshopsystem.substack.com/
+    type: resource
+    title: Workshop System newsletter
+  - url: https://www.soundonsound.com/reviews/music-thing-modular-workshop-system
+    type: resource
+    title: Sound On Sound review
+  - url: https://cdm.link/diy-world-of-music-thing-workshop-system/
+    type: resource
+    title: "CDM: The DIY world of Music Thing Workshop System"
+  - url: https://vincentmaurer.de/patch-notes/
+    type: resource
+    title: Patch Notes
+videos:
+  - provider: youtube
+    videoId: ABbWmZOtmig

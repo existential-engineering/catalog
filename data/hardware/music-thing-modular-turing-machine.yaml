@@ -1,0 +1,83 @@
+id: SksixOC6uEFk5uO1lS9Vg
+name: Turing Machine
+manufacturer: music-thing-modular
+primaryCategory: sequencer
+categories:
+  - modular
+capabilities:
+  - sequencing
+url: https://musicthing.co.uk/Turing-Machine/
+description: Turing Machine is a very popular DIY random sequencer. It uses
+  logic chips to spit out basslines and melodies
+details: |-
+  The Turing Machine is a binary sequencer built around a 16 bit memory circuit called a shift register. It produces clocked, stepped, randomly changing control voltages, which in musical terms means melodies, basslines and sequences. It is a sequencer that can be steered in one direction or another rather than programmed precisely: specific tunes cannot be entered, sequences cannot be saved, and a sequence that has changed cannot be recovered.
+
+  Unlike many random voltage generators, its sequences can be locked into loops that repeat according to the length control. Looping is set by the big knob. At noon the sequences are random; at 5 o'clock it locks into a repeating sequence; at 7 o'clock it double locks into a repeating sequence twice as long as the length setting; and at 3 o'clock or 9 o'clock it slips, looping but occasionally changing notes.
+
+  Expanders connect to the back of the module and take the sequence from the main module to use it in different ways. Volts adds an extra voltage output with the sequence set by five pots. Pulses turns the sequence into beats across eleven rhythmic pulse-train outputs. Voltages adds two CV outputs controlled by eight faders. Vactrol Mix is a sequencer controlled matrix mixer, suited to rhythmically cutting up audio, stereo panning and feedback loops.
+
+  Electronically the circuit draws on the long history of shift register pseudorandom synth circuits, including the Triadex Muse, the Buchla 266 Source of Uncertainty and Grant Richter's Noisering. Musically it was inspired by 1960s and 1970s minimalist process music by composers such as Steve Reich, Terry Riley and Philip Glass. The page is explicit that this is not a Turing machine in the sense Alan Turing described: the name is only loosely relevant because the module uses a loop of data that is being changed.
+
+  It has been one of the most popular Eurorack DIY projects since June 2012, and being open source it has inspired offshoots, alternative panels and third party expanders, among them Mystic Circuits' Vert and Leaves, Grayscale Modular's Permutation and Magpie Modular's combo panels, plus software versions inside the Ornament & Crime module, Frames Parasites firmware, Reaktor Blocks, VCV Rack modules and Mutable Instruments' Marbles. The build is a fairly straightforward through-hole DIY project, but dense enough that it is not recommended as a first build.
+specs: |-
+  - - Architecture: 16 bit shift register binary sequencer
+  - - Outputs clocked, stepped, randomly changing control voltages
+  - - Loop control: large knob, random at noon, locked at 5 o'clock, double locked at 7 o'clock (twice the length setting), slipping at 3 and 9 o'clock
+  - - Length control sets the repeat length of a locked sequence
+  - - Expander connection: expanders attach to the back of the module (Volts, Pulses, Voltages, Vactrol Mix)
+  - - Format: Eurorack module (panel width not stated on the page)
+  - - Build: through-hole DIY kit, open source, dense enough that it is not recommended as a first build
+  - - A fully operational Turing Machine with Pulses and Volts is available in VCV Rack software
+io:
+  - key: BWQVBMNX
+    name: Clock Input
+    signalFlow: input
+    category: audio
+    type: clock
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: MivJeAa2
+    name: CV Output
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: U3FMgHzl
+    name: Eurorack Power Header (16-pin)
+    signalFlow: input
+    category: power
+    type: power
+    connection: idc
+    maxConnections: 1
+    position: Bottom
+links:
+  - url: https://github.com/TomWhitwell/TuringMachine
+    type: resource
+videos:
+  - provider: youtube
+    videoId: Le26BIqB8Y8
+  - provider: youtube
+    videoId: QflL8PHQ2YU
+  - provider: youtube
+    videoId: YZVyl8HkxWU
+  - provider: youtube
+    videoId: Fq_f6gdEDI8
+  - provider: youtube
+    videoId: -Q6dXbtNh0Q
+  - provider: youtube
+    videoId: va2XAdFtmeU
+  - provider: youtube
+    videoId: _FpnxbALbLE
+  - provider: youtube
+    videoId: jt8ODLYN7XE
+  - provider: youtube
+    videoId: ofH4BzNVy1s
+  - provider: youtube
+    videoId: aiX8HkX2bxg
+  - provider: youtube
+    videoId: 1d2kuwEN4iU
+  - provider: youtube
+    videoId: WT1mrKtJPiA
