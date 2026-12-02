@@ -1,0 +1,153 @@
+id: 1b0vu1NtLxe4ot_Ap2AFf
+name: ML5
+manufacturer: morningstar
+primaryCategory: routing
+categories:
+  - midi
+  - pedal
+  - utility
+url: https://www.morningstar.io/ml5
+description: Simple and elegant loop switching with 5 true bypass loops and an
+  intuitive interface.
+details: |-
+  ML5 lets non-MIDI pedals be engaged or bypassed with MIDI, so a rig gets complete control over both MIDI and non-MIDI effects. Each of the five audio loops can be included in or excluded from a MIDI preset, and loop combinations are recalled instantly with the press of a switch.
+
+  The signal path is fully analog from end to end. True bypass relays on each loop keep the tone of the connected pedals faithful whether a loop is engaged or bypassed.
+
+  Learn mode makes the setup direct: the LED switches set which loops are engaged or bypassed in each preset. Once a combination is saved it can be recalled at any time with a Program Change (PC) message, and each loop can also be toggled on or off independently with a Control Change (CC) message.
+
+  Silent Switching can be enabled per loop. When it is active, the loop's volume is muted and then smoothly increased during switching, which allows noise-free changes even when engaging or bypassing higher gain, noisier pedals.
+specs: |-
+  - Enclosure dimensions: 165 w x 60 d x 54 h (mm), 6.7 w x 2.3 d x 2.2 (in)
+  - Anodized aluminium enclosure
+  - Monochrome LCD display
+  - 5x LED loop status switches
+  - 1x Learn mode LED switch
+  - 5 analog audio loops with true bypass relays
+  - Per-loop Silent Switching (mute then smooth volume increase during switching)
+  - Preset recall by MIDI Program Change (PC); per-loop toggling by Control Change (CC)
+  - Power requirements: 9-12V DC center negative (min 200mA)
+io:
+  - key: mEfe5v7Z
+    name: MIDI In
+    signalFlow: input
+    category: midi
+    type: midi
+    connection: 5-pin din
+    maxConnections: 1
+    position: Right
+  - key: aKv4zniY
+    name: MIDI Thru
+    signalFlow: output
+    category: midi
+    type: midi
+    connection: 5-pin din
+    maxConnections: 1
+    position: Right
+  - key: 2zNxG7Zc
+    name: Audio In
+    signalFlow: input
+    category: audio
+    type: instrument
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: NsX5TobZ
+    name: Loop 1 Send
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: cJyCgBUh
+    name: Loop 1 Return
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: segFeG2O
+    name: Loop 2 Send
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: vYqHRfFh
+    name: Loop 2 Return
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: tURpdPoE
+    name: Loop 3 Send
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: LYEWGvss
+    name: Loop 3 Return
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: dSIcnLPR
+    name: Loop 4 Send
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: 2vX25OVc
+    name: Loop 4 Return
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: INQ2rmcz
+    name: Loop 5 Send
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: PLSd93Mj
+    name: Loop 5 Return
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: xiacYHYu
+    name: Audio Out
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: cLK8kN9Z
+    name: DC Power (9-12V center negative)
+    signalFlow: input
+    category: power
+    type: power
+    connection: barrel
+    maxConnections: 1
+    position: Right
+videos:
+  - provider: youtube
+    videoId: 9af1pEcpQPo

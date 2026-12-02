@@ -1,0 +1,97 @@
+id: z00JdaCnH4otasFtYm5HL
+name: MC3
+manufacturer: morningstar
+primaryCategory: midi-controller
+categories:
+  - midi
+  - pedal
+url: https://www.morningstar.io/mc3
+description: Pint sized. Fully Featured. MC3 is the perfect MIDI foot controller
+  that fits in tight spaces.
+details: |-
+  MC3 is presented as an entry into MIDI control. It is fully programmable and capable of sending up to 16 different messages per switch, with the essentials needed for MIDI controlling a rig in a compact enclosure.
+
+  Connectivity covers one 5-pin MIDI output and four 3.5mm TRS MIDI outputs, where ports 3 and 4 are Tip/Ring switchable so devices that receive MIDI on either Tip or Ring can be controlled. A single Omniport can be set to function as a MIDI output, an expression pedal input or an aux switch input, and one USB port relays MIDI to and from a computer or mobile device.
+
+  Every switch can be customized to serve whatever function is needed: recalling and scrolling through presets, toggling effects, or sending MIDI Clock, with all MIDI message types available. Action-based control lets each switch send different messages depending on the action performed, including press, release, double tap and long press.
+
+  The prose specifications state 30 banks of 6 presets each, with every bank holding 2 pages of 3 switches, which the page describes as ample space for a typical rig.
+
+  The Morningstar Editor handles programming: bank and switch preset settings can be viewed at once, changes made quickly, and switches and banks renamed. Individual banks or an entire controller can be backed up to a computer so presets and settings are retained. The page states the Editor can be tried in a demo mode.
+specs: |-
+  - Enclosure dimensions: 122 w x 72 d x 48 h (mm) / 4.8 w x 2.8 d x 1.9 (in)
+  - Aluminium enclosure
+  - Monochrome LCD display
+  - Soft-touch foot switches
+  - Power: 9-12V DC center negative
+  - Minimum 350mA (at 70% screen brightness)
+  - Minimum 500mA if using Relay Ports
+  - USB bus power supported
+  - Phantom power via MIDI Out pins 6 & 7
+  - Memory (prose): 30 banks of 6 presets each, 2 pages of 3 switches per bank
+  - Memory (Tech Specs block): 128 banks, 4 pages per bank, 4 presets per page, 2,048 total presets
+io:
+  - key: 8oeDVcYp
+    name: DIN5 MIDI Out
+    signalFlow: output
+    category: midi
+    type: midi
+    connection: 5-pin din
+    maxConnections: 1
+    position: Right
+  - key: rIC62so6
+    name: TRS MIDI Out 1
+    signalFlow: output
+    category: midi
+    type: midi
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Right
+  - key: E4xFbFAp
+    name: TRS MIDI Out 2
+    signalFlow: output
+    category: midi
+    type: midi
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Right
+  - key: Wfx03Pxj
+    name: TRS MIDI Out 3 (Tip/Ring switchable)
+    signalFlow: output
+    category: midi
+    type: midi
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Right
+  - key: 0eCOxO31
+    name: TRS MIDI Out 4 (Tip/Ring switchable)
+    signalFlow: output
+    category: midi
+    type: midi
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Right
+  - key: bQmM4ebT
+    name: Omniport
+    signalFlow: bidirectional
+    category: audio
+    type: expression
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: Tli8sZPY
+    name: USB-B Device
+    signalFlow: bidirectional
+    category: digital
+    type: usb
+    connection: usb-b
+    maxConnections: 1
+    position: Right
+  - key: UDJpngwC
+    name: DC Power (9-12V center negative)
+    signalFlow: input
+    category: power
+    type: power
+    connection: barrel
+    maxConnections: 1
+    position: Right
