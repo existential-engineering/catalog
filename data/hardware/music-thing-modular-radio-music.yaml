@@ -1,0 +1,110 @@
+id: YXRdfIcs_q17MyxHQWPz7
+name: Radio Music mk2
+manufacturer: music-thing-modular
+primaryCategory: sampler
+categories:
+  - modular
+  - digital
+capabilities:
+  - sampling
+  - reverse
+  - pitch-shift
+url: https://musicthing.co.uk/Radio-Music/
+description: Radio Music mk2 is a sampler pretending to be a radio, with a cute
+  remote control
+details: |-
+  Radio Music mk2 is a virtual radio module for Eurorack, a sample player that behaves a bit like a radio, a bit like a tape loop and a bit like an old sampler. It is presented as a playable source of unexpected audio in a modular system, where the 'radio' content can be field recordings, drum loops, stems, speeches, acappellas, found cassettes, radio stations, shortwave scans or one-shots. A suggested audio pack is offered as a starting point.
+
+  The Station knob picks a sample in the way tuning a radio picks a station, the Reset button retriggers the sample from the start, and the Start knob sets the start point. Tapping the Start knob enters pitch mode, where that knob then sets playback speed and direction. Samples are arranged into banks held as folders on the card, and each of the 16 banks can contain many stations, chosen by pushing and turning the Station knob or by holding down the reset button.
+
+  Playback covers WAV, AIFF and RAW files up to 24-bit / 96 kHz at under 2 ms latency, with a measured noise floor better than 86 dB and support for multi-hour files. Speed runs forward or in reverse across a +2 to -2 octave range, with Tape, Chromatic and '90s speed modes, Sharp, Soft and Radio tuner modes, and Off, Forward and Ping-pong loop modes. A calibrated V/Oct chromatic pitch mode is included, and the pulse input becomes a pulse output when the module is in clock divider mode. Playback on mk2 is described as hi-fi, with smooth tape-like speed changes unless gnarlier results are wanted.
+
+  Every option is available through a settings file on the microSD card, so the module works on its own. The optional Radio Remote is an 8mu USB MIDI controller fitted with an alternative front panel, which gives tactile access to many of those settings and can also be used as a normal MIDI controller. While the Remote is connected, the START/PITCH knob on Radio Music is ignored and the Remote takes over the performance controls. Other MIDI controllers do not work with Radio Music, and an existing 8mu can have its firmware updated to act as a Radio Remote.
+
+  Radio Music has been a popular DIY project since 2014, and the 2026 mk2 version is completely new hardware and software built on the same RP2040 processor used in Workshop Computer and 8mu. It is designed to be hackable, with alternative firmware development actively encouraged. A mk1 cannot be updated to gain the mk2 features, and it cannot use Radio Remote because it has no USB-C port, although microSD cards from mk1 remain fully compatible so existing .raw and .wav files still play. Radio Music mk2 is a collaboration between Tom Whitwell of Music Thing Modular and Chris Johnson of Plus Minus Audio.
+specs: |-
+  - Width: 4 HP
+  - Depth: 25mm
+  - Current draw: 60mA +12V, 85mA with Remote
+  - Processor: RP2040
+  - Playback latency: under 2ms
+  - File formats: WAV, AIFF and RAW up to 24-bit / 96kHz
+  - Measured noise floor: better than 86dB
+  - Multi-hour file playback
+  - Playback range: forward and reverse from +2 oct to -2 oct
+  - Storage: microSD cards up to 2TB, up to 800 files on each
+  - Calibrated v/Oct chromatic pitch mode
+  - Speed modes: Tape, Chromatic, '90s
+  - Tuner modes: Sharp, Soft, Radio
+  - Loop modes: Off, Forward, Ping-pong
+  - Pulse In becomes pulse out in clock divider mode
+  - Front-panel USB-C socket (mk2 only)
+  - Settings held in a configuration file on the SD card
+  - 16 sample banks, each holding many stations
+  - Designed 2014, updated 2026
+io:
+  - key: Ur6t2B0Y
+    name: Audio Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: I2PSnX9X
+    name: Pulse In
+    signalFlow: input
+    category: audio
+    type: clock
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: jPr8mWbb
+    name: Pitch CV Input (V/Oct)
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: e9QP1hiX
+    name: USB-C Port
+    signalFlow: bidirectional
+    category: digital
+    type: usb
+    connection: usb-c
+    maxConnections: 1
+    position: Bottom
+  - key: 0l4KUgS5
+    name: Eurorack Power Header (16-pin)
+    signalFlow: input
+    category: power
+    type: power
+    connection: idc
+    maxConnections: 1
+    position: Bottom
+releaseDate: "2026"
+links:
+  - url: https://www.plus-minus.co.uk/radio_music_firmware/
+    type: resource
+    title: Radio Music firmware (Plus Minus Audio)
+  - url: https://github.com/tomwhitwell
+    type: resource
+    title: Tom Whitwell on GitHub
+videos:
+  - provider: youtube
+    videoId: PKGIDulkLag
+    title: "Mylar Melodies: There's no sampler like Radio Music"
+  - provider: youtube
+    videoId: k-bY68FHgl4
+    title: Mk2 Quick Start guide from Dots
+  - provider: youtube
+    videoId: x6SwcnFTfQQ
+    title: Molten Modular's build video and deep dive
+  - provider: youtube
+    videoId: BWyyNX0D1H8
+    title: Chris Carter's Rig Rundown
+  - provider: youtube
+    videoId: 9g2Q0esgBuk
+    title: Perfect introduction to DIY Eurorack via Radio Music by MylarMelodies for
+      Future Music

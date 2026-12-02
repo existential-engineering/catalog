@@ -1,0 +1,90 @@
+id: lwKMi1hEuIdVUJyzGAOp2
+name: Chord Organ
+manufacturer: music-thing-modular
+primaryCategory: chord-generator
+categories:
+  - modular
+  - digital
+  - synthesizer
+  - discontinued
+url: https://musicthing.co.uk/Chord-Organ/
+description: Chord Organ is the easiest way to get chords from a modular synth
+details: |-
+  Chord Organ is a Eurorack module built to make chords on a modular synth as straightforward as pressing the chord buttons on a home organ. The top knob chooses the chord shape (Major, Minor, Drop 3 9th) and the bottom knob chooses the root note, and both parameters can be CV controlled. The design was a response to how fiddly chords otherwise are on a modular system, which normally means a lot of tuning and patching.
+
+  Chord Organ and Radio Music are identical modules. One can be converted into the other by installing new firmware over USB, and converted back again just as easily, so a single piece of hardware can serve as either module depending on which firmware is loaded.
+
+  The latest firmware extends the module with a choice of 12 waveforms, where the original firmware offered only four. Chords can be programmed by uploading MIDI files, there is a configuration page for setting the module up, and alternative tunings are supported by dropping standard Scala files onto the SD card.
+
+  Chord Organ is no longer available, because it relied on the Teensy 3.2 microcontroller and that part is no longer made.
+
+  The project sits in a long history of press-button-to-get-chord instruments, alongside accordions, the Suzuki Omnichord, the Autoharp and the auto-accompaniment electronic keyboards that were once common. Its own starting point was a Bontempi organ found in the street, a story told in an article on Medium.
+specs: |-
+  - Format: Eurorack module
+  - Microcontroller: Teensy 3.2 (no longer manufactured)
+  - Controls: top knob selects chord shape (Major, Minor, Drop 3 9th), bottom knob selects root note, both CV controllable
+  - Waveforms: 12 in the latest firmware (four in the original)
+  - Chord programming: upload MIDI files, plus a configuration page
+  - Tuning: alternative tuning support via standard Scala files on the SD card
+  - Firmware: interchangeable with Radio Music, installed over USB
+  - - Storage: SD Card Slot (holds media, not a patchable connection)
+io:
+  - key: MxI3YEk0
+    name: Audio Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: yufNCK9z
+    name: Chord Shape CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: t0onIyQh
+    name: Root Note CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: KR4O1fK5
+    name: USB (Firmware)
+    signalFlow: bidirectional
+    category: digital
+    type: usb
+    connection: usb-b-micro
+    maxConnections: 1
+    position: Bottom
+  - key: 176RsBSc
+    name: Eurorack Power Header (16-pin)
+    signalFlow: input
+    category: power
+    type: power
+    connection: idc
+    maxConnections: 1
+    position: Bottom
+links:
+  - url: https://github.com/TomWhitwell/Chord-Organ
+    type: resource
+    title: Chord Organ source and firmware on GitHub
+videos:
+  - provider: youtube
+    videoId: ebt4xdJwV1Y
+  - provider: youtube
+    videoId: eoJY599SfU0
+  - provider: youtube
+    videoId: cRyb02mfrdY
+  - provider: youtube
+    videoId: iN9SFpnXebw
+  - provider: youtube
+    videoId: 7WcdZXow7Ow
+  - provider: youtube
+    videoId: btCs3EEpJm0
+  - provider: youtube
+    videoId: -KxItwUJRFw
