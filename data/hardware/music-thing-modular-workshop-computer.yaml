@@ -35,7 +35,15 @@ specs: |-
   - The page states no panel width, depth or power draw
 io:
   - key: YOjSL9pK
-    name: Audio/CV Input
+    name: Audio/CV Input 1
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: re5IAvji
+    name: Audio/CV Input 2
     signalFlow: input
     category: audio
     type: line
@@ -43,7 +51,15 @@ io:
     maxConnections: 1
     position: Bottom
   - key: U3Ggba0u
-    name: Audio/CV Output
+    name: Audio/CV Output 1
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: JxT8APCc
+    name: Audio/CV Output 2
     signalFlow: output
     category: audio
     type: line
@@ -51,7 +67,15 @@ io:
     maxConnections: 1
     position: Bottom
   - key: nnkwkOhP
-    name: CV Input (Pitch)
+    name: CV Input 1 (Pitch)
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: IPj1giBz
+    name: CV Input 2 (Pitch)
     signalFlow: input
     category: audio
     type: cv/gate
@@ -59,7 +83,15 @@ io:
     maxConnections: 1
     position: Bottom
   - key: 5lBRwVvu
-    name: CV Output (Pitch)
+    name: CV Output 1 (Pitch)
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: f5alp7ek
+    name: CV Output 2 (Pitch)
     signalFlow: output
     category: audio
     type: cv/gate
@@ -67,7 +99,15 @@ io:
     maxConnections: 1
     position: Bottom
   - key: XiauTpuT
-    name: Pulse Input
+    name: Pulse Input 1
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: u68AXTqS
+    name: Pulse Input 2
     signalFlow: input
     category: audio
     type: cv/gate
@@ -75,11 +115,27 @@ io:
     maxConnections: 1
     position: Bottom
   - key: XdB1PsRp
-    name: Pulse Output
+    name: Pulse Output 1
     signalFlow: output
     category: audio
     type: cv/gate
     connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: 2rZ90mmX
+    name: Pulse Output 2
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: QZ8WTeJV
+    name: USB-C Data Port
+    signalFlow: bidirectional
+    category: digital
+    type: usb
+    connection: usb-c
     maxConnections: 1
     position: Bottom
   - key: 22s0ka1X

@@ -43,7 +43,15 @@ specs: |-
   - Normalisation: the two oscillators cross-modulate and are patched to the Ring Mod, and the top filter High/Band Pass flows into the bottom filter input
 io:
   - key: 8UrkWa7A
-    name: Computer Audio Input
+    name: Computer CV/Audio Input 1
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: VUAQDS77
+    name: Computer CV/Audio Input 2
     signalFlow: input
     category: audio
     type: line
@@ -51,7 +59,15 @@ io:
     maxConnections: 1
     position: Bottom
   - key: GUD0tAIk
-    name: Computer Audio Output
+    name: Computer CV/Audio Output 1
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: y9euMJJs
+    name: Computer CV/Audio Output 2
     signalFlow: output
     category: audio
     type: line
@@ -59,7 +75,15 @@ io:
     maxConnections: 1
     position: Bottom
   - key: ZBLXfieE
-    name: Computer CV Input
+    name: Computer CV Input 1
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: pitZYY9C
+    name: Computer CV Input 2
     signalFlow: input
     category: audio
     type: cv/gate
@@ -67,7 +91,15 @@ io:
     maxConnections: 1
     position: Bottom
   - key: XJChYoo7
-    name: Computer CV Output
+    name: Computer CV Output 1
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: blqfDqxD
+    name: Computer CV Output 2
     signalFlow: output
     category: audio
     type: cv/gate
@@ -75,7 +107,15 @@ io:
     maxConnections: 1
     position: Bottom
   - key: hixyUMbL
-    name: Computer Pulse Input
+    name: Computer Pulse Input 1
+    signalFlow: input
+    category: audio
+    type: clock
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: 9R2KDqSi
+    name: Computer Pulse Input 2
     signalFlow: input
     category: audio
     type: clock
@@ -83,11 +123,27 @@ io:
     maxConnections: 1
     position: Bottom
   - key: 2evFU8fL
-    name: Computer Pulse Output
+    name: Computer Pulse Output 1
     signalFlow: output
     category: audio
     type: clock
     connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: mNrfYmfx
+    name: Computer Pulse Output 2
+    signalFlow: output
+    category: audio
+    type: clock
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: mPAMiEv3
+    name: Computer USB-C Data Port
+    signalFlow: bidirectional
+    category: digital
+    type: usb
+    connection: usb-c
     maxConnections: 1
     position: Bottom
   - key: uTtLWAt8
@@ -98,6 +154,70 @@ io:
     connection: card-slot
     maxConnections: 1
     position: Top
+  - key: X8Tux3jX
+    name: Top Oscillator Pitch Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: G1VmpfFu
+    name: Top Oscillator FM Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: Ukb0tH30
+    name: Top Oscillator Square Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: QvNQq1YU
+    name: Top Oscillator Sine Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: GQq7aSpF
+    name: Bottom Oscillator Pitch Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: qMCjrJXB
+    name: Bottom Oscillator FM Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: 1tXQsv2z
+    name: Bottom Oscillator Square Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: bPUfbzcx
+    name: Bottom Oscillator Sine Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
   - key: 8lHu4O0u
     name: Stereo In Input (3.5mm stereo)
     signalFlow: input
@@ -106,11 +226,99 @@ io:
     connection: 1/8-inch
     maxConnections: 1
     position: Bottom
+  - key: HHxossxK
+    name: Stereo In Output 1
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: NVMNVVqg
+    name: Stereo In Output 2
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: Uq0m9GSz
+    name: Ring Mod Input 1
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: zFKFVlLV
+    name: Ring Mod Input 2
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: fSXY3lCX
+    name: Ring Mod Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: orJ6iw3K
+    name: Stompbox Input
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: zHQajiIo
+    name: Stompbox Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: pzai4T9N
+    name: Stompbox Pedal Send
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: W7ARwGmN
+    name: Stompbox Pedal Return
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: VJIwD0Oy
+    name: Stompbox 9V Pedal Power Outlet
+    signalFlow: output
+    category: power
+    type: power
+    connection: barrel
+    maxConnections: 1
+    position: Bottom
   - key: d8wagLNk
     name: Amplifier Instrument Input
     signalFlow: input
     category: audio
     type: instrument
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: m8ER5I3z
+    name: Amplifier Output
+    signalFlow: output
+    category: audio
+    type: line
     connection: 1/8-inch
     maxConnections: 1
     position: Bottom
@@ -146,8 +354,120 @@ io:
     connection: 1/8-inch
     maxConnections: 1
     position: Bottom
+  - key: 1zkAxenl
+    name: Top Filter Input
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: s9TQiRWf
+    name: Top Filter FM Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: PLXVnqWh
+    name: Top Filter Low Pass Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: ayMjBS6Y
+    name: Top Filter Band Pass / High Pass Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: mzqIkaAP
+    name: Bottom Filter Input
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: kdz48evu
+    name: Bottom Filter FM Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: jUGO7k0h
+    name: Bottom Filter Low Pass Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: 616iDXNg
+    name: Bottom Filter Band Pass / High Pass Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: 5BDComiV
+    name: Top Slope Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: Gd8QsFUW
+    name: Top Slope Output
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: wbLMk2Jc
+    name: Top Slope CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: cdXXKR0Z
+    name: Bottom Slope Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: HhP8J7Et
+    name: Bottom Slope Output
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: BjLKiUd1
+    name: Bottom Slope CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
   - key: WWWxxbYs
-    name: Mix Stereo Channel 1 Input
+    name: Mix Input 1
     signalFlow: input
     category: audio
     type: line
@@ -155,7 +475,7 @@ io:
     maxConnections: 1
     position: Bottom
   - key: 3aDKbSXT
-    name: Mix Stereo Channel 2 Input
+    name: Mix Input 2
     signalFlow: input
     category: audio
     type: line
@@ -163,7 +483,7 @@ io:
     maxConnections: 1
     position: Bottom
   - key: pc4cX7UR
-    name: Mix Mono Channel 1 Input
+    name: Mix Input 3
     signalFlow: input
     category: audio
     type: line
@@ -171,27 +491,43 @@ io:
     maxConnections: 1
     position: Bottom
   - key: JblDiFaQ
-    name: Mix Mono Channel 2 Input
+    name: Mix Input 4
     signalFlow: input
     category: audio
     type: line
     connection: 1/8-inch
     maxConnections: 1
     position: Bottom
+  - key: XUIQWFC3
+    name: Mix Left Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: a13MISxi
+    name: Mix Right Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
   - key: qsUHlY0G
-    name: Mix Headphone / Line Output
+    name: Mix Headphone Output 1
     signalFlow: output
     category: audio
     type: headphone
     connection: 1/8-inch
     maxConnections: 1
     position: Bottom
-  - key: VJIwD0Oy
-    name: Stompbox 9V Pedal Power Outlet
+  - key: byC7THbF
+    name: Mix Headphone Output 2
     signalFlow: output
-    category: power
-    type: power
-    connection: barrel
+    category: audio
+    type: headphone
+    connection: 1/8-inch
     maxConnections: 1
     position: Bottom
   - key: L8EUckky
