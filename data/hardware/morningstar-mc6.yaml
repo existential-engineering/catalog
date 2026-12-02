@@ -1,0 +1,79 @@
+id: oP34IhBBfswKYC96-_3qY
+name: MC6
+manufacturer: morningstar
+primaryCategory: midi-controller
+categories:
+  - midi
+  - pedal
+url: https://www.morningstar.io/mc6
+description: The original fully programmable MIDI foot controller.
+details: |-
+  MC6 is presented as a middle ground for setting foot on a MIDI journey: compact, with a good number of switches. It is fully programmable and capable of sending up to 16 different messages per switch, which the page says meets most MIDI foot controller requirements with ease.
+
+  Connectivity, as the page's own prose states it, covers 5-pin MIDI Out and In, two Omniports that can each be set to function as a MIDI output, an expression pedal input or an aux switch input, and one USB port that relays MIDI to and from a computer or mobile device.
+
+  Every switch can be fully customized to serve whatever function is needed: recalling and scrolling through presets, toggling effects, or sending MIDI Clock, with all MIDI message types available. Action-based control lets each switch send different messages depending on the action performed, including press, release, double tap and long press.
+
+  The prose states 30 banks of 12 presets each, with every bank holding 2 pages of 6 switches, described as ample space for a typical rig.
+
+  The Morningstar Editor handles programming: bank and switch preset settings can be viewed at once, changes made quickly, and switches and banks renamed. Individual banks or an entire controller can be backed up to a computer so presets and settings are retained, and the page states the Editor can be tried in a demo mode.
+specs: |-
+  - Fully programmable, with up to 16 different MIDI messages per switch
+  - All MIDI message types available, including MIDI Clock
+  - Action-based control: each switch can send different messages on press, release, double tap, long press and more
+  - 30 banks of 12 presets each
+  - 2 pages of 6 switches per bank
+  - 5-pin MIDI Out and In
+  - Two Omniports, each settable as a MIDI output, an expression pedal input or an aux switch input
+  - One USB port relaying MIDI to and from a computer or mobile device
+  - Power: 9-12V DC centre-negative input, at least 120mA at 9V DC (do not exceed 12V); phantom power can also be received through the MIDI Out port
+  - Individual banks or the entire controller can be backed up to a computer with the Morningstar Editor
+io:
+  - key: VXpQe2GI
+    name: 5-pin MIDI In
+    signalFlow: input
+    category: midi
+    type: midi
+    connection: 5-pin din
+    maxConnections: 1
+    position: Right
+  - key: PVTpL87C
+    name: 5-pin MIDI Out
+    signalFlow: output
+    category: midi
+    type: midi
+    connection: 5-pin din
+    maxConnections: 1
+    position: Right
+  - key: GgRviNmX
+    name: Omniport 1
+    signalFlow: bidirectional
+    category: audio
+    type: expression
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: Sp7jkwHm
+    name: Omniport 2
+    signalFlow: bidirectional
+    category: audio
+    type: expression
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: Fz6QVwoM
+    name: USB Device
+    signalFlow: bidirectional
+    category: digital
+    type: usb
+    connection: usb-b
+    maxConnections: 1
+    position: Right
+  - key: 37wgf8Pq
+    name: DC Power
+    signalFlow: input
+    category: power
+    type: power
+    connection: barrel
+    maxConnections: 1
+    position: Right

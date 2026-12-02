@@ -1,0 +1,162 @@
+id: vcEYp6e412Aie-WzS7mfV
+name: ML5R
+manufacturer: morningstar
+primaryCategory: routing
+categories:
+  - midi
+  - pedal
+  - utility
+  - analog
+url: https://www.morningstar.io/ml5r
+description: The quickest, most intutive reorderable loop switcher. Reordering
+  loops is just a switch press away.
+details: |-
+  ML5R is a reorderable loop switcher built around the idea that the order of an effects chain is part of the sound. Five audio loops can be rearranged on the fly, so existing pedals produce entirely new results simply by changing the sequence they sit in. A sleek and intuitive onboard interface makes switching that order quick, whenever it is wanted.
+
+  All preset editing happens on the unit itself, with no editor software involved. There is no app and no menu diving: pressing the loop buttons in the desired order rearranges them, so a chain can go from A through E to B > A > D > C > E in a few presses, and the result is saved as a preset. This hands-on approach to re-ordering loops makes rearranging an effects chain faster and more intuitive.
+
+  Three settings sit under the switches. Order rearranges the loops by pressing the loop buttons in the wanted sequence. Bypass selects which loops are engaged in a preset, so a preset can run loops A, C and E with the rest bypassed. Trails enables spillover for one chosen loop, limited to a single loop per preset.
+
+  The signal path is fully analog: ML5R maintains 100% analog signal throughout, and the audio is never converted to digital.
+
+  Order, Bypass and Trails settings are stored in any of 128 user preset slots, each recalled instantly by sending a Program Change message from 0 to 127. ML5R is also fully MIDI capable, covering preset scrolling, toggling individual loops on and off, rearranging loop order and master mute control from a MIDI controller. With a Morningstar MIDI controller, a dedicated ML5R message type reaches all of those functions without conventional MIDI messages.
+specs: |-
+  - Enclosure dimensions: 169 x 58 x 58 mm (6.7 x 2.3 x 2.3 in)
+  - Hardware: blasted aluminium enclosure
+  - Hardware: 8x tactile switches with LEDs
+  - Power requirements: 9-18V DC center negative, minimum 160mA
+  - Max I/O level: 5v peak to peak (9v power), 13v peak to peak (18v power)
+  - 128 user preset slots, recalled by Program Change 0 to 127
+  - 100% analog signal path, no digital conversion
+io:
+  - key: BoAkNYn2
+    name: MIDI In
+    signalFlow: input
+    category: midi
+    type: midi
+    connection: 5-pin din
+    maxConnections: 1
+    position: Right
+  - key: QgBHfRM2
+    name: MIDI Thru
+    signalFlow: output
+    category: midi
+    type: midi
+    connection: 5-pin din
+    maxConnections: 1
+    position: Right
+  - key: ZKzlPnh8
+    name: USB Type C
+    signalFlow: bidirectional
+    category: digital
+    type: usb
+    connection: usb-c
+    maxConnections: 1
+    position: Right
+  - key: Il9q2myy
+    name: Mono Input
+    signalFlow: input
+    category: audio
+    type: instrument
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: yaLzG5Tc
+    name: Loop 1 Send
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: SWV8I4HM
+    name: Loop 1 Return
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: nhIHEcDP
+    name: Loop 2 Send
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: IC8kDjC8
+    name: Loop 2 Return
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: 5e6Lp2N5
+    name: Loop 3 Send
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: 0qqLga1u
+    name: Loop 3 Return
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: qwJhiL9M
+    name: Loop 4 Send
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: V2LdKK2d
+    name: Loop 4 Return
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: TxDoLugR
+    name: Loop 5 Send
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: t4avajf4
+    name: Loop 5 Return
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: meCGybuJ
+    name: Mono Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: lYTqyzlJ
+    name: DC Power (9-18V center negative)
+    signalFlow: input
+    category: power
+    type: power
+    connection: barrel
+    maxConnections: 1
+    position: Right
+videos:
+  - provider: youtube
+    videoId: y94v60s1B0c

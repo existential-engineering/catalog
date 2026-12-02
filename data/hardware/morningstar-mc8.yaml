@@ -1,0 +1,93 @@
+id: 7HoGdMlE2MCdmVtZ8FTgm
+name: MC8
+manufacturer: morningstar
+primaryCategory: midi-controller
+categories:
+  - midi
+  - pedal
+url: https://www.morningstar.io/mc8
+description: More switches and connections. Do more with MC8.
+details: |-
+  MC8 is a fully programmable MIDI foot controller, positioned as the larger member of the Morningstar range with a bigger screen, more switches and more connections than the earlier models. Each switch can send up to 16 different messages, which the maker aims at demanding rigs.
+
+  Connectivity consists of a 5-pin MIDI output and a 5-pin MIDI input, four Omniports that can each be set to function as a MIDI output, an expression pedal input or an aux switch input, and one USB port that relays MIDI to and from a computer or mobile device.
+
+  Every switch is fully customizable to whatever function is needed: recalling and scrolling through presets, toggling effects, or sending MIDI Clock, with all MIDI message types available. Action-based control lets each switch send different messages depending on the action performed, including press, release, double tap and long press.
+
+  Preset storage is organized into 30 banks of 16 presets each, with every bank holding 2 pages of 8 switches, which the page describes as ample space for a large rig. The unit otherwise carries the feature set shared across Morningstar MIDI controllers.
+
+  The Morningstar Editor handles programming: it shows all bank and switch preset settings at once, allows quick changes and renaming of switches and banks, and can back up individual banks or an entire controller to a computer. A demo mode is available, and further information is published in the MC8 User Manual.
+specs: |-
+  - Memory: 30 banks of 16 presets each
+  - Memory: 2 pages of 8 switches per bank
+  - Up to 16 MIDI messages per switch
+  - All MIDI message types available, including MIDI Clock
+  - Action-based control: press, release, double tap, long press and more
+  - I/O: 5-pin MIDI Out and In, four Omniports (MIDI output, expression pedal input or aux switch input), one USB port relaying MIDI to and from a computer or mobile device
+  - Power: 9-12V DC centre-negative input, at least 120mA at 9V DC (do not exceed 12V); can also be powered over USB or phantom power through the MIDI Out port
+  - Editor: backup of individual banks or the entire controller to a computer
+io:
+  - key: rrYARGRJ
+    name: 5-pin MIDI In
+    signalFlow: input
+    category: midi
+    type: midi
+    connection: 5-pin din
+    maxConnections: 1
+    position: Right
+  - key: VsEBP0SJ
+    name: 5-pin MIDI Out
+    signalFlow: output
+    category: midi
+    type: midi
+    connection: 5-pin din
+    maxConnections: 1
+    position: Right
+  - key: 5XR1zJVW
+    name: Omniport 1
+    signalFlow: bidirectional
+    category: audio
+    type: expression
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: UzurQ2H3
+    name: Omniport 2
+    signalFlow: bidirectional
+    category: audio
+    type: expression
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: aBGAQOsD
+    name: Omniport 3
+    signalFlow: bidirectional
+    category: audio
+    type: expression
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: kET8YrRW
+    name: Omniport 4
+    signalFlow: bidirectional
+    category: audio
+    type: expression
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: kduCGFlX
+    name: USB Device
+    signalFlow: bidirectional
+    category: digital
+    type: usb
+    connection: usb-b
+    maxConnections: 1
+    position: Right
+  - key: BfUPumeY
+    name: DC Power input
+    signalFlow: input
+    category: power
+    type: power
+    connection: barrel
+    maxConnections: 1
+    position: Right
