@@ -1,0 +1,73 @@
+id: JPqyR_pMMxsKHFw-gSj9I
+name: Mikrophonie 2014
+manufacturer: music-thing-modular
+primaryCategory: preamp
+categories:
+  - modular
+  - microphone
+  - distortion
+  - boost
+capabilities:
+  - boost
+  - distortion
+  - fuzz
+url: https://musicthing.co.uk/Mikrophonie_2014/
+description: is a contact mic and preamp for your modular
+details: |-
+  Mikrophonie is a microphone preamp with a piezo contact mic built into the panel, offering an easy way to bring environmental noise and feedback into a modular system. The design is inspired by the early days of electroacoustic music in Paris and Cologne, and by the contact microphone and phonograph cartridge experiments of John Cage, Gordon Mumma, Robert Ashley and Nicholas Collins.
+
+  The panel is a PCB with patches of raw fibreglass and raised gold-plated traces. Rubbing it with a finger or a plectrum creates quite a wide range of sounds, and the back of the panel is plated and grounded for shielding. The mic also picks up the physical sounds inside a modular system, such as patching, cables rustling, switches and fingers on knobs, without picking up airborne sounds like the sounds the modular itself is making. At very high sound levels it will pick up vibrations from the speaker output and start to feed back.
+
+  Beyond audio use, the module works as a tactile CV source. Gently tapping the piezo element produces a strong trigger that will open a low pass gate or trigger a Maths envelope, and the outputs can be used as voltage sources to frequency-modulate an oscillator, which works well with low frequency signals such as pinged springs. The circuit is DC coupled so very low frequency movement, such as a bouncing spring or a flexing piece of wood, can act like an LFO source, although piezo elements only produce a signal while their stress is changing, so pressing and holding the panel will not produce a sustained high signal. Channels 1 or 4 of a Maths can be used as an envelope follower with configurable rise and fall, and it also works well for triggering Mutable Instruments Rings and Elements.
+
+  The mic input doubles as a very high gain, bright op-amp distortion, fuzz and boost for other modular signals, so the switches, patching and touching patch cables all become part of the instrument.
+
+  Mikrophonie is one of the most popular Eurorack DIY projects and is described as a very simple and satisfying build, suitable as a first project. The Instagram #mikrophonie tag is cited as a source of build ideas and inspiration, and anyone running into trouble is pointed at the project's GitHub issue list, including closed issues as well as open ones.
+io:
+  - key: 9vVuzqQ4
+    name: Mic Input
+    signalFlow: input
+    category: audio
+    type: instrument
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: FRRoznBH
+    name: Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: Gg41fD5x
+    name: Eurorack Power Header (16-pin)
+    signalFlow: input
+    category: power
+    type: power
+    connection: idc
+    maxConnections: 1
+    position: Bottom
+links:
+  - url: https://github.com/TomWhitwell/Mikrophonie
+    type: resource
+    title: Mikrophonie project repository and issue list
+videos:
+  - provider: youtube
+    videoId: EwOx5rDguJo
+    title: DivKid's quick introduction
+  - provider: youtube
+    videoId: GQ_bLAqGKEA
+    title: Leafcutter John's Mikrophonie workout
+  - provider: youtube
+    videoId: gv-hvCK81gs
+    title: Build video from Synth DIY Guy
+  - provider: youtube
+    videoId: qwv4aq1Mpa4
+    title: Hydrophone demo
+  - provider: youtube
+    videoId: PsawWhYBWSg
+    title: Scanner at the Mikrophonie
+  - provider: youtube
+    videoId: BQGxMFqcdnY
+    title: Clear, detailed build video from New Electronic Frontier

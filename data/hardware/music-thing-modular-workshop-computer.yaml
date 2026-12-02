@@ -1,0 +1,120 @@
+id: Izi4gHrmAm_wAp-MWRzg6
+name: Workshop Computer
+manufacturer: music-thing-modular
+primaryCategory: utility
+categories:
+  - modular
+  - digital
+  - sequencer
+  - midi
+  - reverb
+capabilities:
+  - sequencing
+  - reverb
+url: https://musicthing.co.uk/Workshop-Computer/
+description: is a computer for your modular, with tiny program cards
+details: |-
+  Workshop Computer is described as a simple but capable music computer, inspired by early music studios such as EMS in London and Bell Labs, where computers were used to control analog oscillators and filters, compose algorithmic music and generate waveforms. Because it is no longer 1968, the module is powerful enough to run audio effects and sequencing, and it can connect with other devices over USB.
+
+  Programs are stored on tiny custom-made program cards slightly larger than Micro SD cards, compared on the page to a game cartridge for a Eurorack modular synth or the floppy disk that used to boot an early PC. The module comes with seven program cards plus four blank cards that can be written with downloaded files.
+
+  Three of the included cards are described in detail. Reverb+ is an old-school stereo reverb with useful utilities including sequencing and MIDI. Simple MIDI turns the Computer into a simple USB MIDI interface to send and receive MIDI. Turing Machine is a random looping sequencer with two channels and multiple scales. Dozens more program cards are available to download from a community of developers, ranging from useful utilities to wild experiments, written in C++, Arduino, Rust, Python and Lua.
+
+  Workshop Computer has three pairs of inputs and outputs: for audio and CV, for precision control voltages for pitch, and for pulses. It was originally part of the Music Thing Workshop System, which pairs it with a powerful analog toolkit, and the standalone Eurorack version is electronically identical and 100% compatible with the Workshop System version.
+
+  The build is a fairly straightforward DIY project: all of the tiny surface-mount components are pre-soldered, leaving only pots, switches, sockets and LEDs to attach. A 45 minute real-time video shows the whole process, explained by the designer, and anyone soldering for the first time is advised to practise on something simpler, such as a Mikrophonie or Mini Drive kit, beforehand.
+specs: |-
+  - Format: Eurorack module, the standalone version of the Workshop System Computer
+  - I/O: three pairs of inputs and outputs, for audio/CV, for precision control voltages for pitch, and for pulses
+  - Program storage: tiny custom-made program cards, slightly larger than Micro SD cards
+  - Included cards: seven program cards (including Reverb+, Simple MIDI and Turing Machine) plus four blank cards
+  - Connectivity: connects with other devices over USB, including USB MIDI send and receive via the Simple MIDI card
+  - Firmware/programs: community program cards developed in C++, Arduino, Rust, Python and Lua
+  - Build: DIY kit with surface-mount components pre-soldered; pots, switches, sockets and LEDs are user-assembled
+  - Compatibility: electronically identical to and 100% compatible with the Workshop System version
+  - The page states no panel width, depth or power draw
+io:
+  - key: QMvSKpVQ
+    name: Audio/CV Input
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: j2H17SxB
+    name: Audio/CV Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: F6QtnXxT
+    name: CV Input (Pitch)
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: L3AIGhHV
+    name: CV Output (Pitch)
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: JhfPBHbf
+    name: Pulse Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: r54AOS4X
+    name: Pulse Output
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: itJqTbBB
+    name: Program Card Slot
+    signalFlow: bidirectional
+    category: digital
+    type: proprietary
+    connection: card-slot
+    maxConnections: 1
+    position: Bottom
+  - key: UqRG7tJw
+    name: Eurorack Power Header (16-pin)
+    signalFlow: input
+    category: power
+    type: power
+    connection: idc
+    maxConnections: 1
+    position: Bottom
+links:
+  - url: https://github.com/tomwhitwell
+    type: resource
+    title: Tom Whitwell on GitHub
+  - url: https://workshopsystem.substack.com/
+    type: resource
+    title: Workshop System newsletter
+videos:
+  - provider: youtube
+    videoId: nO9igi1O2u8
+    title: DivKid introduces the Workshop Computer
+  - provider: youtube
+    videoId: D0H_VsJ15go
+    title: Sheep is a fun live granular processor
+  - provider: youtube
+    videoId: LfkgfMzVabg
+    title: Goldfish is a fun experimental lofi looper
+  - provider: youtube
+    videoId: pdzMC6afrHY
+    title: Build a Workshop Computer in real time with Tom

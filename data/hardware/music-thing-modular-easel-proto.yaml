@@ -1,0 +1,47 @@
+id: eHI5FI2ibBLM70AVcrHLK
+name: Easel Proto
+manufacturer: music-thing-modular
+primaryCategory: utility
+categories:
+  - patch-bay
+url: https://musicthing.co.uk/Easel-Proto/
+description: is a DIY-friendly prototype card for the Buchla Music Easel
+details: |-
+  Easel Proto is a prototype card for the program card slot of the Buchla Music Easel. The page presents the slot as a strong platform for DIY work, while noting that, like anything Buchla, it is not completely intuitive.
+
+  The program card slot has access to 45 different signals. They are not all strictly inputs or outputs: they are signals that can be connected to and either read or influenced.
+
+  The original Music Easel program card, described in detail in the original Easel manual by Allen Strange from page 23 onwards, was designed to store patches, so that a handful of resistors could preset sequences along with fader or switch positions. This board is designed for hacking rather than preset storage, although it can do both: an LFO can be built and patched anywhere, an Arduino can be attached to generate euclidean pulse streams, and parameters that cannot normally be randomised can be randomised.
+
+  The board includes space for three banana jacks, two switches and three potentiometers, together with the supporting circuitry. Adding pin headers and rows of resistors turns it into a patchbay for on-the-fly rewiring and for prototyping other prototypes.
+
+  The page points to a write-up titled "Music Easel Hacking for Beginners" as an introduction to the proto board.
+io:
+  - key: GLROLmLS
+    name: Banana Jack 1
+    signalFlow: bidirectional
+    category: audio
+    type: cv/gate
+    connection: banana
+    maxConnections: 1
+    position: Bottom
+  - key: rKOiubSy
+    name: Banana Jack 2
+    signalFlow: bidirectional
+    category: audio
+    type: cv/gate
+    connection: banana
+    maxConnections: 1
+    position: Bottom
+  - key: Uls18eRx
+    name: Banana Jack 3
+    signalFlow: bidirectional
+    category: audio
+    type: cv/gate
+    connection: banana
+    maxConnections: 1
+    position: Bottom
+links:
+  - url: https://github.com/tomwhitwell
+    type: resource
+    title: Tom Whitwell on GitHub

@@ -1,0 +1,95 @@
+id: vARvvhhn2W6VHKsTAdj8B
+name: Goldfinger
+manufacturer: music-thing-modular
+primaryCategory: mixer
+categories:
+  - routing
+  - utility
+url: https://musicthing.co.uk/Goldfinger/
+description: is a matrix mixer you play with your finger
+details: |-
+  Goldfinger is a touch-sensitive matrix mixer with a gold surfaced panel that is played with a finger. The panel is a map, a grid of finger-sized regions covering all the possible combinations of signals, and it takes a little while to learn because it is easier to navigate by ear than by eye.
+
+  The six sockets can each act as an input or an output. Five inputs and one output makes a mixer, four inputs and two outputs makes a stereo mixer, and one input and five outputs makes a signal distributor. Six inputs, or six outputs, will not do much, but any other combination should work.
+
+  Signal passes through skin rather than through a switch, so the result is not hi-fi. Expect a bit of noise, maybe distortion and definitely bleed, and with high gain and feedback the panel works as an antenna. Audio signals work well and pulses work well, while CV signals can work but do not seem to travel through the finger so easily. Coins and wires were tried to make sharper connections and did not work well, because the resistance in skin is what makes it a mixer.
+
+  A suggested first patch uses two oscillators tuned together and both sequenced, with square and sine waves from both oscillators feeding the first four channels and channels five and six going to the left and right mixer inputs. Moving one finger slowly across the panel moves the sequences around, sometimes brighter, sometimes deeper and often silent, and moving between two fingers in different positions opens up further combinations. Two people can play independently, and the signal passes between them when they touch each other.
+
+  Every panel seems to have unique imperfections in the surface gold, which is real pure gold but only one hundred atoms thick. The design was inspired by several other devices, among them Michel Waisvisz' kraakdoos or cracklebox, Landscape's Allflesh, and Manifold Research Centre's the map is not the territoire, which evolved from Meng Qi's Magnet Matrix.
+specs: |-
+  - Sockets: 6, each usable as an input or an output
+  - Configurations: 5 in / 1 out mixer, 4 in / 2 out stereo mixer, 1 in / 5 out signal distributor
+  - Panel surface: real pure gold, one hundred atoms thick
+  - Signal path: passive, routed through the resistance of the player's skin
+  - Signal types: audio and pulses work well, CV travels less easily through the finger
+  - Expected artefacts: noise, possible distortion, bleed between channels, antenna behaviour at high gain with feedback
+io:
+  - key: U5pufp5C
+    name: Socket 1
+    signalFlow: bidirectional
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: BRWFpeft
+    name: Socket 2
+    signalFlow: bidirectional
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: nyyTFSuM
+    name: Socket 3
+    signalFlow: bidirectional
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: 0kRQm8zG
+    name: Socket 4
+    signalFlow: bidirectional
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: sdJP28wx
+    name: Socket 5
+    signalFlow: bidirectional
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: ccAOJyla
+    name: Socket 6
+    signalFlow: bidirectional
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+links:
+  - url: https://github.com/tomwhitwell
+    type: resource
+    title: Tom Whitwell on GitHub
+videos:
+  - provider: youtube
+    videoId: bHTZiNbk6FE
+    title: DivKid's intro to Golfinger
+  - provider: youtube
+    videoId: aV5Djos7hYg
+    title: "Bay Mud: My Fingers Complete a Synth Patch"
+  - provider: youtube
+    videoId: I2S3M9uKGEI
+    title: "Ludotex: Goldfinger into Marbles and Vhikk"
+  - provider: youtube
+    videoId: fT_p0c9KCx0
+    title: "Karlheinz Essl: Touch Controlled Modular Synth"
+  - provider: youtube
+    videoId: qw9-nhwpJe4
+    title: "Karlheinz Essl: Foldinger"

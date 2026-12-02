@@ -1,0 +1,143 @@
+id: FSyEaMDSAhmv7g5JdebiP
+name: Pulses
+manufacturer: music-thing-modular
+primaryCategory: expander
+categories:
+  - modular
+  - sequencer
+capabilities:
+  - expansion
+url: https://musicthing.co.uk/Turing-Pulse-Expander/
+description: eleven rhythmic outputs for wONkY drum patterns
+details: |-
+  Pulses is an expander for the Music Thing Modular Turing Machine that turns the sequence from the main module into a series of repeating rhythmic, semi-random clock signals based on the main clock input. It presents eleven rhythmic outputs for wonky drum patterns.
+
+  Seven of the eleven outputs are the binary steps of the sequence shown on the front panel of the main module. The other four are derived from those pulses, so when steps 1 and 2 are active, the 1+2 output pulses.
+
+  As with most of the Turing Machine features, the behaviour is described as hard to explain but easy and intuitive in practice: pulses can be sent to anything that takes a rhythmic pulse, such as envelope generators, FM index inputs, drum modules or other sequencers, and very complex polyrhythms come easily. Because the pulses are all related to the main module, they randomise, lock and change with that module. With the main module's big knob at 12 o'clock the pulses are random, at 5 o'clock they are locked, and at 3 o'clock they slip slowly over time.
+
+  Pulses connects around the back with a 16-way ribbon cable and works with any Turing Machine (Mk2, or Mk1 with the backpack). A fully operational Turing Machine with Pulses and Volts can also be tried in the free VCV Rack software.
+
+  The build uses surface mount components but is described as a very simple, straightforward DIY project for anyone who has done some through-hole soldering beforehand, and most builders complete it without problems. A video series by mixolydian2010 documents the whole build process, and the Pulses GitHub issue list or the main Turing Machine issue list are suggested as the best places to start when a build gets stuck.
+specs: |-
+  - Format: Eurorack expander for the Music Thing Modular Turing Machine
+  - Outputs: 11 rhythmic pulse outputs (7 binary sequence steps, 4 derived combinations)
+  - Host connection: connects around the back with a 16-way ribbon cable; this header is the module's only stated connection to the host, so it draws its power through the host Turing Machine rather than from a separate Eurorack bus cable of its own
+  - Compatibility: any Turing Machine (Mk2, or Mk1 fitted with the backpack)
+  - Construction: surface mount components, described as a simple DIY build suitable for anyone with some through-hole soldering experience
+  - Software: a Turing Machine with Pulses and Volts is available in the free VCV Rack software
+  - Panel width: not stated on the page
+io:
+  - key: mZ3NHuzQ
+    name: Turing Machine Expansion Header (16-pin)
+    signalFlow: input
+    category: power
+    type: power
+    connection: idc
+    maxConnections: 1
+    position: Bottom
+  - key: ogQJlLwY
+    name: Step Pulse Output 1
+    signalFlow: output
+    category: audio
+    type: clock
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: bH9J9glG
+    name: Step Pulse Output 2
+    signalFlow: output
+    category: audio
+    type: clock
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: b1ESexva
+    name: Step Pulse Output 3
+    signalFlow: output
+    category: audio
+    type: clock
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: RMRRgxP5
+    name: Step Pulse Output 4
+    signalFlow: output
+    category: audio
+    type: clock
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: 71rrGgc7
+    name: Step Pulse Output 5
+    signalFlow: output
+    category: audio
+    type: clock
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: GJqvdLg9
+    name: Step Pulse Output 6
+    signalFlow: output
+    category: audio
+    type: clock
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: 7zVFvf5h
+    name: Step Pulse Output 7
+    signalFlow: output
+    category: audio
+    type: clock
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: rj3OIcnW
+    name: Combined Pulse Output 1
+    signalFlow: output
+    category: audio
+    type: clock
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: FU8avF3K
+    name: Combined Pulse Output 2
+    signalFlow: output
+    category: audio
+    type: clock
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: u6Es3kzZ
+    name: Combined Pulse Output 3
+    signalFlow: output
+    category: audio
+    type: clock
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: GcluIyNU
+    name: Combined Pulse Output 4
+    signalFlow: output
+    category: audio
+    type: clock
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+links:
+  - url: https://github.com/TomWhitwell/Turing-Pulse-Expander
+    type: resource
+    title: Turing Pulse Expander on GitHub
+videos:
+  - provider: youtube
+    videoId: BYYHior_EmY
+    title: Mylar Melodies Ten Years of Turing
+  - provider: youtube
+    videoId: -Q6dXbtNh0Q
+    title: DivKid explains the Turing Machine & expanders
+  - provider: youtube
+    videoId: Le26BIqB8Y8
+    title: mixolydian2010 builds a Pulses expander
+  - provider: youtube
+    videoId: WT1mrKtJPiA
+    title: Turing workout from Mylar with Pulses action from 19:06

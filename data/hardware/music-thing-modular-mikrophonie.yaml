@@ -1,0 +1,93 @@
+id: ilKt-Va9Dz5BbRifmsx2G
+name: Mikrophonie
+manufacturer: music-thing-modular
+primaryCategory: preamp
+categories:
+  - modular
+  - microphone
+  - utility
+capabilities:
+  - boost
+  - distortion
+  - fuzz
+url: https://musicthing.co.uk/Mikrophonie/
+description: is an updated contact mic and preamp for your modular
+details: |-
+  Mikrophonie is a microphone preamp with a piezo contact mic built into the panel, offering a direct way to bring environmental noise and feedback into a modular system. The design takes its cue from the early days of electroacoustic music in Paris and Cologne, and from the contact microphone and phonograph cartridge experiments of John Cage, Gordon Mumma, Robert Ashley and Nicholas Collins. Beyond amplification it works well as an exciter for Mutable Instruments Rings and Elements, and as a tactile CV source.
+
+  The lineage runs from the first Mikrophonie in 2014, a very simple contact mic and pre-amp in a raw textured panel that became one of the most popular Eurorack DIY projects. In 2016 Emilie Gillet took that open-source design and re-worked it as Ears, adding cleaner amplification plus envelope follower and gate outputs. With Mutable Instruments closed since 2022 and Ears no longer available, this 2023 edition takes the Ears design, moves the LEDs to more sensible places and boosts the gain a little.
+
+  The panel itself is the instrument: PCB with patches of raw fibreglass and raised gold-plated traces, so rubbing it with a finger or a plectrum produces a wide range of sounds. The back of the panel is plated and grounded for shielding. Panels are reversible, since the original Mikrophonie placed its sockets at the bottom and Ears placed them at the top, so either orientation can be chosen. The mic also picks up the physical sounds of a modular system, including patching, rustling cables, switches and fingers on knobs, without picking up airborne sound, although at very high levels it can pick up speaker vibration and begin to feed back.
+
+  Two jumper blocks on the back of the board shape the control outputs. The gate jumper sets a threshold: with no jumper the gate opens at 4V, with the jumper on the bottom two pins away from the power header it opens at 2V, and at the top it is most sensitive and triggers at 1V, which is the default. The envelope jumper adjusts release and attack speeds in the same way, with the settings marked on the PCB and both defaulting to fast.
+
+  Suggested patches include tapping the piezo element for a strong trigger into a low pass gate or envelope generator, and using the outputs as voltage sources rather than audio sources to frequency modulate an oscillator, which suits low frequency signals such as pinged springs. The circuit is DC coupled so very low frequency movement like a bouncing spring or a flexing piece of wood can act as a modulation source, though piezo elements only produce a signal while their stress is changing, so pressing and holding the panel will not sustain a high signal. The mic input can also serve as a very high gain, bright op-amp distortion, fuzz or boost for other modular signals. The kit ships with a pre-soldered surface-mount circuit board, which makes it a simple build suitable for a first project.
+specs: |-
+  - Format: Eurorack module
+  - Built-in piezo contact microphone mounted behind the panel
+  - Panel: PCB with patches of raw fibreglass and raised gold-plated traces; rear side plated and grounded for shielding
+  - Reversible panels: sockets can be oriented at the top or the bottom
+  - Outputs: amplified audio, envelope follower, gate
+  - Gate threshold jumper: no jumper 4V, bottom two pins 2V, top pins 1V (default)
+  - Envelope jumper: selectable attack and release speeds, marked on the PCB, default fast for both
+  - DC coupled signal path, so very low frequency movement passes through
+  - Build: pre-soldered surface-mount circuit board
+io:
+  - key: 06u1VXDb
+    name: Audio Input
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: KDDVRdG7
+    name: Audio Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: HVkIXyix
+    name: Envelope Follower Output
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: UfUTYfJf
+    name: Gate Output
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: y2HNFVTd
+    name: Eurorack Power Header (16-pin)
+    signalFlow: input
+    category: power
+    type: power
+    connection: idc
+    maxConnections: 1
+    position: Bottom
+releaseDate: "2023"
+links:
+  - url: https://github.com/TomWhitwell/Mikrophonie
+    type: resource
+    title: Mikrophonie on GitHub (build documentation and issue list)
+videos:
+  - provider: youtube
+    videoId: EwOx5rDguJo
+    title: DivKid's quick introduction
+  - provider: youtube
+    videoId: GQ_bLAqGKEA
+    title: Leafcutter John's Mikrophonie workout
+  - provider: youtube
+    videoId: qwv4aq1Mpa4
+    title: Hydrophone demo
+  - provider: youtube
+    videoId: PsawWhYBWSg
+    title: Scanner at the Mikrophonie

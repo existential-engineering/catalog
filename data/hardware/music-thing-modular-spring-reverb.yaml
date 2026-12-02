@@ -1,0 +1,88 @@
+id: BSP1kFD8fC3Z8OHKy3qjw
+name: Spring Reverb
+manufacturer: music-thing-modular
+primaryCategory: reverb
+categories:
+  - modular
+  - spring
+  - effect
+  - discontinued
+capabilities:
+  - reverb
+url: https://musicthing.co.uk/Spring-Reverb/
+description: is a fun, versatile spring reverb for modular
+details: |-
+  Spring Reverb is a flexible, easy-to-build voltage controlled DIY mono spring reverb module for Eurorack. Where traditional guitar reverbs are tuned to the sound of a guitar and the amplifier it is played through, this circuit is deliberately different: it is designed to be relatively clean and hi-fi, with a lot of bass response.
+
+  The module works with either an external electromechanical reverb tank or a solid-state Accutronics reverb brick that fits on the back of the module. Only BTDR-2H bricks fit properly, as BTDR-2V bricks also work but poke out the back some way. The brick is a patented device designed in 2007 by Brian Neunaber, and inside the epoxy block are three PT2399 chips, cheap digital delay chips originally designed for karaoke machines, used here to create short reverb-like delays. A separate simple expander adds front panel reverb tank controls and a blend knob to mix between spring and brick.
+
+  The 2017 mkii version added a feedback control and a feedback inversion switch, which cover anything from a subtle glow to screaming howlround. The switch either inverts the signal as it feeds back into itself or turns feedback off, and with a spring the two positions differ in brightness and in how readily the circuit feeds back. Results are unpredictable and depend heavily on the input signal, which is why feedback is not CV controlled: it generally needs a human ear and hand in the loop, although CV-controlled feedback can be patched by putting a VCA in the feedback path. The feedback input doubles as a second input to the reverb, with its level set by the feedback control, making the module a simple two-channel mixer.
+
+  The x-fade input turns the module into a voltage controlled crossfader. That circuit uses a vactrol, so it has a little lag or bounce, and both inputs must be used, so it cannot crossfade into silence and behave like a VCA. The inputs are AC coupled, so control voltages cannot be crossfaded. Patching anything between wet out and feedback in disrupts the feedback path, with bandpass filters particularly effective and delays or waveshapers also usable.
+
+  Tone depends strongly on what is fed in, since the reverb is a physical system driven by magnets, electricity and springs rather than a software algorithm: smooth, clean, FM-ed sine waves work well with the springs, while square waves tend to bash them about. Hum is usually caused by the exact position of the tank, which behaves like a large, highly amplified single-coil pickup and will pick up mains hum, and rotating or relocating the tank often cures it. Residual hiss comes from the high-gain op amp in the recovery section. The build is a fairly straightforward through-hole DIY project, but dense enough that it is not recommended as a first build, and once assembled the module is calibrated with the trimmer behind the main pot so the gain neither overdrives the spring nor mismatches the dry signal. The GitHub issue list is the suggested place to start when a build goes wrong.
+specs: |-
+  - - Format: Eurorack module, powered from the Eurorack bus
+  - - Reverb source: external electromechanical spring tank, or a solid-state Accutronics reverb brick mounted on the back of the module
+  - - Brick compatibility: BTDR-2H only for a flush fit; BTDR-2V works but protrudes from the back
+  - - Recommended tanks: Accutronics 9EB2C1B (17 inch, six springs) or Accutronics 8EB2C1B (10 inch, three springs, as used in the Fender Blues Junior amp)
+  - - Tested tank impedance: input 150 to 800 ohms, output 2,250 to 2,575 ohms
+  - - Tank coding: second code (input impedance) must be B, C, D or E; third code (output impedance) must be B; fifth code must be C, insulated input and grounded output
+  - - Tank wiring: the module assumes Red = Output, White = Input
+  - - Controls: main reverb pot, feedback control, feedback inversion switch, calibration trimmer behind the main pot
+  - - Build: through-hole DIY, dense enough that it is not recommended as a first project
+  - - Version history: the 2017 mkii added the feedback control and the feedback inversion switch
+io:
+  - key: O5bvyzCM
+    name: Input
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: WHO9lp1v
+    name: Feedback In
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: FYpVUFY0
+    name: X-Fade CV In
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: JB9MJLhS
+    name: Wet Out
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: 5YHMrf41
+    name: Eurorack Power Header (16-pin)
+    signalFlow: input
+    category: power
+    type: power
+    connection: idc
+    maxConnections: 1
+    position: Bottom
+links:
+  - url: https://github.com/TomWhitwell/Spring-Reverb-Mk-2
+    type: resource
+    title: GitHub repository (Spring Reverb Mk 2)
+videos:
+  - provider: youtube
+    videoId: oniORILA7lw
+  - provider: youtube
+    videoId: dQl8YyCtgHE
+  - provider: youtube
+    videoId: OKJYk8k4YNw
+  - provider: youtube
+    videoId: out6CbqSBWY

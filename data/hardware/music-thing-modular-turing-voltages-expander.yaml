@@ -1,0 +1,73 @@
+id: 4-Of-w05_DPWoLk-wzvSC
+name: Voltages
+manufacturer: music-thing-modular
+primaryCategory: sequencer
+categories:
+  - modular
+  - utility
+capabilities:
+  - sequencing
+url: https://musicthing.co.uk/Turing-Voltages-Expander/
+description: CV expander with 8 faders
+details: |-
+  Voltages is an eight stage random looping sequencer with illuminated faders, controlled by the main Turing Machine. Unusually, any number of stages can be active at once, which creates unpredictable results.
+
+  The module has two outputs. One is a normal output, with a scale control that works in the same way as the similar control on the main module. The other is inverted, and carries a shift control that raises (offsets) the voltage by up to 9 volts, so the inverted output can drive positive-only modules such as quantizers.
+
+  The page states that in some ways this module has been replaced by the smaller Volts expander, although some people still enjoy Voltages: it is bigger and more tactile, and the two outputs interact in interesting ways. Volts is described as a shrunken version of the original Voltages expander, designed in one day while on holiday in Cornwall.
+
+  Voltages is compatible with all versions of the Turing Machine. With the older Mki Turing Machine, the Backpack module is also required.
+
+  The build is described as a very straightforward through-hole DIY project that would suit a first DIY build. The Voltages GitHub issue list and the main Turing Machine issue list are named as the best places to start if a build gets stuck, though the page notes that very few people have ever had difficulty with this module.
+specs: |-
+  - - Stages: 8, with illuminated faders; any number can be active at once
+  - - Outputs: 2 (one normal with a scale control, one inverted)
+  - - Inverted output shift control: offsets the voltage by up to 9 volts
+  - - Control source: driven by the main Turing Machine
+  - - Compatibility: all versions of the Turing Machine; the Mki Turing Machine also requires the Backpack module
+  - - Build: through-hole DIY, suitable as a first DIY project
+io:
+  - key: QiIV0uJY
+    name: CV Output
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: BPSgAZQ9
+    name: Inverted CV Output
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: C8rjL3KG
+    name: Turing Machine Expander Header
+    signalFlow: input
+    category: power
+    type: power
+    connection: idc
+    maxConnections: 1
+    position: Bottom
+links:
+  - url: https://github.com/TomWhitwell/Voltages-Expander
+    type: resource
+    title: Voltages Expander on GitHub
+  - url: https://github.com/tomwhitwell
+    type: resource
+    title: Tom Whitwell on GitHub
+videos:
+  - provider: youtube
+    videoId: -Q6dXbtNh0Q
+    title: Mylar Melodies Ten Years of Turing
+  - provider: youtube
+    videoId: Le26BIqB8Y8
+    title: DivKid explains the Turing Machine & expanders
+  - provider: youtube
+    videoId: WT1mrKtJPiA
+    title: Expanded Turing workout from Mylar Melodies
+  - provider: youtube
+    videoId: 0KoFsnkkJz8
+    title: Original demo of Voltages from 2013

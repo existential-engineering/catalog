@@ -1,0 +1,80 @@
+id: 54tot5fNrbbzTRuNkE845
+name: London Drive
+manufacturer: music-thing-modular
+primaryCategory: overdrive
+categories:
+  - distortion
+  - effect
+  - analog
+  - modular
+capabilities:
+  - overdrive
+  - distortion
+url: https://musicthing.co.uk/London-Drive/
+description: is another simple, great sounding overdrive, this time inspired by the VCS3
+details: |-
+  London Drive is a simple but pleasing distortion circuit for Eurorack, offered as a DIY build that the maker presents as a good way to learn soldering.
+
+  The circuit is based on the external input and mic pre-amp stage of the EMS VCS-3, the classic British synth designed at the EMS studios at 49 Deodar Road, Putney. The same circuit was used in the Synthi-A briefcase synth.
+
+  It is closely related to Mini Drive, which takes its input circuit from a MiniMoog, and it shares that module's two-in, two-out layout so feedback loops are easy to patch. The designer describes the two as sounding different: Mini Drive has a saggy, mid-rangey quality that reacts strangely to large gain changes, while London Drive is clearer, faster, brighter and carries more bass and more treble.
+
+  The design is a simple discrete circuit using three transistors for the audio path and three more to drive an incandescent overdrive bulb. Because the VCS-3 had no level indicator, the bulb circuit is taken from the Moog design instead. Alongside modern transistors there are a few minor changes to the original VCS-3 circuit so it works in this context, which the maker notes will not please purists.
+
+  To make feedback patching easier, the bottom output is inverted and the top output is not. Inversion is handled by a very basic transistor phase splitter, so the two outputs are not identical. The Mini Drive documentation and videos are suggested as a source of patch ideas and feedback tips.
+specs: |-
+  - Format: Eurorack module, DIY build
+  - Circuit: simple discrete design, three transistors for the audio path
+  - Overdrive indicator: three further transistors drive an incandescent overdrive bulb (circuit taken from the Moog design, as the VCS-3 had no level indicator)
+  - Layout: two inputs, two outputs, intended for feedback patching
+  - Outputs: bottom output inverted via a basic transistor phase splitter, top output non-inverted, so the two outputs are not identical
+  - Circuit origin: EMS VCS-3 external input and mic pre-amp stage, with modern transistors and minor changes
+io:
+  - key: yvCpP2Y5
+    name: Audio Input 1
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: zGdoetEM
+    name: Audio Input 2
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: NZsVU7Mb
+    name: Audio Output (Non-Inverted)
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: LsnurUAH
+    name: Audio Output (Inverted)
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: FbZH4c4r
+    name: Eurorack Power Header (16-pin)
+    signalFlow: input
+    category: power
+    type: power
+    connection: idc
+    maxConnections: 1
+    position: Bottom
+links:
+  - url: https://github.com/tomwhitwell
+    type: resource
+    title: Tom Whitwell on GitHub
+videos:
+  - provider: youtube
+    videoId: yrwLULspzpE
+    title: DivKid's brilliant Distortion Masterclass

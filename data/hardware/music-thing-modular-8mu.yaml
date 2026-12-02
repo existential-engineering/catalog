@@ -1,0 +1,74 @@
+id: wxsAwnMy4R1BJd9fNQm_c
+name: 8mu
+manufacturer: music-thing-modular
+primaryCategory: midi-controller
+categories:
+  - midi
+  - control-surface
+url: https://musicthing.co.uk/8mu/
+description: is a hackable midi controller that’s smaller than a credit card
+details: |-
+  8mu is a pocket-sized MIDI controller, slightly smaller than a credit card. It measures 81 x 47mm, with a body 13mm tall or 24mm including the faders and fader caps, and weighs 65g. Eight faders send messages over MIDI, four tiny buttons along the top edge can be configured to send MIDI notes like a keyboard or to send controllers, and LEDs hidden behind the faders glow through the slightly translucent fader tracks to indicate MIDI being sent from a fader and which bank is selected.
+
+  An accelerometer inside the unit measures how the device is being held, creating eight more control signals mapped to gestures such as lifting the front or turning the unit over. The unit holds eight banks of settings, switched with the left and right buttons. A non-slip silicone gel pad can be used to stick an 8mu to the top of a keyboard or another desktop instrument.
+
+  8mu takes power and sends data over USB-C, using only standard USB data lines, so it should work on any USB computer with an adaptor. A USB-C data cable has to be supplied by the user: any data cable works, but the power-only cables sometimes shipped with battery-powered devices will not. A 3.5mm hardware MIDI output can be set to Type A or Type B from the editor under Edit Config. The unit cannot send i2c or CV, a hardware limitation of the physical size because there is no room for further 3.5mm sockets, and at present it cannot send DX7-style sysex codes or high resolution NRPN messages, which are software limitations that a code contribution or alternative firmware could resolve.
+
+  All settings are editable from a web editor, where the browser (Chrome) talks to the 8mu using sysex messages. A quick start guide is printed on the back of the unit and is also published as a quickstart PDF. No code is needed to use 8mu, since it is configurable from the web editor and updated by dragging and dropping files, but it is also designed to be open and hackable, and the v2 version uses the common RP2040 chip.
+
+  8mu comes as a DIY kit: the PCB arrives populated and programmed, and the builder solders on the faders and assembles the whole thing. Kits come with both the standard and Radio Remote front panels. Two versions exist, with units sold after Summer 2026 marked 8mu v2 next to the USB connector; there are no functional differences, and a v1 can have its firmware updated to work as a Radio Remote, with v1 documentation still published separately. The project started in April 2019 after Marc Weidenbaum asked publicly for a very small MIDI controller, and over the following years a simple board with eight faders gained buttons around the edges, an accelerometer, LEDs shining through the faders and a web editor. It was inspired by and built upon the 16n project and is a collaboration between Tom Whitwell and Tom Armitage.
+specs: |-
+  - - Dimensions: 81 x 47 mm
+  - - Height: 13 mm body, 24 mm with faders and fader caps
+  - - Weight: 65 g
+  - - Controls: 8 faders, 4 buttons along the top edge
+  - - Sensor: internal accelerometer providing 8 additional gesture control signals
+  - - Banks: 8 banks of settings, switched with the left and right buttons
+  - - Indicators: LEDs behind the translucent fader tracks
+  - - MIDI output: 3.5 mm, selectable Type A or Type B in the editor
+  - - Connectivity: USB-C for power and data, standard USB data lines only
+  - - Power: USB bus powered over USB-C, no separate power input
+  - - Cable: USB-C data cable required and not supplied; power-only cables will not work
+  - - Processor: RP2040 (v2)
+  - - Configuration: web editor over sysex in Chrome, firmware updated by drag and drop
+  - - Supplied as: DIY kit with populated and programmed PCB, faders soldered and assembled by the builder, standard and Radio Remote front panels included
+  - - Limitations: cannot send i2c or CV; no DX7-style sysex or high resolution NRPN messages
+io:
+  - key: l4PO9LT9
+    name: MIDI Output (3.5mm)
+    signalFlow: output
+    category: midi
+    type: midi
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Right
+  - key: jMm4hUPY
+    name: USB-C
+    signalFlow: bidirectional
+    category: digital
+    type: usb
+    connection: usb-c
+    maxConnections: 1
+    position: Right
+versions:
+  - name: v1
+    description: Original 8mu kit, with its own documentation still published.
+      Firmware can be updated so a v1 works as a Radio Remote.
+  - name: v2
+    description: Sold after Summer 2026, marked 8mu v2 next to the USB connector. No
+      functional differences; uses the RP2040 chip.
+links:
+  - url: https://16n-faderbank.github.io/editor/
+    type: resource
+  - url: https://github.com/tomwhitwell
+    type: resource
+videos:
+  - provider: youtube
+    videoId: Jmn6AmzROg0
+    title: 8mu + Ableton with Mylar Melodies
+  - provider: youtube
+    videoId: _gs63_gteq8
+    title: 8mu with 1010music Bluebox
+  - provider: youtube
+    videoId: 8G757HvfgXg
+    title: Build guide from Exploding Shed

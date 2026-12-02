@@ -1,0 +1,54 @@
+id: 0r3Etc6QQ6za2GaM2n7nX
+name: Spring Reverb Expander
+manufacturer: music-thing-modular
+primaryCategory: utility
+categories:
+  - modular
+  - reverb
+  - spring
+url: https://musicthing.co.uk/Spring-Expander/
+description: experimental flexibility
+details: |-
+  Spring Reverb Expander is a very simple passive 3 HP expander for the revised Spring module. It brings the main reverb module's phono connections to the front panel, which is ideal for smaller cases, and adds a simple mix control for blending a real spring tank with the solid state reverb brick.
+
+  The main reverb module carries its phono sockets on the back, so a reverb tank can be mounted inside a modular case. Often the spring tank is better mounted outside the case, either because the case is small or to keep the springs within reach for stroking, muting or preparing them in some way. This little expander makes that arrangement simple.
+
+  The panel is designed to be reversible, so its orientation can be chosen to suit how the cable runs to the spring tank. The mix pot blends the spring and brick reverbs together, described on the product page as a really nice effect, particularly when using feedback.
+
+  The page documents a patch trick. Used with a brick but with no spring connected to either the front or the back of the module, the spring drive circuit overdrives massively, because the spring pickup forms part of the feedback loop of an op amp and without it the circuit runs at open loop gain. Fading across to the spring while playing with feedback and EQ produces crunchy, squeaky extreme distortion that remains quite controllable from the blend control.
+
+  The build is very simple, just a potentiometer and a couple of wires soldered onto the PCB. Builders who run into trouble are pointed at the Spring Reverb GitHub issues list, with a reminder to search closed issues as well as open ones.
+specs: |-
+  - Format: Eurorack module
+  - Width: 3 HP
+  - Design: passive expander for the revised Spring Reverb module
+  - Panel connections: phono sockets brought to the front panel for the spring tank
+  - Controls: mix pot blending the spring tank with the solid state reverb brick
+  - Panel: reversible, to suit how the cable is arranged to the spring tank
+  - Power: no separate power connection stated, the passive expander is wired to the host Spring Reverb module
+  - Build: a potentiometer and a couple of wires soldered onto the PCB
+io:
+  - key: hLDlaNbK
+    name: Spring Tank Drive (Phono)
+    signalFlow: output
+    category: audio
+    type: phono
+    connection: rca
+    maxConnections: 1
+    position: Bottom
+  - key: 8Lp7Mptw
+    name: Spring Tank Return (Phono)
+    signalFlow: input
+    category: audio
+    type: phono
+    connection: rca
+    maxConnections: 1
+    position: Bottom
+links:
+  - url: https://github.com/TomWhitwell/Spring-Reverb-Mk-2
+    type: resource
+    title: Spring Reverb Mk 2 on GitHub
+videos:
+  - provider: youtube
+    videoId: dQl8YyCtgHE
+    title: DivKid's introduction to the Spring module

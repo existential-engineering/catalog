@@ -1,0 +1,61 @@
+id: F-LlLNYRr0QfzXK4zUZIa
+name: Magnetophon
+manufacturer: music-thing-modular
+primaryCategory: tape
+categories:
+  - modular
+  - preamp
+  - lo-fi
+capabilities:
+  - equalization
+url: https://musicthing.co.uk/Magnetophon/
+description: is a cassette player without the transport mechanism
+details: |-
+  Magnetophon is a cassette player without the transport mechanism: a mono cassette head mounted in the panel together with a NAB equalised amplifier circuit. Rather than playing cassettes conventionally, it is presented as a tool for experiments with tape, such as rubbing old cassette tapes across the panel or attaching a head on a wire to recreate Nam June Paik's Random Access or Laurie Anderson's Tape-Bow Violin.
+
+  NAB stands for National Association of Broadcasters, whose Reel-to-Reel Standard of 1965 specifies how tape heads should be amplified. A tape head plugged into a microphone pre-amp produces a very tinny sound with no low frequencies at all. Tape playback amplifiers, including the one in this module, boost bass by up to 10dB at 16Hz while cutting highs by up to 20dB at 20kHz, the opposite of the curve tape recorders apply when recording.
+
+  The page sets expectations about fidelity: a handheld cassette head rubbing against free-running tape will not sound hi-fi, since head alignment and bias adjustment matter. Normal stereo cassettes carry four signal tracks (left and right forward, left and right backward), so a degree of chaos is expected, and spoken word or language cassettes contain a significant proportion of silence between words.
+
+  Several alternative uses are described. With a reel-to-reel recorder, an external tape head held in a binder clip can act as a holder for tape loops, creating a second output from the loop that is much lower fidelity than the main recorder output but can sound interesting mixed with the original signal. The head inside the panel is fairly impractical for tape use but can potentially read the magnetic strips on credit cards, transit cards and similar, and it will also pick up electromagnetic noise and interference inside a case from switching power supplies, digital modules and colour-changing LEDs.
+
+  The circuit is described as fairly primitive and very high gain, and in some situations, particularly with the internal head, it can oscillate: at audio frequencies this sounds like a whine, while above human hearing it can sound like silence that drowns out the signal the tape head is amplifying. An empty position on the PCB (C7) accepts an extra capacitor, around 470pF, 1nF or more, with higher values reducing overall high frequency response; using the external head, the capacitance of the cable appears to reduce the problem. The build is described as fairly simple but the module as rather exotic, with the GitHub issue list, including closed issues, given as the best source of help.
+io:
+  - key: YHRKTShZ
+    name: External Head Input
+    signalFlow: input
+    category: audio
+    type: instrument
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: eICCYPjc
+    name: Audio Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: JYNQUIP3
+    name: Eurorack Power Header (16-pin)
+    signalFlow: input
+    category: power
+    type: power
+    connection: idc
+    maxConnections: 1
+    position: Bottom
+links:
+  - url: https://github.com/TomWhitwell/Magnetophon
+    type: resource
+videos:
+  - provider: youtube
+    videoId: sFh4UpBmo-Y
+  - provider: youtube
+    videoId: uZ9BOvkQfTw
+  - provider: youtube
+    videoId: BKAYTWHYULU
+  - provider: youtube
+    videoId: HT7xCO0VnVQ
+  - provider: youtube
+    videoId: In47yH80xZM

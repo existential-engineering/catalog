@@ -1,0 +1,81 @@
+id: 1YPhC4P4TZgjFOJwGJgRf
+name: Move
+manufacturer: music-thing-modular
+primaryCategory: routing
+categories:
+  - modular
+  - utility
+url: https://musicthing.co.uk/Move/
+description: is a clicky, meditative motion-sensitive module
+details: |-
+  Move is a motion-sensitive Eurorack module that opens and closes patch connections depending on whether anyone is moving in front of it. The idea came from an episode of Tim Hunkin's The Secret Life of Components about sensors, which covered the PIR sensors found in garden lights that switch on when someone moves nearby. Move uses an actual garden light sensor, so it comes on immediately when it detects movement and then waits a couple of seconds before switching off again.
+
+  The sensor controls a two-channel relay, and the relay acts as a mechanical switch connecting each input with its output. The connection is completely passive, just a wire, so a channel can be patched in either direction and should be a perfect connection with no signal degradation. The relay is audible: the module clicks every time it flips. A cable patched from the 'Move' jack into one of the inputs stops the clicking when the module is not in use.
+
+  Each channel has a switch with two positions. With both switches set to MOVE there is only a connection between input and output while the module detects movement, or during the one to two second delay after movement stops. With the switches set to STOP the behaviour is reversed, and signal only passes while the module detects no movement. An input with nothing plugged into it is normalled to +5V, so the movement itself can be used as a gate signal at the corresponding output.
+
+  The FLIP input overrides the PIR sensor. Feeding it a square wave, an LFO or any other signal flips the relay each time that signal passes above the threshold, which sits around or just below one volt. The relay is fairly fast and can flip at low audio rates, which is very audible from the module itself. For anyone interested in that idea, the page points to the Hack Modular 1606 Electromagnetic Switch and the Geiskes Relay-Perc.
+
+  The original intention behind the module was something slightly meditative: a way to lock a modular system so that getting too close or fiddling with it cuts off the audio, forcing a step back and a listen. Other uses are suggested too, such as running two clocks through the two switches into a single sequencer so that patterns speed up or slow down depending on whether anyone is moving, or turning a modular system into a large, expensive and annoying burglar alarm and cat-frightener. A build guide and a manual are published alongside the module.
+io:
+  - key: jwgZGq1J
+    name: Input 1
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: XPmsqS1D
+    name: Output 1
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: 7oOhIwjj
+    name: Input 2
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: BjnHPHnM
+    name: Output 2
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: 0zWGKZqq
+    name: Flip Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: YWDVx1OP
+    name: Move Output
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: rY4fxtl8
+    name: Eurorack Power Header (16-pin)
+    signalFlow: input
+    category: power
+    type: power
+    connection: idc
+    maxConnections: 1
+    position: Bottom
+videos:
+  - provider: youtube
+    videoId: FNnP84tTSFY
+  - provider: youtube
+    videoId: qqdTFyolurw
