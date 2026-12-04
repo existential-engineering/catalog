@@ -1,0 +1,73 @@
+id: Fh7MXevg5MNKHYZzfaqJg
+name: Clep Diaz
+manufacturer: noise-engineering
+primaryCategory: modular
+categories:
+  - sequencer
+  - modulation
+  - utility
+capabilities:
+  - sequencing
+url: https://noiseengineering.us/products/clep-diaz
+description: Clep Diaz is a compact step CV and LFO generator with tons of
+  function built in. In step and random modes, use the encoder to control the
+  number of steps in the sequence; in LFO mode, the encoder controls the
+  amplitude of the wave.
+details: |-
+  Clep Diaz is a compact step CV and LFO generator with tons of function built in. In step and random modes, use the encoder to control the number of steps in the sequence; in LFO mode, the encoder controls the amplitude of the wave. Toggle the directionality of the sequence: up, down, or up/down to customize the CVs further. CD also gives CV control over the number of steps in the sequence and an end-of-cycle trigger output. Unipolar and bipolar outputs allow maximal control.
+specs: |-
+  - 4 HP Eurorack
+  - Step, random and LFO modes
+  - Sequence direction switchable up, down or up and down
+  - CV control over the number of steps
+  - Separate unipolar and bipolar outputs plus an end-of-cycle trigger
+  - Current draw: +12V 44mA, -12V 10mA
+io:
+  - key: ZTCSfj8R
+    name: Trigger
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: TaXva9am
+    name: Steps CV
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: jM1mFjHI
+    name: Unipolar Output
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: CxJiIh1q
+    name: Bipolar Output
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: t246NQHs
+    name: End of Cycle
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: OwP1E9tY
+    name: Power
+    signalFlow: input
+    category: power
+    type: power
+    connection: idc
+    maxConnections: 1
+    position: Bottom

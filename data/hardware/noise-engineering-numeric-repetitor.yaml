@@ -1,0 +1,106 @@
+id: q_aco_DWrbR4s3p3_4tp5
+name: Numeric Repetitor
+manufacturer: noise-engineering
+primaryCategory: sequencer
+categories:
+  - modular
+  - utility
+  - discontinued
+capabilities:
+  - sequencing
+url: https://noiseengineering.us/products/numeric-repetitor
+description: Numeric Repetitor is an 8HP rhythmic gate generator. A core pattern
+  forms the basis, then variation is achieved by treating this pattern as a
+  binary number and multiplying it by another. NR contains 32 prime rhythms
+  derived by examining all possible rhythms and weeding out bad ones via
+  heuristic.
+details: |-
+  Numeric Repetitor is an 8HP rhythmic gate generator. A core pattern forms the basis, then variation is achieved by treating this pattern as a binary number and multiplying it by another. NR contains 32 prime rhythms derived by examining all possible rhythms and weeding out bad ones via heuristic. Three of the outputs are variable by knob or CV. It requires only a beat clock to run, but also includes a measure / reset input to make sure all your parts remain in sync.
+specs: |-
+  - 8 HP Eurorack panel width
+  - Current draw: +12V 50mA, -12V 5mA
+  - Four-channel rhythmic gate generation from binary arithmetic
+  - 32 prime rhythms as pattern sources
+  - Three of the four outputs are variable by knob or CV
+  - Runs from a beat clock, with a measure and reset input for keeping parts in sync
+io:
+  - key: hn6saz8k
+    name: Clock Input
+    signalFlow: input
+    category: audio
+    type: clock
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: Su8xI0Aq
+    name: Measure / Reset Input
+    signalFlow: input
+    category: audio
+    type: clock
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: K6qaTwnJ
+    name: Variation CV Input 1
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: DmOSDDuA
+    name: Variation CV Input 2
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: 17HKvTag
+    name: Variation CV Input 3
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: yfA3ioxC
+    name: Gate Output 1
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: Ba2wCd7l
+    name: Gate Output 2
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: LsrFO1dn
+    name: Gate Output 3
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: ZTvpvgoh
+    name: Gate Output 4
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: xx9QoIea
+    name: Power
+    signalFlow: input
+    category: power
+    type: power
+    connection: idc
+    maxConnections: 1
+    position: Bottom

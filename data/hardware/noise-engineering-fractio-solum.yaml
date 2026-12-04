@@ -1,0 +1,86 @@
+id: tc3fPGHuE6L1oL8Ev1xQ5
+name: Fractio Solum
+manufacturer: noise-engineering
+primaryCategory: utility
+categories:
+  - modular
+  - discontinued
+url: https://noiseengineering.us/products/fractio-solum
+description: Fractio Solum is a simple and easy-to-use clock divider/multiplier.
+  Patch a clock to the In jack, dial in a fraction with the encoder, and you're
+  off! CV over ratio opens up an extra level of clocking and sequencing power.
+details: |-
+  Fractio Solum is a simple and easy-to-use clock divider/multiplier. Patch a clock to the In jack, dial in a fraction with the encoder, and you're off! CV over ratio opens up an extra level of clocking and sequencing power. Fractio Solum also includes a mute feature, a reset input, outs that further divide and multiply the selected ratio by 2, and a BOC output that outputs a trigger each time the division starts a cycle.
+specs: |-
+  - Size: 4 HP Eurorack
+  - Current draw: +12V 50 mA, -12V 14 mA
+io:
+  - key: ffExcCDv
+    name: In
+    signalFlow: input
+    category: audio
+    type: clock
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: HrAjwnSL
+    name: Reset
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: VCM8RMrY
+    name: Ratio CV
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: rGoqzjH5
+    name: Out
+    signalFlow: output
+    category: audio
+    type: clock
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: kQGenzJ3
+    name: Divide Out
+    signalFlow: output
+    category: audio
+    type: clock
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: udNtOPTN
+    name: Multiply Out
+    signalFlow: output
+    category: audio
+    type: clock
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: bE2aha3j
+    name: BOC Out
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: qgP20OAr
+    name: Power
+    signalFlow: input
+    category: power
+    type: power
+    connection: idc
+    maxConnections: 1
+    position: Bottom
+variants:
+  - name: Black
+    slug: black
+  - name: Silver
+    slug: silver
