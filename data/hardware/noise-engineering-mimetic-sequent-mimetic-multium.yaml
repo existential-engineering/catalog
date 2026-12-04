@@ -26,6 +26,41 @@ specs: |-
   - Three storable and editable patterns, switchable on the single output
   - Mimetic Multium expander outputs all three patterns simultaneously plus four randomized rhythm sources
 io:
+  - name: Beat Clock Input
+    signalFlow: input
+    category: audio
+    type: clock
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - name: Measure Trigger Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - name: CV In
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - name: Random CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - name: Pattern CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
   - key: EtDyrpbF
     name: CV Output
     signalFlow: output
@@ -88,6 +123,13 @@ io:
     category: audio
     type: cv/gate
     connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - name: Expander Header
+    signalFlow: output
+    category: digital
+    type: proprietary
+    connection: idc
     maxConnections: 1
     position: Bottom
   - key: KI6j333L

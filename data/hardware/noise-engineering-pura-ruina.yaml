@@ -25,6 +25,20 @@ specs: |-
   - Three full-wave rectifier stages, each with a level control and matching CV input
   - Individual output per stage plus a Sum output fed by all three stages
 io:
+  - name: Audio Input
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - name: Dry CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
   - key: I4U0rLhL
     name: Stage 1 CV Input
     signalFlow: input
@@ -46,6 +60,20 @@ io:
     signalFlow: input
     category: audio
     type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - name: All CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - name: Dry Output
+    signalFlow: output
+    category: audio
+    type: line
     connection: 1/8-inch
     maxConnections: 1
     position: Bottom
