@@ -1,0 +1,57 @@
+id: tdkq_W9RLbsZ7iXpBJjO1
+name: Bin Seq
+manufacturer: noise-engineering
+primaryCategory: modular
+categories:
+  - discontinued
+  - sequencer
+  - utility
+capabilities:
+  - sequencing
+url: https://noiseengineering.us/products/bin-seq
+description: "Bin Seq is an 8-step switchable trigger/gate sequencer. Each
+  switch has three positions: off, short gate, or tied gate. The Reset input
+  allows you to make the sequence as short as you want."
+details: |-
+  Bin Seq is an 8-step switchable trigger/gate sequencer. Each switch has three positions: off, short gate, or tied gate. The Reset input allows you to make the sequence as short as you want.
+
+  Using eight illuminated buttons, Bin Seq lets you create and manipulate trigger sequences by turning steps on and off, with each active step contributing to the resulting rhythmic pattern. It can function as a straightforward trigger sequencer, clock divider, or complex pattern generator, making it equally useful for percussion sequencing, modulation timing, and logic-based patches.
+specs: |-
+  - 4 HP Eurorack
+  - Eight steps, each switchable between off, short gate and tied gate
+  - Eight illuminated buttons
+  - Reset input shortens the sequence to any length
+  - Current draw: +12V 30mA, -12V 8mA
+io:
+  - key: RTvDTX6j
+    name: Clock
+    signalFlow: input
+    category: audio
+    type: clock
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: xSIJurBy
+    name: Reset
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: FJJK5tXa
+    name: Gate Output
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: q2X4PwVg
+    name: Power
+    signalFlow: input
+    category: power
+    type: power
+    connection: idc
+    maxConnections: 1
+    position: Bottom
