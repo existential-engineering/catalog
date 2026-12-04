@@ -1,0 +1,152 @@
+id: waQfG-hjGr9z-MODNQvaG
+name: Mono
+manufacturer: norand
+primaryCategory: synthesizer
+categories:
+  - analog
+  - subtractive
+  - sequencer
+capabilities:
+  - subtractive-synthesis
+  - fm-synthesis
+  - filter
+  - sequencing
+url: https://norand.io/mono
+description: Mono is an analog monophonic synthesizer with a large set of
+  performance-oriented digital features, built around an all-analog signal path
+  of original discrete circuit blocks. Every synth parameter has its own
+  modulator and envelope, and a 64-step sequencer records notes, parameter
+  offsets and automation.
+details: |-
+  Mono is an analog monophonic synthesizer with a large set of performance-oriented digital features. The signal path is entirely analog, built from original discrete circuit blocks rather than cloned designs, and each block is voltage-controlled by digital-to-analog converters so that every parameter can be driven and modulated at audio rate. A 480 MHz microcontroller computes those control voltage outputs.
+
+  The interface is split into three blocks. The synthesis block holds two analog oscillators with quantized frequency from C0 to C8, bipolar detune over two semitones and a waveform control that fades continuously from sine through triangle and square to sawtooth. A mixer sets how much of each oscillator feeds the filter, which is a three-cell 18 dB state-variable design whose Color control fades continuously between band-pass, low-pass and high-pass output and which self-oscillates at maximum resonance. An ADSR main envelope and a digitally controlled output volume complete the chain, and thru-zero frequency modulation plus hard sync from oscillator 1 to oscillator 2 extend the pair toward west coast techniques.
+
+  The modulation block gives each of the 18 synth parameters its own X-Modulator and X-Envelope, selected by nudging that parameter's knob rather than by menu diving. That comes to 18 modulators and 14 AD envelopes. The X-Modulator runs as an LFO, a synced LFO or a tuned audio-rate oscillator with sine, triangle, square, sawtooth and sample-and-hold waves, and the X-Envelope is a bipolar AD envelope that can also be routed to the X-Modulator amount.
+
+  The sequencer block records and edits patterns of up to 64 steps, where each step can carry a note trig, up to 48 parameter offsets, ratchet, slide, accent, microshift, probability and a mute. Automations are offsets from the current potentiometer position rather than fixed step locks, so the performer can keep moving the controls while a pattern plays. Memory holds 32 projects of 64 patterns each, with 40 Mod Notes and 4 custom scales per project, and every sequencer action can be undone or redone for up to 1024 events. Song mode, live mode, loop mode, nine play styles, three pattern switch modes, pattern morphing and a set of randomizers sit on top.
+
+  Clock comes from the internal clock, from MIDI, from USB or from the CV clock input, with a reset input that restarts the pattern. Alongside the balanced 1/4-inch TRS main output, the panel carries CV, gate and accent outputs plus a configurable CV2 output on Eurorack jacks, MIDI in, out and thru on DIN sockets, and USB for clock, MIDI parameter control, sysex project dump and receive, and firmware updates.
+specs: |-
+  - All-analog signal path with original discrete circuit blocks, voltage-controlled by digital-to-analog converters
+  - 480 MHz microcontroller generating the control voltages
+  - 2 analog oscillators, quantized frequency from C0 to C8, bipolar detune over two semitones, continuously variable waveform from sine to triangle to square to sawtooth
+  - Thru-zero frequency modulation from oscillator 1 to oscillator 2, plus hard sync
+  - Three-cell 18 dB slope state-variable filter, cutoff from C-1 to C10, continuously variable band-pass to low-pass to high-pass output, stable self-oscillation at maximum resonance, bipolar envelope amount and keyboard follow
+  - Exponential ADSR main envelope that behaves as an AD envelope when the gate is shorter than the attack time
+  - 18 synth parameters, each with a dedicated X-Modulator and X-Envelope (18 modulators, 14 AD envelopes)
+  - X-Modulator with LFO, synced LFO and audio-rate types and sine, triangle, square, sawtooth and sample-and-hold waves
+  - Sequencer with up to 64 steps per pattern, each step holding note and trigger, parameter states, continuous automation, ratchet, slide, accent, microshift, probability and mute
+  - Up to 48 parameter offsets per step
+  - Memory for 2048 sequences plus sound presets, as 32 projects of 64 patterns each
+  - 40 Mod Notes and 4 custom scales per project, alongside 16 fixed scales with optional scale autoquantize
+  - Undo and redo of up to 1024 events
+  - Nine play styles, three pattern switch modes, song mode, live mode, loop mode and pattern morphing
+  - Duophonic mode with an independent pitch per oscillator
+  - Clock source selectable between internal, MIDI, USB and CV clock input, with CV reset or trigger input
+  - MIDI parameter control over CC, program change for pattern selection, and sysex project dump and receive
+  - Firmware updates over USB from a standard .syx file
+  - Included PSU power adapter
+io:
+  - key: 7Cg6DDHI
+    name: Main Output (Balanced TRS)
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: 7xxiQqbZ
+    name: CV Out (1V/Oct Pitch)
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Right
+  - key: TpGNcazH
+    name: CV2 Out (Configurable Source)
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Right
+  - key: d3xmnjCP
+    name: Gate Out
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Right
+  - key: Xmx5ejsq
+    name: Accent Out (5V Gate)
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Right
+  - key: L8Uxdh8q
+    name: Clock Input
+    signalFlow: input
+    category: audio
+    type: clock
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Right
+  - key: bJbRvO4f
+    name: Reset Input
+    signalFlow: input
+    category: audio
+    type: clock
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Right
+  - key: b93aG1HD
+    name: MIDI In
+    signalFlow: input
+    category: midi
+    type: midi
+    connection: 5-pin din
+    maxConnections: 1
+    position: Right
+  - key: CgaY1vJn
+    name: MIDI Out
+    signalFlow: output
+    category: midi
+    type: midi
+    connection: 5-pin din
+    maxConnections: 1
+    position: Right
+  - key: rfJ1MIp8
+    name: MIDI Thru
+    signalFlow: output
+    category: midi
+    type: midi
+    connection: 5-pin din
+    maxConnections: 1
+    position: Right
+  - key: p7ne5bN6
+    name: USB 2.0 (Computer Host)
+    signalFlow: bidirectional
+    category: digital
+    type: usb
+    connection: usb-b
+    maxConnections: 1
+    position: Right
+  - key: 7SiJfz6L
+    name: DC In
+    signalFlow: input
+    category: power
+    type: power
+    connection: barrel
+    maxConnections: 1
+    position: Right
+versions:
+  - name: "2.0"
+links:
+  - url: https://norand.io/mono/manual
+    type: resource
+    title: Mono manual

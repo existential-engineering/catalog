@@ -1,0 +1,159 @@
+id: dVhkZM1ya8nrn29koDN7l
+name: Morphos
+manufacturer: norand
+primaryCategory: modular
+categories:
+  - synthesizer
+  - analog
+  - fm
+capabilities:
+  - fm-synthesis
+url: https://norand.io/morphos
+description: Morphos is a complex VCO Eurorack module with two analog
+  oscillators, 3D morphing touch strips, three CV modulation modes and
+  through-zero FM.
+details: |-
+  Morphos is a digitally controlled dual VCO in a 28HP Eurorack panel. The analog synthesis engine is not driven directly by the knobs and CV inputs: those are read by a microcontroller, which outputs control voltage through a high-speed, high-definition digital-to-analog converter. That arrangement gives an analog oscillator pair the precise calibration, internal digital modulation, presets and morphing usually associated with a digital oscillator.
+
+  The synthesis core is a pair of all-analog oscillators with continuously variable waveforms, internally routed through-zero frequency modulation and soft sync. The oscillators are built around a discrete asymmetric integrator, so the triangle core is slightly skewed and the triangle and sine waves carry richer harmonic content. The Wave control fades smoothly from sine to triangle to square to sawtooth, the Freq knob adjusts semitone-quantized pitch from C0 to C9, and Detune covers plus or minus two semitones. An active calibration system tracks over 10 octaves even at a high TZFM ratio.
+
+  Each oscillator carries a touch strip of four preset slots, built from four FSR sensors that read vertical, horizontal and pressure information from the pressure distribution of a finger. Presets are organized as four banks per oscillator, each with X, Y and Z layers of four slots, for 48 presets per oscillator, and a preset stores knob positions along with every modulation parameter. A fourth white layer is a performance-only layer where each parameter is calculated as a ratio of the six closest presets in the 3D morph space, so a finger moving horizontally and in pressure morphs in three dimensions at once.
+
+  Morphing can also be sequenced from CV. The X and Y morph inputs are scaled from -5V to +5V and the Z input from 0V to 5V, and once jacks are connected the CV takes over from the morph strips. A Track plus Sync combination enables dual morphing mode, where one morphing event, on a strip or from CV, morphs both oscillators.
+
+  Norand's Contextual Modulation system gives every synthesis parameter its own modulation path, so no extra rack space is needed for modulation sources. Tapping the switch above a parameter's CV input selects the parameter, and tapping again cycles its three modes: attenuverter, where the input is multiplied by the bipolar amount knob; modulator, where an internal oscillator with four waveforms runs as an LFO from 40s to 0.1s or as a VCO from 8Hz to 8kHz, optionally following the analog oscillator's frequency; and ping envelope, where a 5V trigger at the CV input fires a decay envelope whose level and decay are set by the amount and rate knobs. On the V/Oct input the amount knob instead selects quantized response curves of 4V, 2V, 1V, 1/2V and 1/4V per octave for microtonal or wider-than-semitone steps.
+specs: |-
+  - Fully analog signal path with two analog oscillators
+  - Continuously variable waveform: sine, triangle, square, sawtooth
+  - Thru-zero frequency modulation via four-quadrant multiplier, bipolar amount
+  - Soft sync (osc1 syncs osc2) and oscillator tracking (osc2 tracks osc1)
+  - Semitone-quantized frequency control from C0 to C9, detune range plus or minus 2 semitones
+  - Active calibration tracking over 10 octaves, even at high TZFM ratio
+  - Contextual Modulation: 8x dedicated ping envelopes, 8x dedicated modulators
+  - Modulator: 4 waveforms, type settings Free / Synced / Audio-Rate, audio-rate anti-aliased and quantized to OSC1, free rate 0.1 to 80 seconds
+  - Envelope: decay segment from 10us to 20s
+  - Memory storage: 4 banks, 3 layers per bank, 4 presets per layer
+  - Three morphing layers (X, Y, Z) plus a fourth 3D morphing performance layer
+  - Eurorack level audio outputs: 10Vpp maximum, 1000 Ohm output impedance
+  - CV outputs: -5V/+5V voltage range, 1V/oct resolution of 3 cents of a semitone
+  - CV input range plus or minus 5V; morph X and Y plus or minus 5V, morph Z 0 to 5V
+  - Power draw: +12V 460mA, -12V 90mA, +5V 0mA
+  - Width 28HP, height 3U, depth 25mm
+  - 2-year Norand warranty
+io:
+  - key: 41HstuFA
+    name: OSC1 V/Oct CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: K6V0gnGA
+    name: OSC1 Detune CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: gDzaBgx8
+    name: OSC1 Wave CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: ifEx2V7e
+    name: OSC1 TZFM CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: GV1kqHcd
+    name: OSC2 V/Oct CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: JLQqGBUC
+    name: OSC2 Detune CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: WZ6gi4Vw
+    name: OSC2 Wave CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: 2i0nKOB1
+    name: OSC2 TZFM CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: kp8b9sU7
+    name: Morph X CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: Yq7jOA4u
+    name: Morph Y CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: 0ZktuWjx
+    name: Morph Z CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: 0ShnAcDI
+    name: OSC1 Audio Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: ZZpfHgQx
+    name: OSC2 Audio Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: FFfmpbkm
+    name: Eurorack Power Header (+12V 460mA, -12V 90mA, +5V 0mA)
+    signalFlow: input
+    category: power
+    type: power
+    connection: pin-header
+    maxConnections: 1
+    position: Bottom
+links:
+  - url: https://norand.io/morphos/manual
+    type: resource
+    title: Morphos manual
