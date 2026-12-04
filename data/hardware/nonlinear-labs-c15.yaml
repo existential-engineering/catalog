@@ -1,0 +1,181 @@
+id: KlsL4pcBTIJcnjmrwDm6F
+name: C15
+manufacturer: nonlinear-labs
+primaryCategory: synthesizer
+categories:
+  - keyboard
+  - digital
+  - fm
+capabilities:
+  - fm-synthesis
+  - ring-modulation
+  - filter
+  - chorus
+  - flanger
+  - phaser
+  - tremolo
+  - cabinet-simulation
+  - amp-modeling
+  - delay
+  - reverb
+  - detune
+url: https://www.nonlinear-labs.de/c15/c15.html
+description: The C15 is a keyboard instrument made for performing musicians. Its
+  character stems from a puristic digital engine which produces a unique palette
+  of sounds seamlessly spanning from organic and acoustic to experimental and
+  electronic.
+details: |-
+  With its top-quality keybed, dual full-length ribbons, special pitch bender, and four pedal connections the C15 is designed for real-time performance, making it more like a traditional musical instrument than a typical synthesizer. The primary goal of the development was to give musicians exceptional control over the dynamics of the sound engine via key velocity, and the ability to shape the tones via the hardware controls.
+
+  Wood is used for most of the housing, with the rest made of steel or aluminium. The concept features a two-part design: the compact base unit is for playing and includes all performance elements as well as the sound engine and audio components, and it can be detached from the panel unit and played autonomously. The panel unit is for detailed parameter control and sound design, with a haptic layout based on the principle of muscle memory.
+
+  The C15 is a polyphonic instrument based on digital sound synthesis rather than analog modelling or sample playback. The only signal sources are two sine wave oscillators, connected to each other and to a feedback bus for phase modulation, with their signals processed by two wave-shapers, a comb filter, a multi-mode filter, and a chain of five stereo effects. Two mixers combine signals from different points in the structure and forward their sum to the effects section and to the feedback bus.
+
+  The musician can make use of up to 8 physical controls: aftertouch, a pitchbend lever, two ribbons and up to four pedals, all freely mappable to the six Macro Controls through a coefficient matrix. The 61-note keybed is a semi-weighted Fatar model with long key arms, and each of the two 800 mm ribbons carries an indicator bar of 33 LEDs and can run in absolute or relative mode with optional return-to-center behaviour.
+
+  Beyond the hardware panels, a graphical user interface can be displayed and edited on any device with a browser and Wi-Fi, optimized for touch screens with zoom and pan gestures. An advanced preset system allows unlimited banks and presets with tagging and search, and tree-based undo and redo covers all user interactions including parameter editing. The C15 did not originally support MIDI; USB MIDI was added in 2021, with a High Resolution Mode raising control resolution from 7 bits to 14 bits.
+specs: |-
+  - 2 Oscillators (sine wave, adjustable jitter/noise)
+  - Phase modulation: Self, A to B, B to A, via the Shapers, and by the feedback signal
+  - 2 Shapers (sine curve, adjustable folding and asymmetry)
+  - Ring Modulator
+  - Comb Filter (tunable, with allpass and lowpass)
+  - State Variable Filter (2 to 4 poles, multi-mode, spread cutoffs, FM)
+  - Feedback Mixer (4 inputs, shaper for the sum)
+  - Feedback bus with 4 destinations
+  - Output Mixer (4 inputs, stereo output, shaper for the sum)
+  - 3 ADBDSR Envelopes, adjustable Attack Curve
+  - Velocity amounts for envelope levels and all times, note-off velocity applicable to release times
+  - 24-voice polyphony, Split and Layer modes for two Parts of 12 voices
+  - Unison: 2 to 24 voices, adjustable detune, phase and pan spreading
+  - Monophonic mode, adjustable priority, legato modes, and glide time
+  - Micro-tuning for the 12 steps of the octave
+  - 5 Stereo Effects: Flanger/Chorus/Phaser/Tremolo, Cabinet (amp simulation), 8-pol Gap/Band Filter, Echo, Reverb
+  - Parameter resolution: typically 1000 steps (250 to 15000 steps)
+  - 6 Macro Controls, each can be routed to up to 185 target parameters
+  - 61-key Fatar TP/8S keybed with semi-weighted long-arm keys
+  - Two 800 mm ribbons (touch strips), each with 33 LEDs, routable to two pairs of virtual ribbons
+  - Ribbon modes: absolute, relative, combinable with return-to-center
+  - Lever (magnetic force loaded) for pitchbending and similar applications
+  - Aftertouch (global)
+  - Resolution of velocity, ribbons, bender, aftertouch, pedals: 4000 steps
+  - 96 high-quality buttons for quick access to all parameters
+  - Magnetic front panel foils are replaceable to support future synthesis engines
+  - The base unit can be used without the panel unit
+  - Graphical user interface, available in the browser on WiFi-enabled devices, designed for mouse and touch input
+  - Preset system: unlimited banks and presets per bank, comment and color tag per preset, search, comparison, morphing transition
+  - Unlimited undo for all user interactions with multiple editing branches (tree view)
+  - Continuous digital audio capture: permanent lossless recording of the digital output into a ring buffer, at least 80 min of FLAC-compressed audio, with browser-based review, play-back and download as WAV or FLAC
+  - High resolution (14-bit) option for MIDI velocities and control values
+  - Base unit only: 900 x 290 x 100 mm (width x depth x height), 10.5 kg
+  - Including panel unit: 900 x 410 x 160 mm (width x depth x height), 13.5 kg
+io:
+  - key: N8300SDJ
+    name: Line Output Left (TRS)
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: 3YG80XGj
+    name: Line Output Right (TRS)
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: 4IyCOd2t
+    name: Line Output Left (XLR)
+    signalFlow: output
+    category: audio
+    type: line
+    connection: xlr
+    maxConnections: 1
+    position: Right
+  - key: u7Dc3fcc
+    name: Line Output Right (XLR)
+    signalFlow: output
+    category: audio
+    type: line
+    connection: xlr
+    maxConnections: 1
+    position: Right
+  - key: ZOPmX5nA
+    name: Headphones Output
+    signalFlow: output
+    category: audio
+    type: headphone
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Left
+  - key: lub1ql4M
+    name: Pedal, Switch or CV Input 1
+    signalFlow: input
+    category: audio
+    type: expression
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: tvWD7qyo
+    name: Pedal, Switch or CV Input 2
+    signalFlow: input
+    category: audio
+    type: expression
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: h1sXET8F
+    name: Pedal, Switch or CV Input 3
+    signalFlow: input
+    category: audio
+    type: expression
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: RIPVNh8L
+    name: Pedal, Switch or CV Input 4
+    signalFlow: input
+    category: audio
+    type: expression
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: HJKtT6jv
+    name: USB Host Connector
+    signalFlow: bidirectional
+    category: digital
+    type: usb
+    connection: usb-a
+    maxConnections: 1
+    position: Right
+  - key: prUMv7fS
+    name: Power Input
+    signalFlow: input
+    category: power
+    type: power
+    connection: proprietary
+    maxConnections: 1
+    position: Right
+variants:
+  - name: Cherry Wood
+links:
+  - url: https://www.nonlinear-labs.de/c15/features/features.html
+    type: resource
+    title: C15 Features
+  - url: https://www.nonlinear-labs.de/c15/tech-data/tech-data.html
+    type: resource
+    title: C15 Technical Data
+  - url: https://www.nonlinear-labs.de/c15/demo/demo-product/demo-product.html
+    type: resource
+    title: C15 Demos
+  - url: https://www.nonlinear-labs.de/c15/reviews/reviews.html
+    type: resource
+    title: C15 Reviews
+  - url: https://www.nonlinear-labs.de/support/support.html
+    type: resource
+    title: Support
+  - url: https://www.nonlinear-labs.de/presets/presets.html
+    type: resource
+    title: Presets
