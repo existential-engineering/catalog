@@ -1,0 +1,77 @@
+id: nmH03B-bjDh5CzZLnlC-u
+name: N90-DRC/500
+manufacturer: phoenix-audio
+primaryCategory: compressor
+searchTerms:
+  - N90-DRC
+  - N90 DRC 500
+  - N90
+categories:
+  - gate
+  - dynamics
+  - outboard
+  - analog
+capabilities:
+  - compression
+  - gating
+  - saturation
+url: https://phoenixaudio.com/product/n90-drc-500/
+description: Mono 500-series Class-A compressor and gate with a progressive
+  control circuit, variable or automatic release, an external key input for the
+  gate and link capability across up to eight units.
+details: |-
+  The N90-DRC/500 is a dynamic control module with a design Phoenix Audio developed over 20 years ago, reflecting a subtler approach to compression than most current designs. It can be pushed for sonic artifacts, but it is aimed at transparent, musical dynamic control and gating.
+
+  The 100% Class-A circuit is built around the wide-open sounding transformerless input stage and the DSOP-2 output amplifier with its custom-wound DB694 output transformer. The compressor and gate are forgiving and intuitive to use because of the gradual, progressive behaviour of the control circuit: gain reduction begins well below the threshold and continues beyond it, so there is no sudden grabby change in dynamics.
+
+  Ratios run from 2:1 to 8:1 and are designed for mellow, transparent compression, although the higher ratios produce a fair amount of limiter-style artifacts, especially with the attack switched to fast and the release time worked by hand. Driving more signal into the N90 brings a range of tones out of the DSOP-2 output stage, from crystal clean to warm Class-A saturation, and the transition from transparent to obvious compression and output-stage saturation is a smooth one.
+
+  The gate was designed just before the industry largely abandoned analog tape and is intended to be subtle and musical. Its release function combines a hold time followed by a fade time, which suits standard noise gating as well as more subtle control of ambience levels against the main signal. An external key input allows the gate to be triggered from another signal.
+
+  Up to eight N90-DRC/500s can be linked together so that the compressor and gate functions are controlled from one unit, which covers simple stereo setups as well as more elaborate scenarios where multiple channels are triggered by external key inputs.
+specs: |-
+  - 100% Class-A circuit with transformerless input stage
+  - Class-A DSOP-2 output amplifier with custom-wound DB694 output transformer
+  - Compressor threshold: +10 to -30
+  - Compressor ratio: 1.5:1 up to 8:1
+  - Compressor release: gain-dependent automatic setting, or variable from 0.1 sec to 3 sec
+  - Fast switch toggles attack time from normal (15ms) to fast (1ms)
+  - Up to +15dB of make-up gain, post-gate
+  - Gate threshold: +10 to -40
+  - Gate key switch selects input signal or an external key signal for the gate detector
+  - Gate release: 0.1 seconds to 2 seconds with a hold-then-fade topology
+  - Up to eight units can be linked for control from a single module
+  - 24V internal PSU rather than the 16V that is standard for 500-series frames
+io:
+  - key: cPWQ4ckD
+    name: Line Input
+    signalFlow: input
+    category: audio
+    type: line
+    connection: edac
+    maxConnections: 1
+    position: Bottom
+  - key: rGwvcGEo
+    name: External Key Input
+    signalFlow: input
+    category: audio
+    type: line
+    connection: edac
+    maxConnections: 1
+    position: Bottom
+  - key: zaqGHufc
+    name: Line Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: edac
+    maxConnections: 1
+    position: Bottom
+  - key: oNVk7clB
+    name: Power Input
+    signalFlow: input
+    category: power
+    type: power
+    connection: edac
+    maxConnections: 1
+    position: Bottom

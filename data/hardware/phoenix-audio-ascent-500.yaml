@@ -1,0 +1,90 @@
+id: a5JZ5fuXUoW7jSviJi_Ui
+name: Ascent 500
+manufacturer: phoenix-audio
+primaryCategory: preamp
+categories:
+  - outboard
+  - modular
+  - di-box
+capabilities:
+  - equalization
+  - filter
+  - saturation
+url: https://phoenixaudio.com/product/ascent-500/
+description: The Ascent 500 is the 500-series module version of Phoenix Audio's
+  Ascent Class-A mic preamp, a single channel with a transformerless mic input
+  stage, a front-panel high impedance DI, a vocal shaping EQ and a 24V internal
+  supply rather than the 16V standard of a Lunchbox rack.
+details: |-
+  The Ascent 500 takes a modern approach to Class-A circuit design, covering ultra-clean sounds suitable for audiophile recordings through to the warm, saturated tones reminiscent of the most heralded vintage UK designs.
+
+  The electronically balanced, transformerless mic input circuit is specified for fast transients and the full frequency spectrum, from sub-bass to the top of the air band, while keeping the full, warm character associated with Class-A mic preamps. Phoenix Audio states it outperforms transformer-based designs in both frequency response and slew rate, and its very high 10K mic impedance is intended for ribbon and dynamic microphones such as the Shure SM7B.
+
+  The custom-wound DB694 output transformer is coupled to the proprietary, fully discrete DSOP-2 output amplifier, a direct descendant of the TF1 amp that Phoenix Audio designers Shaun Leveque and David Rees originally developed as an upgrade for vintage Neve modules. Driving that stage harder moves the tone from ultra-clean to saturated.
+
+  Gain is set with a stepped input gain control offering up to 70dB, a pad, and a variable output fader that adds a further 10dB, so the amount of DSOP-2 output drive is dialled in without a complex gain architecture.
+
+  A Vari-Filter control provides a variable high pass filter from 45Hz to 250Hz for shaping tones of all types.
+
+  The vocal shaping EQ is aimed at the vocalist, with a selectable frequency switch covering 10K, 15K and the Phoenix sheen band at 25K, and a wide gain range that Phoenix Audio describes as staying musical rather than harsh.
+
+  The module is built with a 24V supply so it is not limited by the 16V that is standard in a Lunchbox rack.
+specs: |-
+  - 500-series format module, single channel
+  - Class-A transformerless, true-balanced mic input stage
+  - Transformer-balanced DSOP-2 Class-A discrete output stage with custom-wound DB694 output transformer
+  - 10K mic input impedance
+  - Microphone input on XLR at the rear panel of the API rack
+  - Output connection on XLR at the rear panel of the API rack
+  - High input impedance DI on a mono 1/4-inch jack, front panel
+  - DI stage gain, maximum 30dB
+  - Mic preamp gain range -30dB to -70dB in 5dB steps, with 10dB more available on the output fader
+  - -15dB input pad
+  - -30dB push-button Mic/Line switch (mic input)
+  - Vocal shaping EQ: 16dB of boost or cut on a selectable frequency switch, 10K, 15K and sheen (25K)
+  - Variable high pass filter on push-button switch, roll-off -6dB per octave, 45Hz to 250Hz
+  - High pass filter on push-button switch, 120Hz at 6dB per octave
+  - Switchable 48V phantom power on push-button switch
+  - Phase reverse on push-button switch
+  - Mute on push-button switch
+  - LED gain metering (green = -2dBu, +4dBu and 0dBu, yellow = +13dBu, red = +16dBu)
+  - Maximum output +26dBu at 1kHz
+  - Noise -90dB, 20Hz to 20kHz
+  - Typical headroom +26dB on the mic preamp stage
+  - Frequency response, mic input stage: -0.4dB at 40Hz, -0.3dB at 25kHz
+  - Frequency response, DI input stage: -0.3dB at 40Hz, -0.5dB at 25kHz
+  - Frequency response, Class-A DSOP-2 output stage: 20Hz to 20kHz +/- 0.5dB
+  - 24V internal PSU, rather than the 16V standard Lunchbox voltage
+io:
+  - key: zi3xPUTu
+    name: Mic Input
+    signalFlow: input
+    category: audio
+    type: mic
+    connection: xlr
+    maxConnections: 1
+    position: Bottom
+  - key: bNapFOsv
+    name: DI Input
+    signalFlow: input
+    category: audio
+    type: instrument
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Bottom
+  - key: 19NYCang
+    name: Line Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: xlr
+    maxConnections: 1
+    position: Bottom
+  - key: la6P6ZDZ
+    name: Rack Power
+    signalFlow: input
+    category: power
+    type: power
+    connection: edac
+    maxConnections: 1
+    position: Bottom
