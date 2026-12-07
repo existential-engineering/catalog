@@ -1,0 +1,97 @@
+id: PD2e7_bJ-ULF1APBd_ZU7
+name: Tremvelope
+manufacturer: pigtronix
+primaryCategory: tremolo
+categories:
+  - pedal
+  - modulation
+  - effect
+  - analog
+  - stereo
+  - guitar
+capabilities:
+  - tremolo
+  - auto-pan
+url: https://www.pigtronix.com/pedals/tremvelope/
+description: Tremvelope puts a new spin on a classic effect. This tremolo pedal
+  allows the dynamics of your playing to change the speed and depth of the
+  effect.
+details: |-
+  Tremvelope is a high fidelity optical tremolo with stereo panning outputs that lets playing dynamics reshape the effect. Its audio path is modulated by SPEED, DEPTH and WAVEFORM controls, giving a range of traditional tremolo textures before any envelope tracking is engaged.
+
+  With the envelope switched on, the tremolo responds to what is played. The SPEED and DEPTH knobs can each be assigned to increase or decrease in response to the strength of the incoming instrument signal, with the change starting from wherever the knob is set and moving independently in the assigned direction.
+
+  An ACCELERATION switch sets how quickly the tremolo responds to changes in playing, and a SENSITIVITY knob controls how much of an increase in signal is needed to move the tremolo settings.
+
+  Expression pedal inputs for speed and for volume / pan add external foot control, and a TRIGGER input allows the pedal to sit late in an effects chain while a clean signal, or even a different instrument, drives the envelope directly.
+specs: |-
+  - Optical tremolo circuit with stereo panning outputs
+  - SPEED, DEPTH and WAVEFORM controls
+  - Envelope switch lets playing dynamics modulate the effect
+  - SPEED and DEPTH each assignable to increase or decrease with signal strength
+  - ACCELERATION switch sets envelope response time
+  - SENSITIVITY knob sets how much signal increase is needed to move settings
+  - Expression pedal input for speed
+  - Expression pedal input for volume / pan
+  - TRIGGER input for driving the envelope from a separate clean signal or instrument
+io:
+  - key: LLXVqikN
+    name: Audio Input
+    signalFlow: input
+    category: audio
+    type: instrument
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: sPv2RaMW
+    name: Audio Output L
+    signalFlow: output
+    category: audio
+    type: instrument
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Left
+  - key: qpt587kf
+    name: Audio Output R
+    signalFlow: output
+    category: audio
+    type: instrument
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Left
+  - key: MEKaTBqo
+    name: Trigger Input
+    signalFlow: input
+    category: audio
+    type: instrument
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Top
+  - key: tnnz8LF5
+    name: Speed Expression Input
+    signalFlow: input
+    category: audio
+    type: expression
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Top
+  - key: MZnos1Xg
+    name: Volume / Pan Expression Input
+    signalFlow: input
+    category: audio
+    type: expression
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Top
+  - key: BVHZoMF3
+    name: DC Power Input
+    signalFlow: input
+    category: power
+    type: power
+    connection: barrel
+    maxConnections: 1
+    position: Top
+links:
+  - url: https://www.pigtronix.com/uploads/pigtronix/2020/11/EMT-Tremvelope-UserManual.pdf
+    type: resource
+    title: User Manual
