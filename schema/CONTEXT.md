@@ -867,6 +867,7 @@ rear-panel diagram — assign them with `pnpm enrich-io <slug>`, not during bulk
 - `ethercon`
 - `rj11`
 - `hdmi`
+- `mini-hdmi`
 - `lightning`
 - `aes/ebu`
 - `digilink`

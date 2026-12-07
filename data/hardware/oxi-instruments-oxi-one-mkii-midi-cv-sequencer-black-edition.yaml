@@ -51,7 +51,8 @@ specs: |-
   - MIDI over USB, TRS, and Bluetooth (BLE)
   - Up to 6 MIDI ports and 96 channels
   - CV to MIDI and MIDI to CV converter
-  - 2 CV inputs for modular integration
+  - 8 CV outputs (-3 V to +5 V) and 8 gate outputs (5 V or 10 V) on 3.5 mm jacks
+  - 2 CV inputs for modular integration (CV In 2 shares the Clk In jack and needs a TRS splitter)
   - New OXI App with extensive instruments database and custom instrument definitions
   - Anodized aluminum case with premium knobs
   - 1.5 inch bright OLED display
@@ -61,7 +62,7 @@ specs: |-
   - LED battery metering
   - MIDI I/O on 3.5 mm TRS jacks (Type A, expandable with OXI SPLIT)
   - Analog clock input and output
-  - Mini HDMI video output (for Pipe MKII Breakout Module)
+  - Mini HDMI Pipe connector (carries the CV and gate outputs to the Pipe MKII Breakout Module, not video)
   - USB-C port for MIDI and power
   - Dimensions: 375 x 130 x 19 mm (30 mm with encoders)
   - Weight: 950 g
@@ -100,15 +101,7 @@ io:
     maxConnections: 1
     position: Right
   - key: FFAvbzm0
-    name: CV Input 1
-    signalFlow: input
-    category: audio
-    type: cv/gate
-    connection: 1/8-inch
-    maxConnections: 1
-    position: Right
-  - key: LxA2czXK
-    name: CV Input 2
+    name: CV In
     signalFlow: input
     category: audio
     type: cv/gate
@@ -116,11 +109,139 @@ io:
     maxConnections: 1
     position: Right
   - key: gVzls8zP
-    name: Video Output
+    name: Pipe
     signalFlow: output
-    category: digital
-    type: hdmi
-    connection: hdmi
+    category: audio
+    type: cv/gate
+    connection: mini-hdmi
+    maxConnections: 1
+    position: Right
+  - key: iqBvwvZM
+    name: CV Out 1
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Right
+  - key: 9pnfXgpD
+    name: CV Out 2
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Right
+  - key: fK303Das
+    name: CV Out 3
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Right
+  - key: zS7lXb0H
+    name: CV Out 4
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Right
+  - key: fZ14OdBK
+    name: CV Out 5
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Right
+  - key: nqGRkbY3
+    name: CV Out 6
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Right
+  - key: kWAFehC6
+    name: CV Out 7
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Right
+  - key: pEA3BGf3
+    name: CV Out 8
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Right
+  - key: B9Wftkce
+    name: Gate Out 1
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Right
+  - key: BbIYfJiN
+    name: Gate Out 2
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Right
+  - key: xJEbXeNQ
+    name: Gate Out 3
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Right
+  - key: kZEgmNfl
+    name: Gate Out 4
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Right
+  - key: WYpjsZMN
+    name: Gate Out 5
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Right
+  - key: 3yTHq4Sn
+    name: Gate Out 6
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Right
+  - key: Ur7z47jJ
+    name: Gate Out 7
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Right
+  - key: ecoJjvo5
+    name: Gate Out 8
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
     maxConnections: 1
     position: Right
   - key: H9dEE4c5
