@@ -1,0 +1,63 @@
+id: bjOQShqJuhlcc6zkdkpPp
+name: Nimbus DI
+manufacturer: phoenix-audio
+primaryCategory: di-box
+categories:
+  - outboard
+capabilities:
+  - saturation
+url: https://phoenixaudio.com/product/nimbus-di/
+description: Mono stage DI box built on a discrete Class-A, transformerless 10
+  Mohm input stage feeding a transformer-balanced DSOP-2 output with a 30 dB
+  detented gain range.
+details: |-
+  The Nimbus is the mono stage version of the pure Class-A DI circuit Phoenix Audio developed for its Ascent Series mic preamps, offered alongside the 2-channel Nice DI and the 8-channel N8.
+
+  The circuit is fully discrete Class-A, hand-wired with military-grade silver connections into a rugged, portable steel box. A transformerless, electronically balanced, ultra-high impedance (10 Mohm) input stage is specified to avoid the treble roll-off and sluggish bass response of loading-prone DI designs, keeping transients and the full frequency spectrum intact for guitars, basses, synths and drum machines.
+
+  The output stage uses the DSOP-2, an all-discrete output amp based on head designer Dave Rees's TF1 amp for vintage Neve modules, with a custom-wound DB694 transformer and large headroom. Driving it harder produces a saturated tone, while backing off gives a cleaner, hi-fi sound. A detented output pot covers a 30 dB gain range and a 10-position LED meter shows output level. Because the input also accepts line level, the unit can serve as a line amp in any patch.
+specs: |-
+  - Class-A discrete, transformerless input stage
+  - Ultra-high input impedance (10 Mohm)
+  - Class-A discrete DSOP-2 output stage with custom-wound DB694 transformer
+  - Detented output pot with 30 dB gain range
+  - 10-position LED output metering
+  - XLR output on the rear panel
+  - 1/4-inch TS output on the rear panel
+  - 1/4-inch TS instrument input on the front panel
+  - 1/4-inch TS through on the front panel
+  - Accepts line level as well as instrument level
+  - Steel chassis, hand-wired with military-grade silver connections
+io:
+  - key: ghNsKULN
+    name: Instrument Input
+    signalFlow: input
+    category: audio
+    type: instrument
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Left
+  - key: CQtqwuXs
+    name: Instrument Through
+    signalFlow: output
+    category: audio
+    type: instrument
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Left
+  - key: qIvCw7el
+    name: Balanced Output
+    signalFlow: output
+    category: audio
+    type: mic
+    connection: xlr
+    maxConnections: 1
+    position: Right
+  - key: eZQJcO1B
+    name: Unbalanced Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right

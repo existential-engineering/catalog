@@ -1,0 +1,78 @@
+id: dxI8j6jdNwLKUrxD3NAJL
+name: DRS-1R-500
+manufacturer: phoenix-audio
+primaryCategory: preamp
+searchTerms:
+  - DRS1R-500
+  - DRS-1R
+  - DRS1R
+categories:
+  - di-box
+  - outboard
+  - analog
+capabilities:
+  - saturation
+  - filter
+url: https://phoenixaudio.com/product/drs-1r-500/
+description: Mono 500-series Class-A microphone preamplifier and DI, built
+  around a transformerless, electronically balanced mic input stage and the
+  transformer-balanced DSOP-2 discrete output amplifier.
+details: |-
+  The DRS-1R-500 is the 500-series format of the Phoenix DRS Mic Preamp/DI. The DRS circuit takes a modern approach to Class-A design and covers a wide range of tones, from ultra-clean sounds suitable for audiophile recordings through to the warm, saturated tones associated with the most heralded vintage UK designs. The same circuit is also built as a 1/2RU mono unit (DRS-1), a 1RU stereo unit (DRS-2) and a 2RU eight-channel unit (DRS-8 MKII).
+
+  The mic input is an electronically balanced, transformerless circuit that delivers fast transients and the full frequency spectrum, from sub-bass to the highest air band, while keeping the full, warm and smooth character engineers associate with Class-A mic preamps. Phoenix Audio states that it outperforms transformer-based designs in both frequency response and slew rate. A very high mic impedance of 10K suits ribbon and dynamic microphones that need a specialist preamp, with the Shure SM7B named as a particular match.
+
+  The custom-wound DB694 output transformer is coupled to the proprietary, fully discrete DSOP-2 output amplifier. The DSOP-2 is a direct descendant of the TF1 amp that Phoenix head designer David Rees developed as an upgrade for vintage Neve modules, and it moves smoothly from ultra-clean to saturated tones as the output stage is driven.
+
+  The DRS-1, DRS-2, DRS-8 and DRS1R-500 all carry a very high input impedance DI circuit (10Mohm) on every channel, with no FETs in the path, so guitar and bass pickups are not loaded and the natural sound of modern and vintage instruments comes through. Synths, drum machines and laptops can be run through the DI as well.
+
+  Because the input signal is clean, robust and electronically balanced, levels are set without a complex gain architecture: a familiar stepped input gain control gives up to 70dB on its own, a -30dB pad sits in front of it, and the variable output fader provides a further 10dB while driving the DSOP-2 output stage to taste.
+specs: |-
+  - Class-A, transformerless, true-balanced mic input stage
+  - Class-A discrete DSOP-2 transformer-balanced output stage with custom-wound DB694 output transformer
+  - Ultra-high impedance DI circuit (10Mohm) with no FETs
+  - Mic input impedance: 10K
+  - -30dB input pad
+  - High-pass filter: -6dB per octave at 120Hz, on a push-button switch
+  - Phase reverse on a push-button switch
+  - Switchable 48V phantom power on a push-button switch
+  - LED gain metering
+  - Mic preamp gain range: -30 to -70 in 5dB steps, with 10dB more available on the output fader
+  - Output: +26dBu at 1kHz; noise: -90dB, 20Hz to 20kHz
+  - Frequency response, mic input stage: -0.4dB at 40Hz, -0.3dB at 25kHz
+  - Frequency response, Class-A DSOP-2 output stage: 20Hz to 20kHz +/- 0.5dB
+  - Wired with PTFE silver-plated military-grade cable
+  - 24V internal PSU rather than the 16V that is standard for 500-series frames
+io:
+  - key: 7DGFOzp4
+    name: Mic Input
+    signalFlow: input
+    category: audio
+    type: mic
+    connection: edac
+    maxConnections: 1
+    position: Bottom
+  - key: Rp8Yr4S7
+    name: Instrument Input (DI)
+    signalFlow: input
+    category: audio
+    type: instrument
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Bottom
+  - key: ShDVp0OK
+    name: Line Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: edac
+    maxConnections: 1
+    position: Bottom
+  - key: W8vxIEN8
+    name: Power Input
+    signalFlow: input
+    category: power
+    type: power
+    connection: edac
+    maxConnections: 1
+    position: Bottom

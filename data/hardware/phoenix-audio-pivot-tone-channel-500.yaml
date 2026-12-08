@@ -1,0 +1,70 @@
+id: TeSCmEyrcAlFqF2b0Y9dO
+name: Pivot Tone Channel/500
+manufacturer: phoenix-audio
+primaryCategory: channel-strip
+searchTerms:
+  - Tilt Tone
+  - Pivot Tone 500
+  - Pivot Tone Channel
+categories:
+  - equalizer
+  - di-box
+  - outboard
+  - analog
+capabilities:
+  - equalization
+  - saturation
+url: https://phoenixaudio.com/product/pivot-tone-channel-500/
+description: Mono 500-series channel strip combining a Class-A line input
+  buffer, an ultra-high impedance discrete DI and a three-position tilt EQ into
+  the transformer-balanced DSOP-2 output stage.
+details: |-
+  The Pivot Tone, formerly known as the Tilt Tone, carries an ultra-high impedance DI, an electronically balanced line input stage and the fully discrete DSOP-2 Class-A output stage, but it is the simple tilt EQ that defines the unit. A pivot EQ works like a sonic see-saw: a centre frequency is chosen as the fulcrum, and the whole frequency spectrum is then tilted back and forth to taste. Brightening boosts everything above the chosen centre frequency while attenuating everything below it, and darkening boosts bass while attenuating treble.
+
+  The EQ section brightens or darkens a signal in ways more complex equalizers cannot, and the centre frequencies are 160Hz, 800Hz and 1.6kHz. Phoenix Audio suggests darkening at 160Hz to beef up a DI'd bass, brightening at 1.6kHz to add sparkle to an acoustic guitar, and tilting around 800Hz to sweeten a two-bus mix.
+
+  As with other Phoenix equipment built around this input stage and the DSOP-2 output stage, a wide range of tones is available on board, from very clean through to the lush, warm saturation of a Class-A transformer-balanced output stage. The output attenuator makes driving the output stage straightforward: back off the input level for cleaner tones, or drive it harder for more warmth and saturation. A 10-segment LED meter is used to set the output level.
+
+  The ultra-high impedance DI (10Mohm) does not roll off highs or slow down bass, so the EQ section and the output stage see the most robust signal possible from a DI'd instrument.
+specs: |-
+  - Class-A discrete input line buffer amp
+  - Class-A discrete DI with ultra-high input impedance (10Mohm)
+  - DSOP-2 Class-A discrete output amp with custom-wound output transformer
+  - Three-position pivot point sloping EQ with fixed pivot points at 160Hz, 800Hz and 1.6kHz
+  - Dark and bright tone control
+  - 10-position LED output metering
+  - Output level control
+  - 24V internal PSU rather than the 16V that is standard for 500-series frames
+io:
+  - key: 1SqSdADI
+    name: Line Input
+    signalFlow: input
+    category: audio
+    type: line
+    connection: edac
+    maxConnections: 1
+    position: Bottom
+  - key: rzmMiPnE
+    name: Instrument Input (DI)
+    signalFlow: input
+    category: audio
+    type: instrument
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Bottom
+  - key: IHrrGGl7
+    name: Line Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: edac
+    maxConnections: 1
+    position: Bottom
+  - key: jjw272pX
+    name: Power Input
+    signalFlow: input
+    category: power
+    type: power
+    connection: edac
+    maxConnections: 1
+    position: Bottom
