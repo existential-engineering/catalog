@@ -1,0 +1,101 @@
+id: 7mfoqbdGotMDLw6goKDAa
+name: Presenter
+manufacturer: radial-engineering
+primaryCategory: mixer
+categories:
+  - audio-interface
+url: https://www.radialeng.com/product/presenter
+description: The Presenter combines a microphone preamp and a USB program input
+  to create the ultimate interface for any presentation, from school lectures to
+  corporate audio.
+details: |-
+  The Presenter is a compact mixer that combines a microphone preamp and a USB program input to create an interface for any presentation, from school lectures to corporate audio.
+
+  The Presenter replaces typical audio mixers and their many complicated, rarely used controls with a simplified, intuitive layout that lets anyone operate it and achieve high quality sound with minimal effort. An XLR mic input connects a podium microphone and provides it with phantom power, and the mic signal can be adjusted using three EQ controls to tailor the frequency response. A Program input level control sets the volume of the USB input or the 3.5mm jack on the front of the unit, connecting the output of a laptop, smartphone, or MP3 player to blend it with the microphone signal. XLR outputs provide balanced feeds for a set of powered speakers, making it an all-in-one portable solution for any speaking engagement.
+
+  The Presenter provides a simple but robust mixer that makes setup for any event or presentation easy. A microphone preamp allows a dynamic or condenser mic to be connected and quickly feed a pair of powered speakers via the XLR outputs. Tone controls and a low-cut filter help optimize the sound of the microphone, while additional inputs are available to use a playback source alongside the mic, such as a smartphone or tablet, connected using a 3.5mm input with its own level control. A USB input provides power for the Presenter and also allows for playback of digital audio files from a laptop computer.
+
+  For a lecture or speech, a podium microphone connects to the XLR input with phantom power engaged if needed, powered from a laptop's USB port, feeding digital audio files through a pair of powered speakers while the EQ controls tailor the microphone's frequency response to the room. For wedding receptions and dances, a music playlist can reach the PA through the 3.5mm input before speeches, when the microphone level is simply turned up. With wireless microphones, the receiver's output connects to the XLR input, and the MONO switch on the back sums the signal when only a single powered speaker is used. For podcasts and VoIP calls, the Presenter works as a microphone preamp and USB interface, connecting directly to a computer with a USB cable and selected as the audio input device.
+specs: |-
+  - Mic preamp with phantom power & EQ controls
+  - USB connection for high quality audio playback from a laptop
+  - 3.5mm stereo input to connect smartphones & mobile devices
+  - Balanced outputs to feed a pair of powered speakers or a PA
+  - Mic In: controls the level of the XLR mic input
+  - Low Cut: 3-position switch rolls off excessive low frequencies
+  - EQ: Low and High controls adjust the tone of the microphone
+  - Audio Program: controls the level of the USB audio input and the 3.5mm input
+  - Power LED: illuminates when the Presenter is receiving power via USB
+  - 3.5mm Program Input: stereo TRS input for audio playback from a smartphone or tablet
+  - USB: provides power for the Presenter and allows playback of high quality audio from a laptop
+  - Mono: sums the left and right outputs to mono
+  - Main Outputs: balanced XLR line outputs connect directly to powered PA speakers or a mixing console
+  - Ground Lift: disconnects pin-1 at the XLR outputs to remove buzz and hum
+  - 48V: recessed switch engages phantom power for condenser microphones
+  - Mic Input: balanced XLR input to connect a microphone
+  - Audio circuit type: Active Preamplifier Circuit with digital to analog input conversion
+  - Number of channels: 2
+  - Frequency response: 20Hz to 20kHz (-0.4dB/0dB)
+  - Dynamic range: +91dBu
+  - Gain: +52dBu
+  - Total harmonic distortion: 0.004% @20Hz, 0.004% @1kHz, 0.004% @10kHz
+  - Intermodulation Distortion: 0.003% @0dBu, 0.01% @ -10dBu, 0.03% @-20dBu
+  - Phase Deviation: -28° @ 20Hz, -1° @ 1kHz, +2° @ 10kHz
+  - Input Impedance: 10kΩ
+  - Output Impedance: 2.74kΩ
+  - Noise Floor: -84dBu
+  - Maximum Input: +7dBu
+  - Input Connectors: XLR, 3.5mm, USB 2.0 type B
+  - Output Connectors: XLR
+  - Construction: 14-gauge steel chassis
+  - Power: 5V USB
+  - Conditions: For use in dry locations only between 5°C and 40°C
+  - Warranty: Radial 3-year, transferable
+io:
+  - key: ZkU1Ksrg
+    name: Mic Input
+    signalFlow: input
+    category: audio
+    type: mic
+    connection: xlr
+    maxConnections: 1
+    position: Right
+  - key: 8X9ewGsW
+    name: 3.5mm Program Input
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Left
+  - key: VUjNFGfa
+    name: USB
+    signalFlow: bidirectional
+    category: digital
+    type: usb
+    connection: usb-b
+    maxConnections: 1
+    position: Right
+  - key: MEtT8t9s
+    name: Main Output Left
+    signalFlow: output
+    category: audio
+    type: line
+    connection: xlr
+    maxConnections: 1
+    position: Right
+  - key: vUktGGfo
+    name: Main Output Right
+    signalFlow: output
+    category: audio
+    type: line
+    connection: xlr
+    maxConnections: 1
+    position: Right
+links:
+  - url: https://www.radialeng.com/product-downloads#presenter
+    type: resource
+    title: User Guide
+  - url: https://www.radialeng.com/wp-content/uploads/2018/04/Presenter-smartsheet.pdf
+    type: resource
+    title: Smart Sheet

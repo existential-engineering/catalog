@@ -1,0 +1,74 @@
+id: N8_yrkd68UebeFsRp7yWC
+name: Tank Driver
+manufacturer: radial-engineering
+primaryCategory: utility
+categories:
+  - rack-mount
+  - discontinued
+url: https://www.radialeng.com/product/tank-driver
+description: The Tank Driver is a 500 series module that drives a balanced line
+  level signal through the reverb tank in a guitar amp such as a Fender Twin,
+  letting any spring reverb tank be used for mixing or added to a recording.
+details: |-
+  The Tank Driver is a 500 series module that allows a balanced line level signal to be driven through guitar amp reverb tanks, optimized to work with both modern and vintage spring reverb models. It provides a balanced interface for guitar spring reverbs, letting the spring reverb in a guitar amp be used for mixing or to add unique reverb effects to recordings, with an optimized drive circuit for low noise operation.
+
+  If an old amplifier is not working, the spring reverb can be pulled out of the box and set on a table. Connecting to and from the spring reverb and the Tank Driver is easy, and most spring reverbs are clearly marked with input and output.
+
+  On a Fender Twin, the two RCA connectors going to the spring reverb are simply disconnected and the Tank Driver is connected in their place. Different amps have different reverb tanks, and smaller tanks have a shorter decay.
+
+  For a stereo effect, a pre-recorded stereo track can be sent through two Tank Drivers, retaining the full stereo effect while each reverb tank is adjusted independently to create unique spatial effects.
+specs: |-
+  - Blend: sets the balance between the dry signal and the wet reverb
+  - Drive: increases the output going to the reverb for less sensitive reverb tanks
+  - Omni Insert: sends the signal to the Omniport TRS on the Workhorse, used as a send and receive insert jack
+  - Shimmer: increases the high frequency tone of the wet reverb circuit
+  - Boom: increases the low frequency tone of the wet reverb circuit
+  - Send: output connection that goes to the reverb tank
+  - Recv: return path from the reverb tank to the Tank Driver
+  - Omniport: when used with Workhorse, a 1/4-inch TRS insert jack (tip-send, ring-return) can be used instead of the front panel connectors
+  - Audio circuit type: Opamp with discrete transistor isolated output (Drive section)
+  - Frequency response: Shaped for spring reverb tanks
+  - Dynamic range: 101 to 115dB (Drive section, varies with frequency)
+  - Gain: +10dB (when Drive activated)
+  - Total harmonic distortion: <0.01% @ -30dBu input level (Receive section)
+  - Intermodulation distortion: 0.0028% (Dry), 0.0021% (Wet)
+  - Output impedance: 1.5K Ohms (front panel), 200 Ohms (rear panel XLR output)
+  - Noise: -100dB (Drive section, below 0dBu)
+  - Maximum input: +19dBu (rear panel XLR input), +26dBu (rear panel XLR output)
+  - Construction: 14-gauge steel
+  - Size (L x W x D): 9" x 6.25" x 2" (228 x 159 x 51mm)
+  - Weight: 1.5lb (0.7 kg)
+  - Power: 65mA (maximum all LEDs)
+  - Warranty: Radial 3-year, transferable
+io:
+  - key: pCwEPeds
+    name: Send
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Bottom
+  - key: 55las4Bh
+    name: Recv
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Bottom
+  - key: v8s933tC
+    name: Omniport
+    signalFlow: bidirectional
+    category: audio
+    type: insert
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Bottom
+links:
+  - url: https://www.radialeng.com/product-downloads#tank-driver
+    type: resource
+    title: User Guide
+  - url: https://www.radialeng.com/wp-content/uploads/2018/05/TankDriver-smartsheet.pdf
+    type: resource
+    title: Smart Sheet

@@ -1,0 +1,107 @@
+id: BOesLUpHsvGtO9wM8_nrR
+name: Studio-Q
+manufacturer: radial-engineering
+primaryCategory: utility
+url: https://www.radialeng.com/product/studio-q
+description: The Studio-Q is a compact studio talkback controller designed to
+  provide a simple yet full-function cueing system that allows easy
+  communication with artists.
+details: |-
+  The Studio-Q is a compact studio talkback controller that provides a simple yet full-function cue system that allows easy communication with artists in a separate room or vocal booth.
+
+  The Studio-Q allows you to professionally and easily communicate with artists that are in a separate live room or vocal booth, streamlining studio workflow and improving the recording experience for the artist. Pressing the talkback button activates a built-in omnidirectional microphone while at the same time lowering audio playback so the talkback can be heard easily through the cue system. An external dynamic microphone can also be connected as an alternate talkback source, and a footswitch can be added for hands-free remote operation.
+
+  A remote Beacon can be connected via a 1/4" cable, illuminating whenever the talkback button is pressed, giving artists an additional visual indication that the engineer or producer is trying to communicate over the cue system.
+
+  The XLR mic input on the Studio-Q allows a second microphone to be used so a producer or band member can also communicate with the artist in the booth, which can be controlled with a separate footswitch for hands-free operation.
+specs: |-
+  - Compact desktop cue system for studio recording
+  - Allows engineer & producer to talk to artists
+  - Built-in microphone and external mic input
+  - Improves studio efficiency and communication
+  - Audio circuit type: Active with FET dim circuits
+  - Number of channels: Mono or Stereo operation
+  - Frequency response: 20Hz - 20kHz ±0.5dB
+  - Dynamic range: 106dB
+  - Gain: +45dB (EXT mic input)
+  - Total harmonic distortion: <0.007%
+  - Intermodulation Distortion: <0.005%
+  - Input Impedance: 20 kΩ (Program), 2 kΩ (EXT mic)
+  - Output Impedance: 225 Ω (1/4" output)
+  - Noise Floor: -86dBu
+  - Maximum Input: +14dBu (Program)
+  - Dim Attenuation: -6dB to -80dB
+  - Conditions: For use in dry locations only between 5°C and 40°C
+  - Warranty: Radial 3-year, transferable
+io:
+  - key: I0kGQAIc
+    name: External Mic Input
+    signalFlow: input
+    category: audio
+    type: mic
+    connection: xlr
+    maxConnections: 1
+    position: Right
+  - key: w4YKvMvF
+    name: Program Input Left
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: MTcQHGPi
+    name: Program Input Right
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: d7TjHptd
+    name: Output Left
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: seaByAyq
+    name: Output Right
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: LKnSlikx
+    name: Remote Footswitch Input
+    signalFlow: input
+    category: audio
+    type: expression
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: yYl4zsFm
+    name: Remote Out (Relay / Beacon)
+    signalFlow: output
+    category: digital
+    type: gpio
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: LSdi594i
+    name: DC Power Input
+    signalFlow: input
+    category: power
+    type: power
+    connection: barrel
+    maxConnections: 1
+    position: Right
+links:
+  - url: https://www.radialeng.com/product-downloads#studio-q
+    type: resource
+    title: User Guide
+  - url: https://www.radialeng.com/wp-content/uploads/2018/04/smartsheet-studioq.pdf
+    type: resource
+    title: Smart Sheet
