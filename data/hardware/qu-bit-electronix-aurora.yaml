@@ -1,0 +1,170 @@
+id: 1sIG1m5J9_2VOn5TXQU9C
+name: Aurora
+manufacturer: qu-bit-electronix
+primaryCategory: reverb
+categories:
+  - modular
+  - effect
+capabilities:
+  - reverb
+  - delay
+  - pitch-shift
+  - filter
+  - reverse
+  - freeze
+  - harmonic-enhancement
+hp: 12
+url: https://www.qubitelectronix.com/shop/p/aurora
+prices:
+  - amount: 379
+    currency: USD
+    asOf: 2026-12-08
+    source: official-website
+description: Aurora is a spectral reverb capable of a wide palette of sounds,
+  from lush caverns and whale songs to alien textures. Its phase vocoder audio
+  engine separates the input signal's time and pitch domains to produce
+  time-stretched tails and cybernetic metallic effects.
+details: |-
+  Aurora is a spectral reverb capable of a wide palette of sounds, from lush caverns and whale songs to alien textures. Its sonic response is entirely dependent on the input signal, so no two patches sound alike.
+
+  Aurora uses a phase vocoder audio engine, running at 48kHz and 24-bit, which separates the input signal's time and pitch domains. Blurring these signals produces beautiful time-stretched tails or cybernetic metallic effects.
+
+  The wet signal can be transposed up or down three octaves from its original pitch, with a CV input that tracks 1V/octave, letting Aurora act as a complementary voice. Multi-tap stereo delay time zones can be morphed between for extremely long tails from short sounds, and precision filtering with harmonic additions can tame or unleash the frequency spectrum. Incoming audio can also be played backwards into the signal path for reverse reverb swells, or locked and held until deactivated for spectral drones and dynamic performance.
+
+  A front panel USB port expands Aurora beyond what's otherwise possible, with configurable settings for blur states, freeze functions, and more. Firmware updates just work: place the file on the drive and let Aurora do the rest. Alternate instruments are available, with some currently in development and many more planned. A Qu-Bit flash drive is included with Aurora.
+specs: |-
+  - Spectral reverb with true stereo audio IO
+  - Phase vocoder audio engine running at 48kHz, 24-bit
+  - Time stretched tails, icy shimmers, and voltage controlled whale songs
+  - Front panel USB port provides easy firmware updates, user options, and more
+  - Powered by the Daisy Audio Platform
+  - Width: 12HP
+  - Depth: 22mm
+  - Power Consumption: +12V=215mA, -12V=5mA, +5V=0mA
+io:
+  - key: 1kAGDh4v
+    name: Audio Input L
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: kqBCa36A
+    name: Audio Input R
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: 5T7zi8nY
+    name: Audio Output L
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: SAEmIwhY
+    name: Audio Output R
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: bhkA3n3o
+    name: Pitch CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: 0cblxdbV
+    name: Time CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: hSTF9EZO
+    name: Blur CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: 0s5Y50sM
+    name: Reflect CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: BdA7wSqA
+    name: Mix CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: WRPN1gzX
+    name: Atmosphere CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: etWHRGkn
+    name: Reverse Gate Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: t5lIpa5a
+    name: Freeze Gate Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: B7SM761g
+    name: USB
+    signalFlow: bidirectional
+    category: digital
+    type: usb
+    connection: usb-a
+    maxConnections: 1
+    position: Top
+  - key: QZXoKQfT
+    name: Eurorack Power
+    signalFlow: input
+    category: power
+    type: power
+    connection: pin-header
+    maxConnections: 1
+    position: Bottom
+releaseDate: 2022-05-24
+links:
+  - url: https://www.qubitelectronix.com/s/Aurora_v17-1.pdf
+    type: resource
+    title: Manual
+  - url: https://www.qubitelectronix.com/s/Aurora_getting_started_v10.pdf
+    type: resource
+    title: Quickstart Guide
+  - url: https://www.qubitelectronix.com/s/options-rldr.txt
+    type: resource
+    title: Factory Options File
+  - url: https://www.qubitelectronix.com/s/Aurora_v1_4_4.bin
+    type: resource
+    title: Firmware (v1.4.4)

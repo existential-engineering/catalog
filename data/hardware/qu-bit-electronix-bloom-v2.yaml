@@ -1,0 +1,214 @@
+id: qXQbUWhk8LT0aYLlE1PZm
+name: Bloom v2
+manufacturer: qu-bit-electronix
+primaryCategory: sequencer
+categories:
+  - modular
+capabilities:
+  - sequencing
+hp: 18
+url: https://www.qubitelectronix.com/shop/p/bloom-v2
+prices:
+  - amount: 499
+    currency: USD
+    asOf: 2026-12-08
+    source: official-website
+description: Bloom v2 is a 3-channel, 64-step fractal sequencer for Eurorack
+  that grows evolving melodies, with per-step ratchets and trills, a modulation
+  CV output, and MIDI out.
+details: |-
+  Bloom v2 is a fractal sequencer capable of generating infinitely evolving melodies. It is a 3-channel, 64-step CV and gate sequencer with a wide range of configurability compared to its predecessor, including clock-synced ratchets per step, a Mutation range for random note variation, and the ability to save and recall Branches alongside a saved sequence.
+
+  Each channel has a Mod output, a modulation-focused output that stays in sync with the melodic CV and rhythmic Gate outputs. It can be patched for dubstep-style filter effects, sequenced amplitude or panning variation, or a no-frills LFO synced to the patch.
+
+  Bloom v2's sequencing is grounded in algorithmic variation and probability. Sequences can be dynamically resized and rotated, notes can receive ornamental trills or arpeggios, and probabilistic controls beyond Mutate include random step muting, ratcheting, and slewing.
+
+  A front panel Reseed button generates a whole new sequence, and a MIDI output sends all sequence data through a 3.5mm TRS MIDI jack. The Narwhal companion app adds further flexibility for custom settings and exporting or importing sequences.
+specs: |-
+  - 3-channel, 64-step-per-channel fractal sequencer
+  - Mod output for sequenced, non-melodic CV modulation
+  - Per-step modifiers including ratchets, mutes, slew, trills, and more
+  - MIDI out jack to sequence any MIDI-equipped device
+  - Based on the Daisy platform
+  - Width: 18HP
+  - Depth: 22mm
+  - Power Consumption: +12V= 137mA, -12V= 1mA, +5V= 0mA
+io:
+  - key: jFXaI2nl
+    name: Channel 1 CV Output
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: hkEhJPcs
+    name: Channel 1 Gate Output
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: MMw9pnXo
+    name: Channel 1 Mod Output
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: 5hCzihtl
+    name: Channel 2 CV Output
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: qEue9DfW
+    name: Channel 2 Gate Output
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: CWoUzW1B
+    name: Channel 2 Mod Output
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: uKZ4qETk
+    name: Channel 3 CV Output
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: 8ae2HjK0
+    name: Channel 3 Gate Output
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: FYg8xbiS
+    name: Channel 3 Mod Output
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: VwD2NYV6
+    name: MIDI Output
+    signalFlow: output
+    category: midi
+    type: midi
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: ZFqn0OiL
+    name: Rate CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: 1cgHtA3z
+    name: Root CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: poxGsE0S
+    name: Branch CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: dmJHQexJ
+    name: Path CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: fQk6t3Fh
+    name: Mutate CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: 6XEChuwP
+    name: Reseed Gate Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: XjdnSsPC
+    name: Reset Gate Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: VHXDvPB0
+    name: Clock Input
+    signalFlow: input
+    category: audio
+    type: clock
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: t6Zn5Jol
+    name: Clock Output
+    signalFlow: output
+    category: audio
+    type: clock
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: VwlzM3CA
+    name: USB
+    signalFlow: bidirectional
+    category: digital
+    type: usb
+    connection: usb-a
+    maxConnections: 1
+    position: Top
+  - key: 9f1kQHPB
+    name: Eurorack Power
+    signalFlow: input
+    category: power
+    type: power
+    connection: pin-header
+    maxConnections: 1
+    position: Bottom
+links:
+  - url: https://www.qubitelectronix.com/s/Bloom-v2-qs-v1-0-3.pdf
+    type: resource
+    title: Quickstart Guide
+  - url: https://www.qubitelectronix.com/s/Bloom-v2-v1-1-1.pdf
+    type: resource
+    title: Manual (v1.1.1)
+  - url: https://www.qubitelectronix.com/alternate-firmware/p/bloom-v2-v111
+    type: resource
+    title: Firmware (v1.1.1)
