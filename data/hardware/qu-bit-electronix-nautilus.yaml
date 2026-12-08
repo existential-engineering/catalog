@@ -1,0 +1,106 @@
+id: Xu0j3NU4TfVlZxgTI65Yy
+name: Nautilus
+manufacturer: qu-bit-electronix
+primaryCategory: delay
+categories:
+  - modular
+capabilities:
+  - delay
+  - reverb
+  - pitch-shift
+hp: 14
+url: https://www.qubitelectronix.com/shop/p/nautilus
+prices:
+  - amount: 399
+    currency: USD
+    asOf: 2026-12-08
+    source: official-website
+description: Nautilus is a complex delay network inspired by sub-nautical
+  communications and their interaction with the environment. In essence,
+  Nautilus is a stereo delay consisting of 8 unique delay lines which can be
+  connected and synced in interesting ways.
+details: |-
+  Nautilus is a complex delay network inspired by sub-nautical communications and their interaction with the environment. In essence, Nautilus is a stereo delay consisting of 8 unique delay lines which can be connected and synced in interesting ways. Each time Nautilus pings its sonar system, the generated topography reveals itself through the delay, all while staying in time with the internal or external clock. Complex feedback interactions plunge sounds to new depths, while related delay lines pull fragments of sound in different directions. Manipulate the delay lines even further by configuring the stereo receptors, sonar frequencies, and aquatic materials that filter the space between Nautilus and its surroundings.
+
+  Though Nautilus is a delay effect at heart, it is also a CV/Gate generator. The Sonar Output creates either a unique Gate signal, or a unique CV signal algorithmically generated from Nautilus's findings. Drive other parts of a patch with pings from the delay network, or use the generated topography as a modulation source.
+
+  From the deep ocean trenches, to shimmering tropical reefs, Nautilus is the ultimate exploratory delay network.
+specs: |-
+  - Stereo Sub-Nautical Delay Processor
+  - Ultra low noise floor
+  - 8 codependent delay lines with up to 20 seconds of audio each
+  - Fade, Doppler and Shimmer delay modes
+  - Sonar configurable CV/Gate output
+  - Width: 14HP
+  - Depth: 22mm
+  - Power Consumption: +12V=151mA, -12V=15mA, +5V=0mA
+io:
+  - key: cDLJ3fyD
+    name: Audio In L
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: g0T1fa50
+    name: Audio In R
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: VkzTgbes
+    name: Audio Out L
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: sBuurRF7
+    name: Audio Out R
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: maLA67ZJ
+    name: Clock In
+    signalFlow: input
+    category: audio
+    type: clock
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: 5CmbGlMV
+    name: Sonar Output
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: pRECqRC3
+    name: Eurorack Power
+    signalFlow: input
+    category: power
+    type: power
+    connection: pin-header
+    maxConnections: 1
+    position: Bottom
+links:
+  - url: https://www.qubitelectronix.com/alternate-firmware/p/nautilus-v120
+    type: resource
+    title: Firmware v1.2.0
+  - url: https://www.qubitelectronix.com/s/Nautilus_v1-2-1.pdf
+    type: resource
+    title: Manual (v1.2.1)
+  - url: https://www.qubitelectronix.com/s/nautilus_getting_started_v103.pdf
+    type: resource
+    title: Quickstart Guide
+  - url: https://narwhal.qubitelectronix.com
+    type: resource
+    title: Narwhal settings app
