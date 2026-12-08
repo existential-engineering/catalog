@@ -1,0 +1,127 @@
+id: 1rCRbKM0M4KmLqkKlnitY
+name: Headload
+manufacturer: radial-engineering
+primaryCategory: cabinet-sim
+categories:
+  - di-box
+  - discontinued
+capabilities:
+  - cabinet-simulation
+  - equalization
+url: https://www.radialeng.com/product/headload
+description: The Headload is a combination load box and attenuator that is
+  capable of handling up to 130 watts RMS of continuous power and peaks of 180
+  watts.
+details: |-
+  The Headload is a power attenuator that connects between an amplifier and speaker to capture the dynamics and warmth of the amp at low, neighbour-friendly volumes.
+
+  Featuring two built-in JDX amp DIs, one pre-EQ and one post-EQ, the Headload eliminates the need to use a microphone to capture the sound from an amplifier. The DI signal can be combined with a microphone using the built-in Radial Phazer to time-align the two signals and create massive tones. The Headload uses a 6-position rotary switch to set the desired power reduction from unaltered all the way down to complete silence. When the output is completely soaked, the high-quality headphone amplifier can be used for silent late-night practicing.
+
+  The Headload lets the user reduce the output level going to the speaker cabinet for a more controlled stage sound, making it easier for the engineer to mix.
+
+  The Headload can also be used as a dummy load by turning the speakers off and recording in complete silence via the built-in Radial JDX Reactor, which works well on guitar and bass.
+
+  For additional tonal options, the direct feed from the JDX can be combined with a mic and the two signals phase-aligned using the built-in Radial Phazer.
+specs: |-
+  - Combination load box and DI with speaker emulation
+  - Available in 4, 8, or 16 Ohms
+  - Can handle up to 130 watts RMS (180 peak)
+  - Attenuate down to 1% of total power
+  - Audio circuit type: Passive attenuation circuit with active equalization
+  - Gain: -40dB typical
+  - Total harmonic distortion: <0.05%
+  - Intermodulation Distortion: <0.05%
+  - Input Impedance: 8 Ω
+  - Output Impedance: 250 Ω
+  - Noise: -104dbu Unweighted
+  - Features: 180° polarity reverse, Ground lift, HPF, LPF, Level Control, Phase Adjustment, Speaker filter, Headphone
+  - Input Connectors: From Amp 1/4"
+  - Output Connectors: XLR & 1/4" Pre and Post JDX, To Speaker 1/4"
+  - Extras: Headphone output
+  - Construction: 14 gauge steel chassis & outer shell
+  - Size (L x W x D): 6.05" x 12" x 3.45" (154mm x 305mm x 87.6mm)
+  - Weight: 8lbs. (3.63kg)
+  - Shipping size (L x W x D): 8" x 14" x 5" (203mm x 365mm x 127mm)
+  - Shipping weight: 10lbs. (4.5kg)
+  - Power: Radial +/-15V 4-Pin 500mA power supply
+  - Warranty: Radial 3-year, transferable
+io:
+  - key: FlTkkQVl
+    name: From Amplifier
+    signalFlow: input
+    category: audio
+    type: speaker-level
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: eA5tq1S0
+    name: To Speaker A
+    signalFlow: output
+    category: audio
+    type: speaker-level
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: rh5fv9ha
+    name: To Speaker B
+    signalFlow: output
+    category: audio
+    type: speaker-level
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: c8AfGZ7R
+    name: JDX Pre-EQ / PA Output
+    signalFlow: output
+    category: audio
+    type: mic
+    connection: xlr
+    maxConnections: 1
+    position: Right
+  - key: L5uMSFh2
+    name: JDX Post-EQ / Monitor Output
+    signalFlow: output
+    category: audio
+    type: mic
+    connection: xlr
+    maxConnections: 1
+    position: Right
+  - key: l9G7Mxiz
+    name: Pre-JDX Unbalanced Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: Cd5EtG2G
+    name: Post-JDX Unbalanced Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: qAwQnXrd
+    name: Headphone Output
+    signalFlow: output
+    category: audio
+    type: headphone
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Left
+  - key: ShKvZpvQ
+    name: Power Supply
+    signalFlow: input
+    category: power
+    type: power
+    connection: proprietary
+    maxConnections: 1
+    position: Right
+links:
+  - url: https://www.radialeng.com/product-downloads#headload
+    type: resource
+    title: User Guide
+  - url: https://www.radialeng.com/wp-content/uploads/2018/03/smartsheet-Headload.pdf
+    type: resource
+    title: Smart Sheet

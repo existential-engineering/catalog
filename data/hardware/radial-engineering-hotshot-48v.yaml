@@ -1,0 +1,84 @@
+id: Bu3UF7nrnsU7jaZw3uaQt
+name: HotShot 48V
+manufacturer: radial-engineering
+primaryCategory: routing
+categories:
+  - utility
+url: https://www.radialeng.com/product/hotshot-48v
+description: The HotShot 48V is a condenser microphone switcher built for silent
+  operation on stage, allowing an artist to power their vocal mic and reroute it
+  to feed the stage monitoring system at the press of a footswitch.
+details: |-
+  The HotShot 48V is a condenser microphone switcher built for silent operation on stage, allowing an artist to power their vocal mic and reroute it to feed the stage monitoring system for communicating with other band members or technicians at the press of a footswitch. LED indicators display the active output, and the footswitch itself can be configured for latching or momentary action. While the HotShot 48V is specifically designed to address issues when switching condenser microphone outputs, it works equally well with dynamic mics also.
+
+  Passive audio switchers occasionally create an audible pop during switching that can be heard through the PA system, disrupting the performance. This can be caused by the introduction of phantom power or by stray DC offset from any powered device connected to the switcher. The HotShot 48V employs active circuitry and a time delay microcontroller for silent switching under any conditions, allowing use of condenser or dynamic microphones with no noise whatsoever. A five millisecond delay is introduced when the switching relay is activated, short enough to go unnoticed by the artist, but long enough for any DC leakage to dissipate, preventing audible noise and ensuring seamless switching during any performance.
+
+  With the HotShot 48V connected to a vocal microphone, the artist on stage can easily and silently redirect the signal to communicate with band members or technicians without disrupting the performance. Pressing the footswitch mutes the signal to the PA and feeds the vocal mic directly to the band.
+
+  The HotShot 48V can also be used to quickly mute the signal coming from the microphone, providing a hands-free cough switch when needed. Leaving Output-B unconnected and pressing the footswitch momentarily silences the signal.
+
+  The HotShot 48V can be configured as a latching footswitch (press once to switch to Output-B, press again to switch back to Output-A), or as a momentary switch (press and hold to switch to Output-B).
+specs: |-
+  - Provides 48V phantom power for condenser microphones
+  - Redirects mic signal to communicate with band members and techs
+  - Footswitch can be configured as a latching or a momentary switch
+  - Silent switching with no pops or clicks through the PA system
+  - Audio circuit type: Footswitch controlled switching relay
+  - Frequency response: 20Hz ~ 20kHz
+  - Dynamic range: >140dB
+  - Gain: 0dBu
+  - Input Impedance: Source dependent
+  - Output Impedance: Source dependent
+  - Common Mode Rejection Ratio: -106dB
+  - Noise: -115dBu
+  - Maximum Input: +26dBu
+  - Ground lift
+  - Input Connectors: Locking XLR-F input
+  - Output Connectors: 2 XLR-M outputs
+  - Extras: Latch/Momentary switch, 48V phantom power
+  - Construction: 14 gauge steel chassis
+  - Size (L x W x D): 6.0" x 5.0" x 1.81" (153mm x 127mm x 46mm)
+  - Weight: 1.88lb (0.85Kg)
+  - Power: 400mA, 9VDC (center pin negative)
+  - Conditions: For use in dry locations only between 5°C and 40°C
+  - Warranty: Radial 3-year, transferable
+io:
+  - key: gn6VQZDP
+    name: Input
+    signalFlow: input
+    category: audio
+    type: mic
+    connection: xlr
+    maxConnections: 1
+    position: Right
+  - key: p95HcnIl
+    name: Output-A
+    signalFlow: output
+    category: audio
+    type: mic
+    connection: xlr
+    maxConnections: 1
+    position: Right
+  - key: B504z9h8
+    name: Output-B
+    signalFlow: output
+    category: audio
+    type: mic
+    connection: xlr
+    maxConnections: 1
+    position: Right
+  - key: fQM1YjFW
+    name: DC Power Input
+    signalFlow: input
+    category: power
+    type: power
+    connection: barrel
+    maxConnections: 1
+    position: Right
+links:
+  - url: https://www.radialeng.com/product-downloads#hotshot-48v
+    type: resource
+    title: User Guide
+  - url: https://www.radialeng.com/wp-content/uploads/2020/01/Radial-SmartSheet-HotShot-48V.pdf
+    type: resource
+    title: Smart Sheet

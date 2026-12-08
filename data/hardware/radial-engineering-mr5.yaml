@@ -1,0 +1,68 @@
+id: WY7uxoqVKebbOu_Ruix9G
+name: MR5
+manufacturer: radial-engineering
+primaryCategory: midi
+categories:
+  - routing
+  - discontinued
+url: https://www.radialeng.com/product/mr5
+description: The Radial MR5 is a MIDI signal translator that allows you to use a
+  MIDI controller to drive the JX44, JX42 and other Radial products that use the
+  JR5 footswitch.
+details: |-
+  The MR5 is a MIDI signal translator that allows a MIDI controller to drive the JX44, JX42 and other Radial products that use the JR5 footswitch. Equipped with MIDI in, out and thru jacks, the MR5 converts the MIDI data stream from the controller to a data format used by the JR5, which is then sent to the receiving Radial device via XLR jacks to remotely control active inputs, outputs or other remotely accessible functions.
+
+  The MR5 can be configured to any one of the standard 16 MIDI channels or used in Omni mode to respond to all MIDI channels at the same time. Instrument switching on the JX44 or JX42 can be controlled by MIDI control changes, while amplifier switching on the JX44 can be controlled via MIDI control changes, MIDI program changes, or both simultaneously. The MR5 can be used alongside the JR5 so a musician retains stage remote controllability while the MR5 receives control messages from a sequencer, control pedal or a MIDI track from background orchestration software.
+
+  Integration into any MIDI setup is straightforward. A side-access 8-position dip switch configures the MIDI setup as needed, while a side-access reset switch allows for instant setup recovery. Standard XLR cables connect the MR5 to the JR5 inputs on various Radial products, while MIDI equipment connects using standard 5-pin DIN connectors. Because the host Radial product automatically powers the MR5, no external power supply is required.
+specs: |-
+  - MIDI interface to control JX44 & JX42 data stream
+  - Standard-5 pin MIDI in and thru connections
+  - Two XLR outputs to control both amp and guitar switching
+  - DIP switch to configure channel, program or control changes
+  - Powered by the host Radial device, no external power supply required
+io:
+  - key: F2hRCL9j
+    name: MIDI In
+    signalFlow: input
+    category: midi
+    type: midi
+    connection: 5-pin din
+    maxConnections: 1
+    position: Right
+  - key: nZbAA3K9
+    name: MIDI Out
+    signalFlow: output
+    category: midi
+    type: midi
+    connection: 5-pin din
+    maxConnections: 1
+    position: Right
+  - key: PL8zm1qa
+    name: MIDI Thru
+    signalFlow: output
+    category: midi
+    type: midi
+    connection: 5-pin din
+    maxConnections: 1
+    position: Right
+  - key: nMa9o25t
+    name: JR5 Output 1
+    signalFlow: output
+    category: digital
+    type: proprietary
+    connection: xlr
+    maxConnections: 1
+    position: Right
+  - key: tDq96JX5
+    name: JR5 Output 2
+    signalFlow: output
+    category: digital
+    type: proprietary
+    connection: xlr
+    maxConnections: 1
+    position: Right
+links:
+  - url: https://www.radialeng.com/product-downloads#mr5
+    type: resource
+    title: User Guide

@@ -1,0 +1,80 @@
+id: ODa-zpQFkSHLN0QcA5zLP
+name: Tossover
+manufacturer: radial-engineering
+primaryCategory: utility
+categories:
+  - filter
+  - rack-mount
+  - discontinued
+  - routing
+capabilities:
+  - crossover
+  - filter
+url: https://www.radialeng.com/product/tossover
+description: The Radial Tossover is a 500 series frequency divider that lets you
+  separate and process low and high frequencies separately via fully variable
+  controls and slopes.
+details: |-
+  The Tossover is a unique 500 series module that pairs with any Radial power rack and enables the audio signal path to be frequency-divided into two stems, to process the high and low frequencies separately.
+
+  The Tossover is a 500 series two-way crossover module that may be used to split off desired frequencies for processing, or as a high-pass or low-pass filter. Each band features a choice of 12, 18 or 24 dB/octave filter slopes, variable cut-off frequency and level controls. The two filters may be used separately or combined to create a band-pass filter. Designed to interface with line level devices, the Tossover exhibits less than 0.001% distortion at all frequencies while producing less than 120dB of self-noise, for exceptionally linear, colour-free signal transfer.
+
+  On a vocal track, the Tossover's high-pass filter can extract the high end for processing with character-adding distortion, mixed with the dry signal as needed.
+
+  Used inside a Workhorse, the Tossover can split a bass guitar signal so each stem is processed individually, for example adding EQ and compression to the low frequencies while flanging the top end separately. On a keyboard, sending a Hammond patch into the Tossover and processing the bottom end with a slow flanger and the top with a chorus pedal creates realistic Leslie effects.
+specs: |-
+  - HPF: high-pass filter section, adjusts the high frequency output frequency, slope and amplitude, wired in series after the low-pass filter
+  - Frequency: adjusts the high frequency cut-off point above which the signal is allowed to pass
+  - Slope: 3-position switch sets the crossover slope to 12dB, 18dB or 24dB per octave
+  - Amplitude: adjusts the output level of the signal after the high-pass filter
+  - On: turns on the high-pass filter section
+  - LPF: low-pass filter section, controls the low frequency output frequency, slope and amplitude, wired in series before the high-pass filter
+  - XLR Input: located on the 500 series power rack, feeds a balanced line level signal into the Tossover
+  - Output Select: mini slider switch above the 15-pin card edge selects which of the two filter outputs is routed to the XLR or the Omniport when used with a Workhorse
+  - Omniport: 1/4-inch TRS connector (found on Radial Workhorse power racks), the alternate output. When the low-pass filter is assigned to the XLR, the high-pass filter output is automatically assigned to the Omniport
+  - Band Pass (Both): combines the two filters in series to create a band-pass effect
+  - Frequency response: <20Hz to >20KHz
+  - Intermodulation distortion: 0.002%
+  - Input impedance: 20K Ohms
+  - Equivalent input noise: -95dBu
+  - Maximum input: +12dBu
+  - Maximum output: +20dBu
+  - Output connectors: 4 balanced TRS outputs
+  - Filter slope: 12, 18, or 24dB per octave; 85Hz to 4000Hz filter frequency range (low pass); 130Hz to 5000Hz filter frequency range (high pass)
+  - Construction: 14-gauge steel
+  - Size (L x W x D): 9" x 6.25" x 2" (228 x 159 x 51mm)
+  - Weight: 1.5lb (0.7Kg)
+  - Power: 85mA maximum
+  - Warranty: Radial 3-year, transferable
+io:
+  - key: oxPA0rX0
+    name: XLR Input
+    signalFlow: input
+    category: audio
+    type: line
+    connection: xlr
+    maxConnections: 1
+    position: Bottom
+  - key: RCU33u7d
+    name: XLR Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: xlr
+    maxConnections: 1
+    position: Bottom
+  - key: sFiSEtH5
+    name: Omniport
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Bottom
+links:
+  - url: https://www.radialeng.com/product-downloads#tossover
+    type: resource
+    title: User Guide
+  - url: https://www.radialeng.com/wp-content/uploads/2018/05/Tossover-SmartSheet.pdf
+    type: resource
+    title: Smart Sheet

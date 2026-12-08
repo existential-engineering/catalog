@@ -1,0 +1,37 @@
+id: skO4tTCmv2dzjBh9WkJWF
+name: JR-2
+manufacturer: radial-engineering
+primaryCategory: control-surface
+url: https://www.radialeng.com/product/jr-2
+description: The Radial JR-2 is an innovative remote control that is equipped
+  with two footswitches, designated as MUTE and AB select.
+details: |-
+  The Radial JR-2 is an innovative remote control equipped with two footswitches, designated as MUTE and AB select. Although designated this way, the actual functionality of the switch depends on the specific Radial product that is connected.
+
+  The JR-2 connects to the host device using a standard balanced audio cable, with a choice of 1/4" TRS or XLR connections. It derives its power from the device being controlled, which in turn illuminates the on-board LED indicators to show the remote status. Both switches are latching type.
+specs: |-
+  - Remote control footswitch for compatible Radial products
+  - Draws power from connected Radial device
+  - Connect with either balanced XLR or 1/4″
+  - Heavy duty construction for years of trouble-free use
+io:
+  - key: J2fhswId
+    name: XLR Remote
+    signalFlow: bidirectional
+    category: audio
+    type: expression
+    connection: xlr
+    maxConnections: 1
+    position: Right
+  - key: QRpN3cpw
+    name: 1/4" TRS Remote
+    signalFlow: bidirectional
+    category: audio
+    type: expression
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+links:
+  - url: https://www.radialeng.com/product-downloads#jr-2
+    type: resource
+    title: User Guide

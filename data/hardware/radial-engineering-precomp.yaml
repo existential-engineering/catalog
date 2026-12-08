@@ -1,0 +1,84 @@
+id: y9r8ngtibctNKa_im_YHc
+name: PreComp
+manufacturer: radial-engineering
+primaryCategory: channel-strip
+categories:
+  - rack-mount
+  - compressor
+  - discontinued
+capabilities:
+  - compression
+url: https://www.radialeng.com/product/precomp
+description: The Radial PreComp is a 500 series channel strip that combines a
+  state-of the-art preamp with a full-function VCA compressor for dynamic
+  control over the signal.
+details: |-
+  The PreComp channel strip is a combination preamplifier and compressor made for the popular 500 series rack format and designed to bring greater efficiency to the recording process by simplifying gain stage management.
+
+  The PreComp is a straight-ahead channel strip that combines an ultra-clean preamp with a high-performance VCA compressor. With a wonderfully linear response from 20Hz to 20kHz and a noise floor below 120dB, the PreComp accurately reproduces signals upwards to +24dB without concern. On the compression side, the response curves demonstrate consistency at all signal levels along with a smooth transition as compression ratios increase, delivering dependable, distortion-free performance.
+
+  For a voice-over in post production or tracking a vocal, a mic plugs in, the mic level is set, and a touch of compression levels the signal and keeps it out of the red. As the front end for on-air broadcast, the level is set and compression ensures the voice is maximised, and the Q4 parametric EQ can be added to the signal chain through the Omniport 1/4" TRS insert for greater tonal control. For live recording, the PreComp captures the signal from the microphones while keeping the dynamics under control to prevent distortion, splitting the signal with the 1/4" TRS output on a Workhorse to feed the recorder and the XLR output to feed the PA system.
+specs: |-
+  - Combination preamp and compressor
+  - AccuState gain control for low noise operation
+  - Full-function compressor for dynamic control
+  - Each processor may be accessed separately
+  - Gain: sets the mic level, Accustate level control sets the input sensitivity and gain at the same time
+  - LED: stage meter indicates when signal is active, near threshold, and when compression is being applied
+  - 180°: reverses the polarity to help phase align two microphones or reduce feedback in a live situation
+  - High Pass Filter: cuts bass frequencies to reduce resonance which can muddy up a recording
+  - Thrsh: variable threshold control sets the point when compression takes effect
+  - Ratio: sets the compression from 1:1 (off) to 10:1, where a 10dB input produces 1dB at the output
+  - Slow-Fast: sets the speed at which the compressor takes effect, set to slow the initial transient such as a snap from a snare passes without compression
+  - In: turns the compressor on or off, used to compare the dry signal with the compressed results
+  - 48V: activates phantom power for condenser mics and active direct boxes, recessed to prevent accidental turn-on
+  - Audio circuit type: Accustate input with true variable gain front end
+  - Frequency response: 20Hz ~ 20kHz (-1.5dB @ 20Hz)
+  - Dynamic range: 112dB
+  - Gain: 55dB
+  - Total harmonic distortion: <0.003%
+  - Intermodulation Distortion: 0.03%
+  - Input Impedance: 3.3kOhms
+  - Output Impedance: 300 Ohms
+  - Equivalent Input Noise: -120dBu
+  - Noise Floor: -85dB @ +40dB of gain
+  - Maximum Input: +24dBu
+  - Features: 180° polarity reverse, HPF, Phantom Power, OmniPort
+  - Extras: Up to +25dB make up gain
+  - Size (L x W x D): 9" x 6.25" x 2" (228 x 159 x 51mm)
+  - Weight: 1.5lbs (0.7Kg)
+  - Power: 56mA
+  - Conditions: For use in dry locations only between 5°C and 40°C
+  - Warranty: Radial 3-year, transferable
+io:
+  - key: W2J4x285
+    name: Mic Input
+    signalFlow: input
+    category: audio
+    type: mic
+    connection: xlr
+    maxConnections: 1
+    position: Bottom
+  - key: 1vHVHV6S
+    name: XLR Output
+    signalFlow: output
+    category: audio
+    type: mic
+    connection: xlr
+    maxConnections: 1
+    position: Bottom
+  - key: T7S6E6O0
+    name: Omniport Insert
+    signalFlow: bidirectional
+    category: audio
+    type: insert
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Bottom
+links:
+  - url: https://www.radialeng.com/product-downloads#precomp
+    type: resource
+    title: User Guide
+  - url: https://www.radialeng.com/wp-content/uploads/2018/05/PreComp-smartsheet.pdf
+    type: resource
+    title: Smart Sheet

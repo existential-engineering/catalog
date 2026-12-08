@@ -1,0 +1,128 @@
+id: f-HxZ4dR9y5CJbc2MQ3W3
+name: SGI Stereo
+manufacturer: radial-engineering
+primaryCategory: utility
+url: https://www.radialeng.com/product/sgi-stereo
+description: The SGI Stereo is a line extension of Radial's high-performance
+  stereo line driver system for guitars, taking a pair of unbalanced instrument
+  signals and allowing them to be driven up to 100 metres (300ft) over a single
+  standard Cat5 Ethernet cable without noise or signal loss.
+details: |-
+  The SGI Stereo is an updated two-channel version of the original SGI system. Featuring locking RJ45 Ethernet connectors compatible with Neutrik etherCON locking connectors, the SGI Stereo allows a single Cat5 Ethernet cable to connect the TX to the RX. This allows guitar players with stereo rigs to connect to dual amplifiers in a remote location, such as an amp room in a studio or when amplifiers are placed remotely on large stages. The system can also be used with a facility's existing Ethernet infrastructure, which is beneficial for home studios and any application where rooms are wired with Ethernet cables but no analogue studio tie lines.
+
+  The SGI Stereo consists of two boxes: the SGI Stereo TX transmitter and the SGI Stereo RX receiver. A pedalboard output's 1/4" cables plug into the TX Left/Right inputs, the TX connects to the RX via a single standard Cat5 Ethernet cable, and the Left/Right 1/4" outputs of the RX feed the amplifiers. The SGI Stereo TX uses a discrete buffered circuit to drive the signals over long distances, while the SGI Stereo RX captures the stereo signal and converts it to the appropriate impedance to feed the amplifier(s), retaining the original tone.
+
+  The TX unit is equipped with Left/Right 1/4" Thru output jacks for sending unbalanced signals to local amplifiers or a direct box, eliminating the need to unplug from the SGI TX when connecting to nearby amps. If a connection is made to the Left Thru jack but not the Right Thru, both the left and right channels are summed together on the Left Thru output. The RX unit is equipped with a 180 degree polarity reverse switch for the left output, which can be used to correct signal cancellation for amplifiers wired out of phase, as well as independent ground lift switches for each channel.
+
+  The SGI Stereo Line Driver system features premium Jensen transformers, two in the TX and two in the RX, which in addition to helping with isolation to prevent hum and buzz from ground loops are a key part of the circuit that converts the signal at each end of the system. The transformers help achieve a wider, flatter frequency response, lower noise and distortion, improved dynamic range, and a greater signal-to-noise ratio, delivering audio cleanly across long distances without altering the original signal and tone.
+
+  The SGI Stereo ships with an included 15V power supply to power the TX transmit unit, but can also be used with standard pedalboard power supplies ranging from 9V to 18V, with both centre-pin positive and centre-pin negative polarities accepted. The system employs analogue audio over Ethernet, which requires no digital conversion and allows a lightweight, economical standard Cat5 Ethernet cable to run long distances between the TX and RX units, eliminating the need for XLR cables, and can connect using existing building Ethernet infrastructure to send signals between rooms without long cable runs.
+specs: |-
+  - Balanced stereo line driver for guitar pedals, pedalboards, or amp modellers
+  - Send signals up to 100 metres (300ft) without loss or noise
+  - Premium Jensen transformers for optimal sound quality
+  - Delivers natural tone to off-stage amplifiers
+  - Transmits analog audio over a single, economical Cat5 Ethernet cable
+  - Frequency response: 20Hz - 18kHz, +/-1dB
+  - Dynamic range: >103.4dB @ -20dBV, 20kHz BW
+  - Total harmonic distortion: <0.0052% @ -20dBu, 1kHz, 22Hz - 22kHz
+  - Intermodulation Distortion: <0.024% 60Hz/7kHz, 4:1, +4dBu
+  - Input Impedance: 200kOhm
+  - Output Impedance: 1.3kOhm
+  - Maximum Input: >8.28dBu @ 1% THD+N, 1kHz, unbalanced
+  - Cross Talk: <-32.7dB @ -20dBu, 10kHz
+  - Total Harmonic Distortion + Noise: <0.0056% @ -20dBu, 1kHz, 22Hz - 22kHz
+  - Signal to Noise Ratio: >91dB re -20dBu, 1kHz
+  - Input Connectors: TX: 2x 1/4" TS, RX: 1x etherCON RJ45
+  - Output Connectors: TX: 2x 1/4" TS (Thruputs), 1x etherCON RJ45, RX: 2x 1/4" TS
+  - 180 Switch (RX Only): reverses polarity on Left output
+  - Ground Lift Switches (RX Only): disconnects Pin-1 on associated 1/4" jack
+  - Power (TX Only): +/-9-18VDC compatible
+  - Construction: 14-gauge Steel Chassis
+  - Finish: Durable Powder Coat
+  - Size (L x W x D): 5" x 3.3" x 1.8" (127 x 84 x 46mm) for each unit
+  - Power: +/-9-18VDC compatible (ships with 15VDC)
+  - Warranty: Radial 3-year, transferable
+io:
+  - key: 5qSr2lb4
+    name: TX Input Left
+    signalFlow: input
+    category: audio
+    type: instrument
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: fuemZF07
+    name: TX Input Right
+    signalFlow: input
+    category: audio
+    type: instrument
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: asb8zGx1
+    name: TX Thru Left
+    signalFlow: output
+    category: audio
+    type: instrument
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: sJQMrESV
+    name: TX Thru Right
+    signalFlow: output
+    category: audio
+    type: instrument
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: HCyDVx5z
+    name: TX Transmit
+    signalFlow: bidirectional
+    category: digital
+    type: ethernet
+    connection: ethercon
+    maxConnections: 1
+    position: Right
+  - key: wx5t8apW
+    name: TX Power
+    signalFlow: input
+    category: power
+    type: power
+    connection: barrel
+    maxConnections: 1
+    position: Right
+  - key: yyCZTYuB
+    name: RX Receive
+    signalFlow: bidirectional
+    category: digital
+    type: ethernet
+    connection: ethercon
+    maxConnections: 1
+    position: Right
+  - key: uAp1AX1n
+    name: RX Output Left
+    signalFlow: output
+    category: audio
+    type: instrument
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: 5lugY6BQ
+    name: RX Output Right
+    signalFlow: output
+    category: audio
+    type: instrument
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+links:
+  - url: https://www.radialeng.com/product-downloads#sgi-stereo
+    type: resource
+    title: User Guide
+  - url: https://www.radialeng.com/wp-content/uploads/2026/01/SGI-Stereo-Smartsheet-11.2025.pdf
+    type: resource
+    title: Smart Sheet
+  - url: https://tapeop.com/reviews/gear/173/sgi-stereo-instrument-line-driver
+    type: review
+    title: "Review: Tape Op"
