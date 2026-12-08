@@ -5,7 +5,6 @@ primaryCategory: delay
 categories:
   - pedal
   - pitch-shifter
-  - discontinued
 capabilities:
   - delay
   - pitch-shift
@@ -21,6 +20,38 @@ specs: |-
   - Weight: 0.495 lbs
   - Power: 9V DC center negative, 125 mA
 io:
+  - key: g0i5rZK7
+    name: Input
+    signalFlow: input
+    category: audio
+    type: instrument
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: CXuZr69O
+    name: Output
+    signalFlow: output
+    category: audio
+    type: instrument
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Left
+  - key: sJOSqgzC
+    name: Control Input
+    signalFlow: input
+    category: audio
+    type: expression
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: 9Fklu2g6
+    name: USB-C
+    signalFlow: bidirectional
+    category: digital
+    type: usb
+    connection: usb-c
+    maxConnections: 1
+    position: Left
   - key: 0P1L4Ioy
     name: 9V DC Power Input
     signalFlow: input
@@ -28,4 +59,4 @@ io:
     type: power
     connection: barrel
     maxConnections: 1
-    position: Right
+    position: Left
