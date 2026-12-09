@@ -37,6 +37,9 @@ specs: |-
   - Maximum SPL: greater than 160 dB at 1 kHz, greater than 135 dB at 20 Hz
   - Power requirements: plate supply 135 VDC at 2 mA, filament supply 6 VDC at 150 mA, from the dedicated power supply
   - Operates only from its dedicated external power supply
+  - Microphone connector: 7-pin male XLR, linked to the power supply by the supplied 7-pin cable
+  - Output connector: male 3-pin XLR (pin 2 hot), on the power supply
+  - Power supply mains: 100-120 VAC or 220-240 VAC, 50-60 Hz, IEC inlet
   - Fully balanced output, electrically isolated by a special purpose Jensen output transformer
   - Triode-configured cathode follower circuitry drives long cable runs without high-frequency loss
   - Patented offset ribbon transducer (patent number 6,434,252)
@@ -51,18 +54,26 @@ specs: |-
   - Available as a matched pair, consecutively serial numbered
 io:
   - key: oxxPxYfv
-    name: Output
+    name: Microphone Output 7-pin
+    signalFlow: output
+    category: audio
+    type: mic
+    connection: 7-pin xlr
+    maxConnections: 1
+    position: Bottom
+  - key: U3I3cehg
+    name: Power Supply Output
     signalFlow: output
     category: audio
     type: mic
     connection: xlr
     maxConnections: 1
-    position: Bottom
-  - key: Ixfn8cJs
-    name: Power Supply Input
+    position: Left
+  - key: WKToPpUW
+    name: Power Supply AC Mains Input
     signalFlow: input
     category: power
     type: power
-    connection: proprietary
+    connection: iec-c14
     maxConnections: 1
-    position: Bottom
+    position: Right
