@@ -1,0 +1,72 @@
+id: 5nWef6dmnaHjI-9ULJgKI
+name: Mini-DA42
+manufacturer: schoeps
+primaryCategory: utility
+categories:
+  - digital
+  - outboard
+url: https://schoeps.de/produkte/zubehoer/aes-42-speiseboxen/mini-da42.html
+description: The Mini-DA42 powers digital microphones to the AES42 standard (in
+  particular the SuperCMIT) and performs the D/A conversion of their output
+  signals. It allows digital microphones to be used with equipment that only has
+  analogue or AES3 inputs.
+details: |-
+  The Mini-DA42 powers digital microphones to the AES42 standard, in particular the SuperCMIT, and performs the D/A conversion of their output signals.
+
+  It allows digital microphones to be operated with devices that only have analogue or AES3 inputs.
+
+  Inputs and outputs are reached through the supplied Sub-D breakout cable. The input is AES42 Mode 1 on XLR-3F, 110 ohms, marked in black. The outputs are AES3 on XLR-3M, 110 ohms, marked in blue, and two analogue outputs on XLR-3M, marked in yellow and red, balanced and ground-referenced, with a maximum cable length of 300 m.
+
+  Two indicators are fitted: a green operating LED, and a red error LED ("unlocked") that goes out as soon as the device detects a connected digital microphone.
+
+  Power is supplied as DC 12 to 18 V at 200 to 500 mA through a Hirose socket. A matching PSD DC plug-in power supply is included, and operation from other power supplies or from batteries or rechargeable cells is also possible.
+specs: |-
+  - Powers AES42 digital microphones and converts their output signals to analogue
+  - Input via the supplied Sub-D breakout cable: AES42 Mode 1 (XLR-3F, 110 ohms, black marking)
+  - Output via the supplied Sub-D breakout cable: AES3 (XLR-3M, 110 ohms, blue marking)
+  - Output via the supplied Sub-D breakout cable: 2 x analogue (XLR-3M, yellow and red marking), balanced and ground-referenced, maximum cable length 300 m
+  - Indicators: green operating LED, red error LED ("unlocked") which goes out once a connected digital microphone is detected
+  - Power supply: DC 12 to 18 V / 200 to 500 mA via a Hirose socket, PSD DC plug-in power supply included, operation from other supplies or batteries also possible
+  - Dynamic range of the Mini-DA42: 112 dB (A, RMS), greater than 98 dB (CCIR, q-peak)
+  - Dynamic range of the SuperCMIT with the Mini-DA42: greater than 107 dB (A, RMS), greater than 96 dB (CCIR, q-peak)
+io:
+  - key: qk3JB3Zu
+    name: AES42 Input (Mode 1)
+    signalFlow: input
+    category: digital
+    type: aes/ebu
+    connection: xlr
+    maxConnections: 1
+    position: Right
+  - key: tsF3EV6e
+    name: AES3 Output
+    signalFlow: output
+    category: digital
+    type: aes/ebu
+    connection: xlr
+    maxConnections: 1
+    position: Right
+  - key: 50Wxqiib
+    name: Analogue Output L
+    signalFlow: output
+    category: audio
+    type: line
+    connection: xlr
+    maxConnections: 1
+    position: Right
+  - key: MUde9veO
+    name: Analogue Output R
+    signalFlow: output
+    category: audio
+    type: line
+    connection: xlr
+    maxConnections: 1
+    position: Right
+  - key: Ja7ol0Fq
+    name: DC Power Input (12 to 18 V, Hirose)
+    signalFlow: input
+    category: power
+    type: power
+    connection: proprietary
+    maxConnections: 1
+    position: Right

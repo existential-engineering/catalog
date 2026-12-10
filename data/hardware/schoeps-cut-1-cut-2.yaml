@@ -1,0 +1,58 @@
+id: dYrln_kM-iyFWVODQ-uXD
+name: CUT 1
+manufacturer: schoeps
+primaryCategory: filter
+categories:
+  - discontinued
+capabilities:
+  - filter
+url: https://schoeps.de/produkte/zubehoer/zubehoer-colette/cut-1-cut-2.html
+description: Active low-frequency attenuator for the Colette system that is
+  inserted between microphone capsule and CMC microphone amplifier, combining a
+  permanently active steep infrasound filter with a continuously adjustable
+  low-frequency response.
+details: |-
+  The CUT 1/2 is inserted between the capsule and the microphone amplifier. It has two functions.
+
+  First, it keeps infrasound interference away from the following equipment. Pressure-gradient receivers (directional microphones) in particular deliver very high infrasound signal levels in wind, which can saturate transformer inputs or amplifier stages before the audible part of the interference causes clipping. To avoid this, a permanently active, steep-slope infrasound filter cuts frequencies below 60 Hz (CUT 1) or 30 Hz (CUT 2) at a slope of 24 dB per octave. The character of speech, which is the preferred application of the CUT, is barely affected by this. The permanent filter of the CUT 2 cuts one octave lower still, so that any audible influence on speech recordings is ruled out.
+
+  Second, a further filter lets the user shape the low-frequency response as desired, for example to compensate for the proximity effect and to improve speech intelligibility in reverberant rooms. A recessed potentiometer is provided for this, with which the frequency response can be varied between 70 Hz (CUT 1) or 35 Hz (CUT 2) and 600 Hz along the published curves. The filter slope is 6 dB per octave.
+
+  By its nature the CUT does not improve the tonal neutrality of a microphone. In many cases, however, and especially in combination with a windscreen, it is the only way to obtain a usable recording at all. With standard microphone amplifiers the CUT raises the gain by 5 dB, while the CMC version marked "+5dB" keeps its already raised gain.
+
+  The body of the filter has a step in its diameter at the front end, which makes it easier to position the W 20 and W 20 R1 windscreen baskets. Because the weight of the microphone increases when the CUT is used, the harder version of the elastic suspension (A 20 S) should be chosen.
+specs: |-
+  - Screws onto the CMC microphone amplifier, between capsule and amplifier
+  - Permanently active steep-slope infrasound filter below 60 Hz (CUT 1) or 30 Hz (CUT 2), 24 dB per octave
+  - Particularly effective suppression of infrasound
+  - Recessed potentiometer for continuously adjustable low-frequency attenuation between 70 Hz (CUT 1) or 35 Hz (CUT 2) and 600 Hz, 6 dB per octave
+  - Can be used to compensate for the proximity effect
+  - Raises the gain of standard microphone amplifiers by 5 dB; the CMC version marked "+5dB" keeps its already raised gain
+  - Stepped front body diameter eases positioning of the W 20 and W 20 R1 windscreen baskets
+  - The harder elastic suspension A 20 S is recommended because of the added weight
+  - Powered by the CMC microphone amplifier it is screwed onto, with no power connector of its own
+io:
+  - key: ljAfFQzN
+    name: Capsule Input
+    signalFlow: input
+    category: audio
+    type: mic
+    connection: proprietary
+    maxConnections: 1
+    position: Top
+  - key: Wpi7B2vu
+    name: Microphone Amplifier Output
+    signalFlow: output
+    category: audio
+    type: mic
+    connection: proprietary
+    maxConnections: 1
+    position: Bottom
+  - key: MoRyMs7r
+    name: Power from CMC Microphone Amplifier
+    signalFlow: input
+    category: power
+    type: power
+    connection: proprietary
+    maxConnections: 1
+    position: Bottom

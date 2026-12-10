@@ -1,0 +1,103 @@
+id: 1e7JdZ1NcaWJrfE8Msuyh
+name: CMC 6
+manufacturer: schoeps
+primaryCategory: preamp
+categories:
+  - microphone
+supersedes: YxJOtmmG_N9l1OHtGIJa8
+capabilities:
+  - filter
+url: https://schoeps.de/produkte/colette/mikrofonverstaerker/cmc-6.html
+description: Microphone amplifier for the SCHOEPS Colette series with a fully
+  balanced signal path and a very low-impedance output. It screws onto any MK
+  capsule to form a complete condenser microphone and runs on either 12 V or 48
+  V phantom power.
+details: |-
+  The CMC 6 is the most widely used amplifier in the SCHOEPS Colette range. Its signal path is completely balanced, and its electrical characteristics set a benchmark for low distortion and common-mode rejection.
+
+  Condenser microphone capsules cannot be run directly from microphone cables or microphone inputs, so a microphone amplifier has to sit between them. Every MK capsule of the Colette series is screwed onto a microphone amplifier, and only the two together form a complete microphone.
+
+  The CMC 6 U can be operated on 12 V and on 48 V phantom power. Its circuit detects the supply automatically and adjusts to it, and the characteristics stay essentially unchanged, with only the current matched to the supply voltage. That current is higher at 12 V than at 48 V, yet power consumption is lower at 12 V, which is an advantage for battery operation.
+
+  Above 20 kHz the signal is attenuated to guard against interference in the ultrasonic range, such as the ultrasonic autofocus of a film camera. RF immunity comes from the SCHOEPS RFI Shield, and the balanced output stage works in class A with no transformer and no capacitor.
+
+  Alongside the standard CMC 6 U there are further versions. The CMC 6 linear drops the lower cut-off frequency to 10 Hz on request, for pressure transducers that should capture frequencies below 20 Hz unattenuated. The CMC 6 U +5 dB is 5 dB more sensitive than the standard version, which lowers its maximum SPL by the same amount. The CMC 6xt U is the 40 kHz version.
+specs: |-
+  - Frequency range: 20 Hz to 20 kHz
+  - Sensitivity: determined by the capsule fitted
+  - Maximum output voltage: 1 V (0 dBV) into a 1 kΩ load
+  - Maximum SPL (THD below 0.5 %): 131 dB-SPL with MK 4 (P48, P12)
+  - Low cut filter: 20 Hz, 12 dB per octave
+  - Lowest recommended load impedance: 1 kΩ
+  - Output impedance: 42 Ω
+  - Maximum cable length: over 400 m
+  - SCHOEPS RFI Shield: yes
+  - Power supply and permissible range: P48 at 20 to 52 V, P12 at 10 to 13 V
+  - Current consumption: 4 mA (P48), 8 mA (P12)
+  - Common-mode rejection of the outputs (CMRR) at 1 kHz: over 55 dB
+  - Output: XLR-3M, analog, 1 channel
+  - Length: 116 mm
+  - Diameter: 20 mm
+  - Weight: 60 g
+  - Finish: matt grey, with Chromagreen and Rauchsilber (smoke silver, resembling the classic Schoeps nickel) available as special colours
+  - Frequency-independent impedance response and reliable operation even on weak phantom power
+io:
+  - key: ESw5zmvn
+    name: Colette Capsule Mount
+    signalFlow: input
+    category: audio
+    type: mic
+    connection: proprietary
+    maxConnections: 1
+    position: Top
+  - key: ruIi1Gg4
+    name: Audio Output
+    signalFlow: output
+    category: audio
+    type: mic
+    connection: xlr
+    maxConnections: 1
+    position: Bottom
+  - key: sEk6T0bc
+    name: Phantom Power Input (P48 / P12)
+    signalFlow: input
+    category: power
+    type: power
+    connection: xlr
+    maxConnections: 1
+    position: Bottom
+versions:
+  - name: A0
+    releaseDate: "1991"
+    description: Market launch of the CMC 6, discrete components, engraving on the
+      XLR foot, a longer tube than the CMC 5, no engraving ring, and the first
+      variable phantom power for P12 or P48 with wide tolerance of non-standard
+      intermediate voltages.
+  - name: A1
+    releaseDate: "1997"
+    description: Small changes to the electronics.
+  - name: B0
+    releaseDate: "2007"
+    description: New board layout, partly SMD, with the FET and the output stage
+      still built from discrete components.
+  - name: B1
+    releaseDate: "2008"
+    description: Laser engraving introduced.
+  - name: C0
+    releaseDate: "2009"
+    description: Improved RF protection from around serial 34000 onwards, the RFI
+      upgrade, recognisable by the gold plate in the XLR.
+  - name: C1
+    releaseDate: "2012"
+    description: Reworked P12 and P48 switchover.
+  - name: C2
+    releaseDate: "2013"
+    description: Stronger protection diodes against overvoltage pulses from static
+      discharge.
+  - name: C3
+    releaseDate: "2015"
+    description: Mechanically more stable mounting of the circuit board to the XLR foot.
+  - name: D0
+    releaseDate: "2019"
+    description: Better protection of the high-impedance section, components completely SMD.
+releaseDate: "1991"

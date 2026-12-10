@@ -1,0 +1,57 @@
+id: uyOzp-mOfrgJlyw7Yay2x
+name: PSD 42
+manufacturer: schoeps
+primaryCategory: utility
+categories:
+  - outboard
+  - digital
+  - microphone
+url: https://schoeps.de/produkte/zubehoer/aes-42-speiseboxen/psd-42.html
+description: Power supply box that feeds digital microphones to the AES42
+  standard and passes their signal on as AES3, for use with the CMD 42 or the
+  SuperCMIT.
+details: |-
+  The PSD 42 feeds digital microphones to the AES42 standard. It takes an AES42 signal at its input and provides an AES3 signal at its output, for use with the CMD 42 or the SuperCMIT.
+
+  Power comes from the supplied PSD DC mains adapter (90 to 240 V, 50/60 Hz, in a EU or a USA version), which connects through a 4-pole Hirose socket that also carries the status LED.
+
+  The unit has no additional AES3 id (S/PDIF) output. Adapter cables to AES3 id are available from third parties, for example the pro snake AES/EBU SPDIF Cable 3, and 110 ohm cable is specified for them. On XLR, pin 1 is shield, pin 2 is (+) and pin 3 is (-). On a BNC or RCA connector, the centre pin is (+), the outer ring is (-) and the shield is not used.
+
+  Product history: the box was introduced in 2010 as the PSD 2U. In 2024 it was renamed PSD 42 and revised, with better support for sample rates up to 192 kHz and without the additional AES3 id (S/PDIF) output that the earlier version carried.
+specs: |-
+  - Feeds digital microphones to the AES42 standard
+  - AES42 input, AES3 output
+  - For use with the CMD 42 or the SuperCMIT
+  - Support for sample rates up to 192 kHz
+  - No additional AES3 id (S/PDIF) output; third-party adapter cables to AES3 id are available
+  - 110 ohm cable specified for an AES3 id adapter cable
+  - XLR pinout: pin 1 shield, pin 2 (+), pin 3 (-)
+  - BNC and RCA pinout: centre pin (+), outer ring (-), shield not used
+  - 4-pole Hirose socket for the power supply, with status LED
+  - Supplied with the PSD DC mains adapter (90 to 240 V, 50/60 Hz, EU or USA version)
+io:
+  - key: 8bR3h7OS
+    name: AES42 Input
+    signalFlow: input
+    category: digital
+    type: aes/ebu
+    connection: xlr
+    maxConnections: 1
+    position: Right
+  - key: S3yjFigr
+    name: AES3 Output
+    signalFlow: output
+    category: digital
+    type: aes/ebu
+    connection: xlr
+    maxConnections: 1
+    position: Left
+  - key: cr5aijIM
+    name: Power Input (4-pole Hirose)
+    signalFlow: input
+    category: power
+    type: power
+    connection: proprietary
+    maxConnections: 1
+    position: Right
+releaseDate: "2024"

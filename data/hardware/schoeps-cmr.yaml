@@ -1,0 +1,65 @@
+id: -on65HgIFMK0ihpR7QFr4
+name: CMR
+manufacturer: schoeps
+primaryCategory: preamp
+categories:
+  - microphone
+  - discontinued
+url: https://schoeps.de/produkte/colette/mikrofonverstaerker/cmr.html
+description: The CMR is the amplifier for connecting MK capsules of the Colette
+  series directly to bodypack transmitters. It needs no P48 phantom powering,
+  only about 4 V and 1 mA, as most bodypack transmitters already provide for
+  electret capsules.
+details: |-
+  The CMR is the amplifier for connecting MK capsules directly to bodypack transmitters. It makes do with only about 2 to 4 % of the power the CMC 6 needs, so no P48 phantom powering is required, only a voltage and current of about 4 V and 1 mA, as is available on most bodypack transmitters for operating electret capsules.
+
+  With the CMR, the microphone capsules of the Colette series can be operated directly on bodypack transmitters. Like an electret capsule it draws very little current, yet it still offers a low internal impedance and relatively high immunity to interference, and it adds the familiar SCHOEPS sound quality without compromise.
+
+  The connecting cable is reinforced with Kevlar fibres, which makes it very robust, flexible in the cold and resistant to twisting.
+
+  The CMR can be used on bodypack transmitters whose input connector passes a current of 1 mA through the microphone while the voltage present at the microphone is at least 4 V. Only a limited number of transmitters are compatible, among them models from Sennheiser and Wisycom, and the current list of compatible devices is available in the download section. Use with digital transmitters is not intended, because interference can occur.
+specs: |-
+  - Amplifier for bodypack transmitters without phantom powering
+  - Sensitivity: approximately 4.5 dB lower (60 %) than the same capsule with a CMC 6
+  - Maximum output voltage: 0.9 V (-1 dBV) into a 20 kilohm load
+  - Maximum output voltage: 0.56 V (-5 dBV) into a 2 kilohm load
+  - Low cut filter: none
+  - Lowest recommended load impedance: 5 kilohm
+  - Output impedance at 1 kHz: 15 ohm
+  - SCHOEPS RFI Shield: none
+  - Powering and permissible range: 4 to 10 V
+  - Current consumption: 1 mA
+  - Output: customer-specific connector, analogue, 1 channel, unbalanced
+  - Connector: assembled to customer specification
+  - Output cable length: 2 m standard, other lengths possible
+  - Output cable diameter: 3 mm
+  - Length: 38 mm
+  - Diameter: 20 mm
+  - Weight: 25 g
+  - Finish: matte grey, or a special paint finish
+  - Connecting cable reinforced with Kevlar fibres, robust, flexible in the cold and resistant to twisting
+io:
+  - key: 9EbLKLIg
+    name: Colette Capsule Input
+    signalFlow: input
+    category: audio
+    type: mic
+    connection: proprietary
+    maxConnections: 1
+    position: Top
+  - key: okvlbYIE
+    name: Analog Output (unbalanced, on a 2 m cable)
+    signalFlow: output
+    category: audio
+    type: mic
+    connection: proprietary
+    maxConnections: 1
+    position: Bottom
+  - key: K11VW4nl
+    name: Transmitter Powering Input (4 to 10 V)
+    signalFlow: input
+    category: power
+    type: power
+    connection: proprietary
+    maxConnections: 1
+    position: Bottom

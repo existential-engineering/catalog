@@ -1,0 +1,65 @@
+id: l-qA1MO4kBFfzYerdp9Px
+name: CMC 1 K
+manufacturer: schoeps
+primaryCategory: preamp
+categories:
+  - microphone
+  - condenser
+capabilities:
+  - filter
+url: https://schoeps.de/produkte/colette/mikrofonverstaerker/cmc-1-k.html
+description: The CMC 1 K is identical to the CMC 1 U, but carries a permanently
+  attached cable instead of a built-in XLR connector. It is the shortest version
+  of the CMC 1 microphone amplifier for the Colette series.
+details: |-
+  The CMC 1 K is a microphone amplifier from the SCHOEPS Colette series. It is identical to the CMC 1 U, except that it carries a permanently attached cable instead of a built-in XLR connector, and it is the shortest version of the CMC 1.
+
+  The page presents it as a full alternative to the established CMC 6. It is compatible with all existing MK capsules and with the active Colette accessories, for example the CUT 60 or the RC.
+
+  The amplifier is offered with several cable lengths and output connectors, including versions for use on a bodypack transmitter with P12 or P48. The standard configuration is a 5 m cable with an XLR-3M connector, and 0.5 m cables with 3-pin Lemo connectors for Sound Devices and Zaxcom transmitters are listed as options. A special version with any cable length is available on request, and the stated lengths may deviate by up to 5 percent.
+
+  Powering is P48 or P12 phantom power through the output. A 20 Hz low cut filter with a slope of 12 dB per octave and the SCHOEPS RFI shield are built in. The standard finish is matt grey, with Chromagreen and Rauchsilber (which resembles the classic Schoeps nickel) offered as special colours.
+specs: |-
+  - Frequency range: 20 Hz to 20 kHz
+  - Maximum output voltage: 1.8 V (5 dBV) into a 1 kΩ load
+  - Maximum sound pressure level (THD < 0.5 %): 135 dB-SPL with P48 and an MK 4 capsule, 131 dB-SPL with P12 and an MK 4 capsule
+  - Low cut filter: 20 Hz, 12 dB per octave
+  - Output impedance: 50 Ω ± 1 Ω (8 Hz to 50 kHz)
+  - Lowest recommended load impedance: 1 kΩ
+  - Common mode rejection of the outputs (CMRR) at 1 kHz: greater than 55 dB
+  - Maximum cable length: more than 400 m / 1300 ft
+  - SCHOEPS RFI shield: yes
+  - Power supply and permissible range: P48 / 30 V to 52 V, P12 / 11 V to 13 V
+  - Current consumption: 2 mA with P48, 3 mA with P12
+  - Output: XLR-3M, analog, 1 channel
+  - Length: 29 mm / approximately 1.1 in
+  - Diameter: 20 mm / 0.8 in
+  - Weight: approximately 28 g / 1 oz without cable
+  - Finish: matt grey, with Chromagreen and Rauchsilber as special colours
+  - Cable: standard 5 m with XLR-3M connector, optional 0.5 m with 3-pin Lemo for Sound Devices A 10 or for Zaxcom ZMT (phantom), special lengths on request
+  - Stated cable lengths can deviate by up to 5 percent
+io:
+  - key: ClR7Y9y8
+    name: Colette Capsule Mount
+    signalFlow: input
+    category: audio
+    type: mic
+    connection: proprietary
+    maxConnections: 1
+    position: Top
+  - key: 79jSA2yg
+    name: Output (fixed cable, XLR-3M)
+    signalFlow: output
+    category: audio
+    type: mic
+    connection: xlr
+    maxConnections: 1
+    position: Bottom
+  - key: Ssgru2Vg
+    name: Phantom Power P48 / P12 (via output)
+    signalFlow: input
+    category: power
+    type: power
+    connection: xlr
+    maxConnections: 1
+    position: Bottom

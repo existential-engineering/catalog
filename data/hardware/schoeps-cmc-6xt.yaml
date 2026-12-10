@@ -1,0 +1,64 @@
+id: AWqsvHrl8qqW2_B34N9lF
+name: CMC 6xt
+manufacturer: schoeps
+primaryCategory: preamp
+categories:
+  - microphone
+capabilities:
+  - filter
+url: https://schoeps.de/produkte/colette/mikrofonverstaerker/cmc-6xt.html
+description: HiRes version of the CMC 6 microphone amplifier for the SCHOEPS
+  Colette series, extending the frequency response of all axial MK capsules
+  upward to above 40 kHz. It was designed for low self-noise above 20 kHz, so a
+  high dynamic range is kept at high sampling rates and when material is pitched
+  down for sound design.
+details: |-
+  The CMC 6xt is the HiRes version of the CMC 6. With it, the frequency response of all axial capsules of the Colette series (MK 2 H/S, 21, 22, 4, 41 and 5) is extended upward to above 40 kHz.
+
+  That extended range is useful when recording at high sampling rates, in particular where the material is to be pitched down later for sound design.
+
+  Development of the CMC 6xt concentrated on low self-noise above 20 kHz. A high dynamic range is therefore retained in recordings at high sampling rates and when down-pitching, which stops the noise from masking the often very small useful signal above 20 kHz or from becoming audible once the material has been pitched down.
+
+  Sensitivity is a property of the capsule rather than of the amplifier: it is the same as on the CMC 6 and depends on which MK capsule is fitted. The amplifier delivers one analog channel on an XLR-3M output and runs on either 48 V or 12 V phantom power.
+specs: |-
+  - Frequency range: 20 Hz to 60 kHz
+  - Sensitivity: determined by the capsule fitted, the same as on the CMC 6
+  - Maximum output voltage: 1 V (0 dBV) into a 1 kΩ load
+  - Low cut filter: 20 Hz, 12 dB per octave
+  - Lowest recommended load impedance: 1 kΩ
+  - Output impedance: 42 Ω
+  - Maximum cable length: over 400 m
+  - SCHOEPS RFI Shield: yes
+  - Power supply and permissible range: P48 above 20 V, P12 above 10 V
+  - Current consumption: 4 mA (P48), 8 mA (P12)
+  - Common-mode rejection of the outputs (CMRR) at 1 kHz: over 60 dB
+  - Output: XLR-3M, analog, 1 channel
+  - Length: 116 mm
+  - Diameter: 20 mm
+  - Weight: 60 g
+  - Finish: matt grey, with Chromagreen and Rauchsilber (smoke silver, resembling the classic Schoeps nickel) available as special colours
+io:
+  - key: lYRsnOcq
+    name: Colette Capsule Mount
+    signalFlow: input
+    category: audio
+    type: mic
+    connection: proprietary
+    maxConnections: 1
+    position: Top
+  - key: CdFu9Fp1
+    name: Audio Output
+    signalFlow: output
+    category: audio
+    type: mic
+    connection: xlr
+    maxConnections: 1
+    position: Bottom
+  - key: EFJeltix
+    name: Phantom Power Input (P48 / P12)
+    signalFlow: input
+    category: power
+    type: power
+    connection: xlr
+    maxConnections: 1
+    position: Bottom
