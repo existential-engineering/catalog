@@ -1,0 +1,72 @@
+id: O8reWzTiehwRoL5Tr_jJY
+name: CMD 42
+manufacturer: schoeps
+primaryCategory: preamp
+categories:
+  - digital
+  - microphone
+capabilities:
+  - limiting
+  - equalization
+url: https://schoeps.de/produkte/colette/mikrofonverstaerker/cmd-42.html
+description: The CMD 42 is the digital microphone amplifier from Schoeps. It
+  converts the signal of the microphone capsule directly into the digital
+  domain.
+details: |-
+  The CMD 42 is a digital microphone amplifier for the Colette series and works with every MK capsule and with the accessories of the Colette range. It converts the capsule signal directly into the digital domain and uses the AES42 interface in Mode 1 and Mode 2. Schoeps recommends it for film sound and sound design.
+
+  Like the SuperCMIT, the CMD 42 relies on AES42, so in principle a small power supply unit on an AES3 input is sufficient, because the amplifier is configured through a free app. The download area lists a selection of currently compatible interfaces.
+
+  The CMD 42 is not intended to replace analogue microphones. It is aimed at applications where its particular features add measurable value: the digital output keeps interference off the microphone cable, and the full dynamic range of the microphone is carried into the digital domain, so analogue gain staging is no longer needed. Sample rates reach 192 kHz and the extended frequency response of the capsule is captured above 40 kHz with the "xt" functionality, while self noise that stays low above 20 kHz preserves audio quality when material is pitched down.
+
+  Onboard DSP adds a limiter, a mono upmix and numerous EQs. The two-channel output delivers a processed and an unprocessed signal, which can serve as a backup, as a cloned signal or as a stereo signal by way of the mono upmix. An integrated multicolour LED shows the current operating state.
+
+  Control runs through the free Schoeps Remote App. Parameters are set in the app and sent to the microphone as an acoustic signal, so no radio link is involved. The product history starts with the CMD 2, the first digital microphone amplifier from Schoeps, launched in 2005; public beta testing of the CMD 42, built on an entirely new platform, began in 2021 and the product launched in 2024.
+specs: |-
+  - Frequency range: 8 Hz to 96 kHz
+  - Sensitivity with MK 2: -40 dBFS at 1 Pa
+  - Equivalent noise level with MK 2: 12 dB (A-weighted), 23 dB (CCIR)
+  - Maximum SPL (THD below 0.5 %) with MK 2: 134 dB-SPL without the pad, 152 dB-SPL with the pad engaged
+  - Latency: Pure Mode 11 samples (0.06 ms at 192 kHz), Full Mode 2.2 ms, peak limiter 1 ms
+  - Maximum cable length: over 200 m with AES cable
+  - SCHOEPS RFI Shield: yes, highest immunity
+  - Power supply: AES42, 24 bit, permissible range 6 to 12 V
+  - Current draw: 120 mA at 10 V
+  - Output: XLR-3M, digital AES42 Mode 1 or Mode 2, two-channel
+  - Sample rates: 44.1, 48, 88.2, 96, 176.4 and 192 kHz
+  - Length 116 mm, diameter 20 mm, weight 70 g
+  - Finish: matte grey
+  - Compatible with all MK capsules and with the accessories of the Colette series
+  - DSP functions: limiter, mono upmix, numerous EQs
+  - Flexible status display through the integrated multicolour LED
+  - Controlled by the free Schoeps Remote App for the Apple App Store and the Google Play Store, which sends settings acoustically rather than over a radio link
+  - Compatible digital wireless transmitters: Sound Devices A20-TX, Zaxcom TRX743, Zaxcom TRX745
+  - Exactly the same length as a CMC 6 and only 10 g heavier, so most suspensions and windshields fit as they do on the CMC 6
+  - The lower section measures 20 mm in diameter against 19 mm on the CMC 6, so the COSI windshield basket COSI-L-20-20 or the holder COSI-HLD-20-20 (also designated COSI-HLD-CMC 1U) is required
+  - Supplied in a wooden box
+io:
+  - key: 7WSnCNeC
+    name: Capsule Input (Colette)
+    signalFlow: input
+    category: audio
+    type: mic
+    connection: proprietary
+    maxConnections: 1
+    position: Top
+  - key: bYLWMtxi
+    name: Digital Output AES42 (XLR-3M)
+    signalFlow: output
+    category: digital
+    type: aes/ebu
+    connection: xlr
+    maxConnections: 1
+    position: Bottom
+  - key: euRSazbl
+    name: AES42 Remote Power 6-12 V
+    signalFlow: input
+    category: power
+    type: power
+    connection: xlr
+    maxConnections: 1
+    position: Bottom
+releaseDate: "2024"
