@@ -1,0 +1,83 @@
+id: lK3hxzlDi517rlBQcnuOr
+name: Core
+manufacturer: squarp-instruments
+primaryCategory: midi
+categories:
+  - utility
+  - routing
+  - sequencer
+capabilities:
+  - sequencing
+url: https://squarp.net/core/
+description: With robust USB Host, USB Device, and MIDI inputs, Core
+  intelligently merges all incoming signals. It is a translator between a
+  computer, hardware sequencers, keyboards and a Eurorack system.
+details: |-
+  Core does not just take MIDI input and convert it into CV Pitch, Gate, Velocity, Aftertouch, or Control Change. Thanks to its Engines, Core can also shape the signal itself, applying range, glide to pitch, and slew to modulation signals.
+
+  A dedicated Play/Stop button and a precise internal BPM let Core act as the system's master clock, and it can also be configured to follow external gear. A master Swing effect is included.
+
+  The dedicated MIDI Output converts USB MIDI to classic MIDI, while broadcasting sync across any ports.
+specs: |-
+  - Merges incoming signals from USB Host, USB Device and MIDI inputs
+  - Converts MIDI to CV Pitch, Gate, Velocity, Aftertouch and Control Change
+  - Engines shape the converted signal, with range, glide on pitch and slew on modulation
+  - Dedicated Play/Stop button and precise internal BPM for master clock duty
+  - Can be configured to follow external gear for clock and transport
+  - Master Swing effect
+  - Dedicated MIDI Output converts USB MIDI to classic MIDI
+  - Broadcasts sync across any ports
+  - Four MIDI ports: USB Device, USB Host, MIDI In and MIDI Out
+  - Drives one or two xp32 expander modules, which carry the physical CV/Gate outputs, for up to 64 outputs (32 per xp32 port)
+  - Each xp32 provides 32 CV outputs as 8 tracks x 4 outputs (A, B, C, D) supporting PITCH, GATE, VELO, AFTR and CC, with cross-track polyphonic voice allocation
+  - Generative output Engines (MOTIF, EUCLID, LOGIC, CLOCK) plus LFO and AHDSR envelope modulation sources
+  - Runs on its internal clock with BPM control or synchronizes to an external MIDI clock
+io:
+  - key: wPpRlkqk
+    name: USB Device
+    signalFlow: bidirectional
+    category: midi
+    type: usb
+    connection: usb-c
+    maxConnections: 1
+    position: Right
+  - key: ZmJbroBC
+    name: USB Host
+    signalFlow: bidirectional
+    category: midi
+    type: usb
+    connection: usb-a
+    maxConnections: 1
+    position: Right
+  - key: iPcWKxNj
+    name: MIDI In
+    signalFlow: input
+    category: midi
+    type: midi
+    connection: 5-pin din
+    maxConnections: 1
+    position: Right
+  - key: Cd6ntpQM
+    name: MIDI Out
+    signalFlow: output
+    category: midi
+    type: midi
+    connection: 5-pin din
+    maxConnections: 1
+    position: Right
+  - key: kJz3M9M6
+    name: xp32 Expander Port 1
+    signalFlow: output
+    category: digital
+    type: proprietary
+    connection: proprietary
+    maxConnections: 1
+    position: Right
+  - key: oqq63nfr
+    name: xp32 Expander Port 2
+    signalFlow: output
+    category: digital
+    type: proprietary
+    connection: proprietary
+    maxConnections: 1
+    position: Right
