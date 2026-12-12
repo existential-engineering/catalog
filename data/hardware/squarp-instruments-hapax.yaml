@@ -1,0 +1,123 @@
+id: 8hDaiA6pr1F5k9Ezlb5_7
+name: Hapax
+manufacturer: squarp-instruments
+primaryCategory: sequencer
+categories:
+  - midi
+  - midi-effect
+  - digital
+capabilities:
+  - sequencing
+url: https://squarp.net/hapax/
+description: The professional standalone sequencer. Hapax brings together every
+  tool you need to craft ideas in the studio and deliver flawless performances
+  on stage.
+details: |-
+  Hapax is a standalone hardware sequencer built to sit at the heart of a setup. It sequences and synchronises vintage analog classics, modern digital synths, modular rigs and a DAW from one place.
+
+  Sixteen tracks per project, each carrying sixteen patterns, give capacity for up to a million notes and events. A dual-processor architecture records, transforms and evolves that data instantly without latency, and a dual-project architecture runs two fully independent projects side by side, so one can be composed while the other performs.
+
+  Hapax is the first hardware sequencer to offer complete support for MIDI Polyphonic Expression recording, capturing slides, bends, gestures and articulation from an external MPE keyboard. Tracks can be polyphonic or MPE, and a single drum track can control up to eight instruments through a dedicated drum sequencer.
+
+  Four modes cover the workflow. Live mode plays an isomorphic keyboard, a chord generator and live drumming across the 128-pad matrix. Step mode programs patterns with uTime micro-timing, conditionals and probabilities, note repeats, loop points and scale lock. Pattern mode launches independent or synchronised patterns with run modes, follow actions, transposition, sections and songs. Automation mode records and draws automation for effects parameters, CV outputs and MIDI messages including CC, pitch bend, aftertouch, NRPN and program changes.
+
+  A suite of real-time, polyphonic, non-destructive MIDI effects runs alongside project-wide assignable LFOs, with every parameter automatable and routable through the modMatrix. The instrument is built around dual ARM processors in a rugged minimalist chassis, favours dedicated controls over key combinations, and adds two grayscale displays for visual feedback when composing. HapaxOS gains new features and parameters through regular updates.
+specs: |-
+  - 16 tracks per project, 16 patterns per track
+  - Up to a million notes and events per project
+  - Dual-processor architecture for latency-free recording and transformation
+  - Dual-project architecture with two fully independent projects running simultaneously
+  - Full MIDI Polyphonic Expression (MPE) recording support
+  - 128-pad matrix
+  - Two grayscale displays
+  - 192 ppqn recording resolution
+  - 16-bit CV inputs for automation recording
+  - CV outputs with per-pattern automation
+  - Polyphonic, MPE and drum track types, one drum track controlling up to 8 instruments
+  - Real-time polyphonic non-destructive MIDI effects with project-wide assignable LFOs
+  - modMatrix routing with every parameter automatable
+  - Per-track time elasticity, playback speed as a percentage of BPM
+  - Per-pattern length from a 16th note to 32 bars
+  - Undo and redo with extensive history, plus pattern snapshots
+  - Dedicated copy, paste and delete buttons
+  - Looper-style recording, countdown, metronome and punch-in modes
+  - Scale lock, conditionals, triggers, probabilities, note repeats and loop points
+  - Run modes: forward, backward, ping-pong and random
+  - Sections and song chaining, with scheduled pattern changes
+  - Program change sending per pattern
+  - Dual ARM processors
+  - Updatable HapaxOS firmware
+  - ON/OFF switch, powered by the provided 15V power supply unit
+io:
+  - key: 5vAbgFCm
+    name: MIDI A In
+    signalFlow: input
+    category: midi
+    type: midi
+    connection: 5-pin din
+    maxConnections: 1
+    position: Right
+  - key: VJY8zh4f
+    name: MIDI A Out
+    signalFlow: output
+    category: midi
+    type: midi
+    connection: 5-pin din
+    maxConnections: 1
+    position: Right
+  - key: 5m7qykQZ
+    name: MIDI B In
+    signalFlow: input
+    category: midi
+    type: midi
+    connection: 5-pin din
+    maxConnections: 1
+    position: Right
+  - key: iOK92Dn4
+    name: MIDI B Out
+    signalFlow: output
+    category: midi
+    type: midi
+    connection: 5-pin din
+    maxConnections: 1
+    position: Right
+  - key: dftSVhqz
+    name: USB Device
+    signalFlow: bidirectional
+    category: digital
+    type: usb
+    connection: usb-b
+    maxConnections: 1
+    position: Right
+  - key: qrP3XvIQ
+    name: USB Host
+    signalFlow: bidirectional
+    category: digital
+    type: usb
+    connection: usb-a
+    maxConnections: 1
+    position: Right
+  - key: qxLKFZwh
+    name: CV/Gate Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Right
+  - key: kfpB9RXz
+    name: CV/Gate Output
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Right
+  - key: LucghdkT
+    name: Power Input 15V
+    signalFlow: input
+    category: power
+    type: power
+    connection: barrel
+    maxConnections: 1
+    position: Right

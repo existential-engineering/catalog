@@ -1,0 +1,170 @@
+id: Y4zH9vInNgFqbs2UifKvb
+name: Pyramid
+manufacturer: squarp-instruments
+primaryCategory: sequencer
+categories:
+  - midi
+  - midi-controller
+  - discontinued
+capabilities:
+  - sequencing
+url: https://squarp.net/legacy/pyramid/
+description: Modern, easy-to-use & versatile hardware sequencer. Pyramid
+  provides you with a radical new workflow and almost unlimited possibilities.
+details: |-
+  Pyramid is designed to be the perfect brain for your musical setup, from studio to stage. It brings together a powerful sequencer, a looper, a rhythm generator, a real-time effect processor, a midi controller and an input+output interface. Pyramid does not produce sounds. Instead, we have focused our energies on creating an innovative and complete sequencing solution full of creative tools.
+
+  With Pyramid's high precision clock, the sequencer becomes a great synchronisation tool for both vintage and recent devices. It can also be used as an interface box for a MIDI, USB MIDI and CV/GATE setup: filter note, clock, start/stop, CC, pitch and aftertouch messages, route MIDI in to USB MIDI out, convert MIDI in to CV/GATE output and add effects, convert CV/GATE in to MIDI out, or convert MIDI in clock to DIN SYNC.
+
+  Pyramid is fully polyrhythmic, so each track can carry a different and unusual time signature to create shifted-beat sequences. Steps can be added to or removed from a measure to create polymetric tracks and irrational rhythms, and short tracks (1 bar) play alongside very long ones (256 bars), making it a pattern sequencer and a linear sequencer at the same time.
+
+  Pyramid integrates realtime MIDI effects: each track can stack 5 effect engines, including quantizer, swing, scaler, delay, equalizer, chance (probability), LFO, randomizer, humanizer, harmonizer and arpeggiator. The FX manager sets or removes an effect and changes its place in the chain, and the assignable interface controls effect parameters across different tracks.
+
+  Performances are recorded with the built-in keyboard, the smartpads (which generate chords, scales or repeats), the touchpad, the 5 encoders or an external controller, with true polyphony and high precision. A MIDI looper mode works in the style of audio looper pedals, the piano roll view clarifies note and drum programming with zoom up to 1600%, and one algorithmic euclidean sequencer engine per track auto-generates rhythmic patterns. Projects are saved to an SD card, and standard MIDI files can be imported and exported. The housing is machined aluminium, assembled in the Squarp workshop.
+specs: |-
+  - Maximum number of tracks played at the same time: 64
+  - Maximum number of patterns per track: 32
+  - Maximum number of sequences (group of tracks & patterns): 32
+  - Maximum number of projects: 256
+  - Maximum number of events (notes, CC, ...) per project: 13000
+  - Maximum number of effects per project: 320
+  - Track length: 1/4 bar (a quarter note) to 384 bars
+  - Track time signature: 1/1 to 24/16 or 1:1 to 24:16
+  - Recording resolution: 96ppqn
+  - Tempo: 10.0 to 999.9 BPM
+  - Maximum number of notes per step (polyphony): unlimited
+  - Maximum number of CC automation per step: unlimited
+  - Maximum number of FX automation per step: unlimited
+  - Maximum number of effects per track: 5
+  - Maximum number of assignations per track: 131
+  - Note pitch: C-1 to G9
+  - Note velocity: 0 to 127
+  - Note width: 1/96th to 384 bars
+  - Note offset: 0% to 99%
+  - Zoom: /4 (1 step = 4 quarter notes) to x16 (1 step = 1/64th note)
+  - Automation recording, drawing, importing and exporting: CC0 to CC119, pitch, mono pressure, program change, effects parameters, BPM
+  - MIDI out A is turbo midi ready; each MIDI out carries up to 16 channels
+  - DIN sync out is available on the MIDI out B socket
+  - 35 backlit silicon button pads
+  - Menu clickable encoder and 5 assignable clickable encoders
+  - Assignable touchpad (105x65mm)
+  - White backlit high contrast LCD screen (15 micrometre dot gap)
+  - SD card slot to save projects and upgrade the OS
+  - Power supply: mini USB bus (5V, 500mA), included
+  - Housing: machined aluminium 2mm, dark black
+  - Size: 206x268x44mm
+  - Weight: 1.6 kg (3.5 lbs)
+  - Kensington security lock
+io:
+  - key: 3tjBwMVa
+    name: MIDI In
+    signalFlow: input
+    category: midi
+    type: midi
+    connection: 5-pin din
+    maxConnections: 1
+    position: Right
+  - key: IhM8VYU1
+    name: MIDI Out A
+    signalFlow: output
+    category: midi
+    type: midi
+    connection: 5-pin din
+    maxConnections: 1
+    position: Right
+  - key: w8L7XUn0
+    name: MIDI Out B (DIN Sync)
+    signalFlow: output
+    category: midi
+    type: midi
+    connection: 5-pin din
+    maxConnections: 1
+    position: Right
+  - key: mK8gUURV
+    name: USB MIDI
+    signalFlow: bidirectional
+    category: midi
+    type: usb
+    connection: usb-b-mini
+    maxConnections: 1
+    position: Right
+  - key: F1WQ34F8
+    name: CV Input 1
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Right
+  - key: KNlAGvE5
+    name: CV Input 2
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Right
+  - key: RG82nYZ7
+    name: CV Input 3
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Right
+  - key: Ceb4POq7
+    name: CV Input 4
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Right
+  - key: 4wIUyNxx
+    name: Pedal Input 1
+    signalFlow: input
+    category: audio
+    type: expression
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: maADpniD
+    name: Pedal Input 2
+    signalFlow: input
+    category: audio
+    type: expression
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: Z1L3YcXi
+    name: CV Out
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Right
+  - key: 8q8VL7gI
+    name: ENV Out
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Right
+  - key: EfglJG2O
+    name: Gate Out
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Right
+  - key: hWzJLNXr
+    name: USB Bus Power
+    signalFlow: input
+    category: power
+    type: power
+    connection: usb-b-mini
+    maxConnections: 1
+    position: Right
