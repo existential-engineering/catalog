@@ -1,0 +1,60 @@
+id: Wu09dkXlFyMxGvAXRtsJU
+name: Suhr ISO Line Out
+manufacturer: suhr
+primaryCategory: di-box
+categories:
+  - utility
+url: https://www.suhr.com/product/iso-line-out/
+prices:
+  - amount: 180
+    currency: USD
+    asOf: 2026-12-12
+    source: https://www.suhr.com
+description: The ISO Line Out box is used to provide a transformer-isolated
+  signal from any guitar amplifier speaker output jack. One common purpose is to
+  provide a line level signal that feeds an effect processor.
+details: |-
+  The ISO Line Out box is NOT a load box. In other words, the amplifier must have a speaker, or suitable load, connected at all times. The ISO Line Out box is not a speaker cabinet emulator.
+
+  Operation:
+
+  Connect any available speaker output jack to one of the Speaker Thru jacks on the ISO Line Out box. If the amp has only one speaker output jack, connect this to one of the Speaker Thru jacks on the ISO Line Out box and plug the speaker into the other Speaker Thru jack. Connect the Line Out jack to a balanced or unbalanced jack of your mixer, effect or recording device. Set the appropriate level.
+
+  Line Out:
+
+  The Line Out jack is wired for balanced or unbalanced connections. The transformer is wired to the tip and ring connections of the jack. The cable shield is floated and can be referenced to the box ground ONLY when a balanced cable is used.
+
+  Phase Switch:
+
+  The phase switch is used to invert the phase of the signal. Set the switch in the up position to invert the phase, down for normal phase.
+
+  GND Ref Switch:
+
+  The ground reference switch can be used to reference the box ground to the Line Out cable ground. This should ONLY be used with the use of a balanced cable. For mono cables, leave this switch in the down position.
+
+  ISO LINE OUT USER GUIDE
+io:
+  - key: f5jMMLR3
+    name: Speaker Thru 1
+    signalFlow: input
+    category: audio
+    type: speaker-level
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: 3RKcLKaH
+    name: Speaker Thru 2
+    signalFlow: output
+    category: audio
+    type: speaker-level
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: KJxaT94t
+    name: Line Out
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
