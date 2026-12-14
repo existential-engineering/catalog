@@ -2,4 +2,4 @@
 "catalog": minor
 ---
 
-Import Tegeler Audio Manufaktur (7 hardware/software entries).
+Import Tegeler Audio Manufaktur (13 hardware/software entries).

@@ -1,4 +1,4 @@
-id: 0eRhKYqpE2qQutpC4esVR
+id: 6kpVML6q04MHSsVfTWERq
 name: Raumzeitmaschine
 manufacturer: tegeler-audio-manufaktur
 primaryCategory: reverb
@@ -16,24 +16,24 @@ url: https://www.tegeler.com/en-US/Raumzeitmaschine
 description: A 2U true-stereo tube reverb whose room is computed by a processor
   and then passed through real tubes and transformers for its analog body. Every
   control sits on a servo motor, so settings recall from the front panel, the
-  device's web page or a DAW plug-in.
+  device's own web page or a DAW plug-in over Ethernet.
 details: |-
-  The Raumzeitmaschine gives music a room to sit in, adding a depth that is only noticed when it is switched off and the mix suddenly feels flat. It stays natural even when pushed somewhere that could not exist: a small storeroom with three seconds of decay still sounds like a place rather than an obvious effect.
+  The Raumzeitmaschine gives music a room to sit in, adding a depth that is only noticed when it is switched off and the mix suddenly feels flat. It stays natural even when pushed somewhere that could not exist: a small storeroom with three seconds of decay still sounds like a place rather than an obvious effect, and turning the decay far past what the room size would allow in the real world gets unusual without collapsing into an effect.
 
-  That comes from how it is built. A processor works out the space and the sound then passes through real tubes and transformers: two double triodes per channel plus an input and an output transformer. Because that analog path gives the room its body, the unit carries analog inputs and outputs only, since a digital connection would leave out exactly the parts that give the sound its character.
+  That comes from how it is built. A processor works out the space and the sound then passes through real tubes and transformers: two double triodes per channel plus an input transformer and an output transformer. Because that analog path gives the room its body, the unit carries analog inputs and outputs only, on transformer-balanced XLR, since a digital connection would leave out exactly the parts that give the sound its character.
 
   The tubes and transformers double as a colour control. The input stage is built so the converter behind it can never clip, so a hotter signal makes the transformers and the tube stage respond instead: first gently squeezing peaks together, then adding more harmonics, and eventually moving into analog distortion. Hard digital clipping does not happen.
 
   Shaping the room takes three controls, room size, density and decay time, with input, mix and pre-delay alongside as helpers. There are no menus to climb through, so the room is usually set quickly and by ear.
 
-  Every control sits on a servo motor, giving total recall of a fully analog signal path. Work can happen on the front panel, on the device's own web page, or in the plug-in inside a DAW (VST, AU, AAX); the plug-in carries no audio and computes nothing, it only moves the knobs. Turn a knob on the hardware and the plug-in follows. The connection runs over Ethernet, which avoids the cable-length limit of USB and works wirelessly through a router, and preset management lives in the DAW or plug-in rather than on the device.
+  Every control sits on a servo motor, giving total recall of a fully analog signal path. Work can happen on the front panel, on the device's own web page, or in the plug-in inside a DAW (VST, AU, AAX); the plug-in carries no audio and computes nothing, it only moves the knobs, and turning a knob on the hardware moves the plug-in in turn. The link runs over Ethernet, which avoids the cable-length limit of USB and works wirelessly through a router, with the unit taking its address from a DHCP server on the network. Preset management lives in the DAW or plug-in rather than on the device.
 specs: |-
   - True stereo
   - Input: XLR, transformer-balanced
   - Output: XLR, transformer-balanced
-  - Reverb processor
+  - Reverb processor with analog tube and transformer output stage
   - Adjustable pre-delay, room size, density and decay time
-  - Ethernet connection
+  - Ethernet connection, address assigned by DHCP
   - Controllable by the webpage of the device or by plug-in (VST, AU, AAX)
   - Servo pots on every control
   - Two double triodes per channel, input transformer and output transformer
@@ -49,7 +49,7 @@ specs: |-
   - Internal power supply, maximum power consumption < 25 W
   - Dimensions: 2 U, height 88.1 mm, width 483 mm, depth 250 mm
 io:
-  - key: GqTbL5kR
+  - key: eUZ3FAdB
     name: Input L
     signalFlow: input
     category: audio
@@ -57,7 +57,7 @@ io:
     connection: xlr
     maxConnections: 1
     position: Right
-  - key: eL5iUZJH
+  - key: nM6uH6Pp
     name: Input R
     signalFlow: input
     category: audio
@@ -65,7 +65,7 @@ io:
     connection: xlr
     maxConnections: 1
     position: Right
-  - key: jdSIeGYy
+  - key: 3U4y8Utd
     name: Output L
     signalFlow: output
     category: audio
@@ -73,7 +73,7 @@ io:
     connection: xlr
     maxConnections: 1
     position: Right
-  - key: S9usWuCj
+  - key: sqqHQVg5
     name: Output R
     signalFlow: output
     category: audio
@@ -81,7 +81,7 @@ io:
     connection: xlr
     maxConnections: 1
     position: Right
-  - key: z6pIAbD0
+  - key: yfzBRClo
     name: Ethernet
     signalFlow: bidirectional
     category: digital
@@ -89,7 +89,7 @@ io:
     connection: ethernet
     maxConnections: 1
     position: Right
-  - key: Br9JsGLi
+  - key: SInG5tt5
     name: Power
     signalFlow: input
     category: power

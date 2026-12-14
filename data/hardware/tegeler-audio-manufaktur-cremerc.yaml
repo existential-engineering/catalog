@@ -1,0 +1,112 @@
+id: YnEu8ikf4VvY4impFWCFv
+name: Creme RC
+manufacturer: tegeler-audio-manufaktur
+primaryCategory: channel-strip
+categories:
+  - equalizer
+  - compressor
+  - dynamics
+  - analog
+  - outboard
+  - rack-mount
+  - mastering
+  - stereo
+  - remote-controlled
+capabilities:
+  - equalization
+  - compression
+url: https://www.tegeler.com/en-US/CremeRC
+description: The Creme RC combines a passive Pultec-style EQ and a high-end bus
+  compressor in one device, remote controllable by a DAW plugin. Every control
+  sits on a servomotor, so a session's exact settings return while the signal
+  path stays fully analog.
+details: |-
+  The Creme RC is built for the moment where a balanced mix still sounds like a mix rather than a record: a passive Pultec-style EQ and a high-end bus compressor in one device. A little EQ to open the top and firm up the lows, a few dB of compression to pull everything together, and once a mix is finished the Creme RC keeps it, because every control sits on a servomotor and the settings that finished one record are back in place the moment the next session opens.
+
+  On their own, a Pultec-style passive EQ and an SSL-style bus compressor are two separate boxes, a classic finishing pair. The Creme RC puts both in one, and the placement is switchable: EQ before the compressor, or compressor before the EQ. Built for the mix bus, it is just as suited to mastering.
+
+  On the mix bus, the VCA compressor does what made the SSL-style bus compressor a standard: it pulls the separate parts into one cohesive whole. Where compression usually costs high end, the loss of high notes does not happen here, so the compressor can work hard and still give a more open, brilliant sound. The switchable side-chain low-cut filter at 60, 120 or 200 Hz keeps heavy bass from leading to pumping, and at 1.5:1 the leveling is at its gentlest and most transparent, while an open ratio and timing give the track a rhythmic signature of its own.
+
+  The filter circuitry of the original Pultec, the same that made the Classic Equalizer a high-performance sound machine, was carefully reworked for the mix bus. The bass boost switches between 20, 30, 60, 100, 140 and 200 Hz and the high boost between 10, 12, 16, 18, 20 and 24 kHz, each up to 5 dB. There are no rotary switches on the Creme RC: every control sits on a motorized potentiometer, set electrically and nearly stepless, so every setting returns to exactly the value chosen and the unit keeps precise stereo tracking and recall.
+
+  The signal path stays fully analog and what changes is everything around it. Opening a project turns every knob back to where it was left, a parameter can be ridden across the arrangement and automated the way any plugin would be, and there are three ways to drive the unit: the front panel, the built-in web server in any browser, or the DAW plugin in AU, AAX and VST. The Creme RC talks to the computer over Ethernet rather than USB, so cable length is no longer a limit, and it can work wirelessly through a router.
+specs: |-
+  - Equalizer: passive EQ (Pultec style)
+  - Bass boost frequencies: 20, 30, 60, 100, 140, 200 Hz
+  - Bass boost level: 0 to 5 dB switchable
+  - High boost frequencies: 10, 12, 16, 18, 20, 24 kHz
+  - High boost level: 0 to 5 dB switchable
+  - Motorized potentiometers for exact recall
+  - Compressor side-chain lowcut filter: 60, 120, 200 Hz
+  - Compressor attack: 0.1, 0.3, 1, 3, 10, 30 ms
+  - Compressor release: 100, 300, 800 ms, 1.2 s, Auto, Cream
+  - Compressor ratio: 1.5, 2, 4, 10
+  - Motorized potentiometers on all controls
+  - Switchable order: EQ before compressor or compressor before EQ
+  - Balanced inputs and outputs
+  - Servo-motorized controls for full recall
+  - Control via front panel, internal web server, or DAW plugin
+  - Plugin formats: AU, AAX, VST, VST3, CLAP (beta on macOS), Standalone
+  - Plugin host systems: macOS 64-bit back to 10.13, Windows 10/11 on AMD64
+  - Parameter automation in the DAW
+  - Ethernet connection (no USB cable-length limit), IP address from a local DHCP server
+  - Wireless operation via router
+  - Frequency response: 20 Hz to 40 kHz
+  - Maximum input level: +22 dBu
+  - Input impedance: >= 10 kOhm
+  - Output impedance: < 600 Ohm
+  - Maximum output level: +24 dBu
+  - Dynamic range: >= 110 dB
+  - Voltage: 230 V~/50 Hz or 115 V~/60 Hz
+  - Fuse: 500 mA slow-blow
+  - Maximum power consumption: < 25 W (0.1 A at 230 V)
+  - Dimensions: 2 U, H 88.1 mm, W 483 mm, D 250 mm
+io:
+  - key: OWAwX7CV
+    name: Input L
+    signalFlow: input
+    category: audio
+    type: line
+    connection: xlr
+    maxConnections: 1
+    position: Right
+  - key: nnzw0LFA
+    name: Input R
+    signalFlow: input
+    category: audio
+    type: line
+    connection: xlr
+    maxConnections: 1
+    position: Right
+  - key: 74F965Nz
+    name: Output L
+    signalFlow: output
+    category: audio
+    type: line
+    connection: xlr
+    maxConnections: 1
+    position: Right
+  - key: MLr0QzeM
+    name: Output R
+    signalFlow: output
+    category: audio
+    type: line
+    connection: xlr
+    maxConnections: 1
+    position: Right
+  - key: aJOuGbUV
+    name: Ethernet
+    signalFlow: bidirectional
+    category: digital
+    type: ethernet
+    connection: ethernet
+    maxConnections: 1
+    position: Right
+  - key: GLuxr91g
+    name: AC Power
+    signalFlow: input
+    category: power
+    type: power
+    connection: iec-c14
+    maxConnections: 1
+    position: Right
