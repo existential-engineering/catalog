@@ -8,6 +8,7 @@ categories:
   - rack-mount
 capabilities:
   - equalization
+  - saturation
 url: https://www.tegeler.com/en-US/MythEQ500
 description: A mono four-band analog equalizer in API 500 series format, with
   low and high shelf filters, two midrange bell filters and a boost or cut range
@@ -53,7 +54,7 @@ io:
     signalFlow: input
     category: audio
     type: line
-    connection: card-slot
+    connection: pin
     maxConnections: 1
     position: Bottom
   - key: VMXXeSw1
@@ -61,7 +62,7 @@ io:
     signalFlow: output
     category: audio
     type: line
-    connection: card-slot
+    connection: pin
     maxConnections: 1
     position: Bottom
   - key: fa0SqVT9
@@ -69,6 +70,6 @@ io:
     signalFlow: input
     category: power
     type: power
-    connection: card-slot
+    connection: pin
     maxConnections: 1
     position: Bottom
