@@ -1,0 +1,104 @@
+id: VJbaQlKgJ__Sl9t4q6SgT
+name: Schwerkraftmaschine
+manufacturer: tegeler-audio-manufaktur
+primaryCategory: compressor
+categories:
+  - dynamics
+  - outboard
+  - rack-mount
+  - mastering
+  - analog
+  - remote-controlled
+capabilities:
+  - compression
+  - de-essing
+  - saturation
+url: https://www.tegeler.com/en-US/Schwerkraftmaschine
+description: A remote controllable Vari-Mu mastering and bus compressor in 3U,
+  whose audio path stays fully analog through tubes and transformers while the
+  control signal that decides how to compress is calculated digitally. Eleven
+  compression modes let the same tube path follow optical, VCA or Vari-Mu
+  control behaviour.
+details: |-
+  Different sources tend to ask for different compressors: an optical for vocals, a VCA for drums, a gentle Vari-Mu on the mix bus, and usually that decision is made by whatever happens to sit in the rack. In the Schwerkraftmaschine the audio runs through a fully analog tube signal path while the control signal that decides how to compress is calculated digitally, so the same tubes and transformers can follow the rules of an optical compressor, a VCA, or a program that never existed in any analog circuit.
+
+  The signal passes through three transformers and two double triodes per channel. Triodes add harmonic overtones and give individual instruments presence, while the transformers and their non-linearities increase the density of the sound before any compression happens, leaving the bass cleaner and more defined and the high frequencies rounded. Only the control signal is digital, the audio path stays analog from input to output.
+
+  Eleven compression modes cover gentle thickening through to hard grabbing. Generating the control signal digitally makes it possible to emulate the control behaviour of virtually any existing compressor, including an optical compressor's memory effect while attack and release stay adjustable, and also programs built from complex rules that no compressor has had before. The modes documented in the page's own demos are Classical VariMu, Vari Tube Compressor, Optical Compressor, Vocal Leveler, DeEsser, Diode Pressor, Drum Smasher, Stereo Transformer, Multi Band Complex, Breakthrough and Chart Analysis.
+
+  A side-chain filter sets which frequency range the compressor responds to: a low-cut filter from 0 to 300 Hz prevents pumping, and a tilt EQ shifts focus towards high or low frequencies. It works in addition to the filters built into the compression modes.
+
+  Every control carries a servomotor that can move the pot into any position, with a slip clutch and software that always give hands priority, so the unit can also be operated entirely from the front panel like any other piece of hardware. Connected to a network it fetches the settings it needs automatically via DHCP and can be controlled from the device's own web page or from a plug-in in a DAW (VST, AU, AAX), with the motorized pots following every movement and every knob position saved and recalled with the session. A dual mono mode, available only from the plug-in because the front panel cannot be duplicated, splits the unit into two independent mono channels that share only the selected mode, and together with an LR/MS and MS/LR matrix it also suits M/S compression.
+specs: |-
+  - Stereo device
+  - Transformer balanced inputs and output
+  - Vari-Mu compressor with a fully analog tube audio path
+  - Digital side-chain
+  - 11 compression modes
+  - Modes named in the page's sound demos: Classical VariMu, Vari Tube Compressor, Optical Compressor, Vocal Leveler, DeEsser, Diode Pressor, Drum Smasher, Stereo Transformer, Multi Band Complex, Breakthrough, Chart Analysis
+  - Side-chain filter as low-cut from 0 to 300 Hz or tilt filter
+  - Controllable by the webpage of the device or by plug-in (VST, AU, AAX)
+  - Servo pots with slip clutch, hands take priority
+  - Network address assigned automatically by DHCP
+  - Dual mono mode via the plug-in, independent settings per channel, plus LR/MS and MS/LR matrix
+  - Three transformers and two double triodes per channel
+  - Frequency response: 20 Hz to 24 kHz
+  - Maximum input level: +20 dBu
+  - Input impedance: 2.4 kohm or greater
+  - Output impedance: < 600 ohm
+  - Maximum output level: +24 dBu
+  - Dynamic range: 110 dB unweighted or better
+  - Attenuation-to-crosstalk ratio L/R > 90 dB at 1 kHz
+  - Voltage: 100 to 240 V, 50 to 60 Hz
+  - Fuse: 2 A slow-blow
+  - Internal power supply, maximum power consumption < 25 W
+  - Dimensions: 3 U, height 132 mm, width 483 mm, depth 250 mm
+io:
+  - key: 14AcWGuw
+    name: Input L
+    signalFlow: input
+    category: audio
+    type: line
+    connection: xlr
+    maxConnections: 1
+    position: Right
+  - key: f9o4x4xF
+    name: Input R
+    signalFlow: input
+    category: audio
+    type: line
+    connection: xlr
+    maxConnections: 1
+    position: Right
+  - key: vQ9FE50T
+    name: Output L
+    signalFlow: output
+    category: audio
+    type: line
+    connection: xlr
+    maxConnections: 1
+    position: Right
+  - key: VeIMstuq
+    name: Output R
+    signalFlow: output
+    category: audio
+    type: line
+    connection: xlr
+    maxConnections: 1
+    position: Right
+  - key: Va092o20
+    name: Ethernet
+    signalFlow: bidirectional
+    category: digital
+    type: ethernet
+    connection: ethernet
+    maxConnections: 1
+    position: Right
+  - key: uKXKic6D
+    name: Power
+    signalFlow: input
+    category: power
+    type: power
+    connection: iec-c14
+    maxConnections: 1
+    position: Right

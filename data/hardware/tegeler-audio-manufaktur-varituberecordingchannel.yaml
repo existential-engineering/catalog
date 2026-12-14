@@ -1,0 +1,110 @@
+id: Mhh2k3eh6vcA7Hnmp-eop
+name: Vari Tube Recording Channel
+manufacturer: tegeler-audio-manufaktur
+primaryCategory: channel-strip
+categories:
+  - preamp
+  - equalizer
+  - compressor
+  - dynamics
+  - de-esser
+  - analog
+  - outboard
+  - rack-mount
+capabilities:
+  - compression
+  - equalization
+  - filter
+  - de-essing
+  - saturation
+url: https://www.tegeler.com/en-US/VariTubeRecordingChannel
+description: High-end channel strip with a flexible tube preamp, passive
+  Pultec-style EQ, and opto and Vari-Mu compressors. It covers one channel from
+  the microphone to the mix, treating the recording before the signal reaches
+  the DAW.
+details: |-
+  The Vari Tube Recording Channel answers the case where a take sounds fine soloed but loses its place in the mix, refusing to come forward or blend in and starting to sound processed once plugins are stacked on it. It covers one channel from the microphone to the mix, so the recording is treated before it ever reaches the DAW and little is left to repair afterwards.
+
+  Every take starts at the preamp, which shapes the sound as much as the level. Its two controls, Input and Gain, set the character of the recording: a low Gain keeps the tube stage clean and direct, while raising it makes the sound fat and saturated with the warmth of the tubes kept in it. The microphone input is transformer coupled and comes with true 48 V phantom power and a phase switch, and a high-impedance instrument input of 100 kilohms is provided as well.
+
+  The EQ is passive and built on the Pultec principle. It adds silky highs up to a 24 kHz air band, gives a voice more body in the range of its fundamentals, and filters out frequencies that get in the way through its mid cut and low cut. After it sit two compressors in one signal chain, an opto stage and a Vari-Mu tube stage, usable alone or at the same time.
+
+  The optical compressor shines an LED on a light-sensitive resistor and regulates gain with level, and the memory effect of the resistor supports the automatic timing control, giving open, airy and soft compression that holds the level steady while barely touching microdynamics. The Vari-Tube stage adjusts the amplification of a control tube directly, which produces presence that holds its place in a dense mix without losing warmth. Both are soft-knee designs with program-adaptive attack and release, and the compressor timing is switchable on top.
+
+  The routing is switchable: the EQ can run before or after the compressors, or be switched into their sidechain, where it stops shaping the sound and instead tells the compressors which frequencies to react to, giving frequency-dependent compression and de-essing without a second device. The line input has its own transformer developed for line level, so an already-recorded signal can be refined without passing through the microphone input transformer, and two units can be linked for stereo sources. The unit is a 3 U rack design built around three triodes in a Class-A circuit, with stepped potentiometers, transformer-balanced inputs and output, and an internal power supply on a toroidal transformer.
+specs: |-
+  - Tube device with 3 triodes
+  - Class-A circuit
+  - Stepped potentiometers
+  - Transformer balanced inputs and output
+  - Internal power supply with toroidal transformer
+  - Microphone preamp with transformer, true 48 V phantom power and phase switch
+  - High-impedance instrument input (100 kOhm)
+  - Preamp character changeable from clean to fat
+  - Line input with its own transformer developed for line level
+  - Passive EQ on the Pultec principle
+  - Low cut: 80 to 160 Hz
+  - Low-mid boost: 80, 120, 200, 300, 500, 700, 1000 Hz
+  - Mid cut: 200, 300, 500, 700 Hz and 1, 1.5, 2, 3, 4, 5, 7 kHz
+  - High boost: 1.5, 2, 3, 4, 5, 7, 10, 12, 16, 20, 24 kHz
+  - Opto compressor
+  - Vari-Tube compressor (vari-mu)
+  - Both compressors usable alone or simultaneously, soft-knee with program-adaptive attack and release timing
+  - Switchable compressor timing
+  - Switchable routing: EQ before or after the compressors, or in the compressor sidechain for frequency-dependent compression and de-essing
+  - Two units can be linked for stereo sources
+  - No presets
+  - Frequency response: 20 Hz to 22 kHz
+  - Maximum mic input level: +12 dBu
+  - Maximum line input level: +20 dBu
+  - Maximum instrument input level: +6 dBu
+  - Line input impedance: 2.4 kOhm or more
+  - Instrument input impedance: 100 kOhm
+  - Output impedance: below 600 Ohm
+  - Maximum output level: +24 dBu
+  - Dynamic range: 95 dB or more
+  - Voltage: 230 V 50 Hz or 115 V 60 Hz
+  - Fuse: 500 mA slow-blow
+  - Maximum power consumption: below 25 W
+  - Dimensions: 3 U, H 132 mm, W 483 mm, D 250 mm
+io:
+  - key: VEGjE61w
+    name: Microphone Input
+    signalFlow: input
+    category: audio
+    type: mic
+    connection: xlr
+    maxConnections: 1
+    position: Right
+  - key: 144aqkn1
+    name: Instrument Input
+    signalFlow: input
+    category: audio
+    type: instrument
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: OFo9oRp2
+    name: Line Input
+    signalFlow: input
+    category: audio
+    type: line
+    connection: xlr
+    maxConnections: 1
+    position: Right
+  - key: opTZh8Ov
+    name: Line Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: xlr
+    maxConnections: 1
+    position: Right
+  - key: wKoCfo6i
+    name: Mains Power
+    signalFlow: input
+    category: power
+    type: power
+    connection: iec-c14
+    maxConnections: 1
+    position: Right
