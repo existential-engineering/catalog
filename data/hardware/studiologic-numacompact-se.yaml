@@ -19,11 +19,11 @@ details: |-
 
   The acoustic engine was revamped for the SE. High resolution samples are combined with adjustable additional layers, with more control over the strings and duplex resonance and adjustable damper and hammer noise.
 
-  A true tone wheel organ model runs as a separate sound engine, reproducing well-known organ sounds, with a brand new rotary effect, chorus and vibrato, percussion controls and real-time control of the sound.
+  A true tone wheel organ model runs as a separate sound engine, reproducing well-known organ sounds, with a brand new rotary effect, chorus and vibrato and percussion controls.
 
   The electric piano engine mixes samples and effects to reach for the realism of the Numa X Piano physical modelling technology, reproducing vintage electric pianos with new tine sounds and FM emulations, tine volume control and damper noise control.
 
-  A virtual oscillators engine generates classic and complex analog waveforms, turning the instrument into a synth with forty sounds in its library, portamento, staccato and legato control, monophonic and polyphonic modes and sliders for designing sounds in real time.
+  A virtual oscillators engine generates classic and complex analog waveforms, turning the instrument into a synth with forty sounds in its library, portamento, staccato and legato control and monophonic and polyphonic modes. The physical drawbars, sliders and dedicated buttons for real-time control of the organ and synth engines are exclusive to the Numa Compact X SE.
 
   The Numa Manager desktop application transfers new sounds, chooses their positions, organizes programs and updates the firmware.
 specs: |-
@@ -33,7 +33,10 @@ specs: |-
   - Built-in speakers
   - True Sound Stereo multi-samples
   - 7 kg weight
-  - USB audio
+  - USB audio and MIDI; USB power is possible, but the built-in speakers need the power adapter
+  - L/R audio outputs on 6.3 mm mono jacks, headphone output programmable as Aux out
+  - MIDI In/Out, expression and universal pedal inputs
+  - 12V DC input, 100-240V power adapter included
   - Rotary, chorus and vibrato effects with percussion controls
   - Adjustable strings and duplex resonance, damper and hammer noise
   - 40 synth sounds with portamento, staccato and legato, mono and poly modes
@@ -44,5 +47,69 @@ io:
     category: digital
     type: usb
     connection: usb-b
+    maxConnections: 1
+    position: Right
+  - key: j3T7ytXH
+    name: Audio Output L
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: wfPMzXrb
+    name: Audio Output R
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: tA3F244X
+    name: Headphones
+    signalFlow: output
+    category: audio
+    type: headphone
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: 19GyVWtM
+    name: MIDI In
+    signalFlow: input
+    category: midi
+    type: midi
+    connection: 5-pin din
+    maxConnections: 1
+    position: Right
+  - key: HiiDFTBb
+    name: MIDI Out
+    signalFlow: output
+    category: midi
+    type: midi
+    connection: 5-pin din
+    maxConnections: 1
+    position: Right
+  - key: 016c9k2c
+    name: Pedal 1 (Expression)
+    signalFlow: input
+    category: audio
+    type: expression
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: pVfxivOt
+    name: Pedal 2 (Universal)
+    signalFlow: input
+    category: audio
+    type: expression
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: Zdxy9Lfz
+    name: DC In 12V
+    signalFlow: input
+    category: power
+    type: power
+    connection: barrel
     maxConnections: 1
     position: Right

@@ -38,6 +38,8 @@ specs: |-
   - 2 assignable stick controllers
   - TFT colour display with colour-adaptive encoders
   - Connections for switch, continuous and triple pedals
+  - 6.3 mm stereo headphone output
+  - 12V DC input, 100-240V power adapter included
 io:
   - key: mBeioD86
     name: Audio Input 1
@@ -133,5 +135,21 @@ io:
     category: audio
     type: expression
     connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: hmQwWO6q
+    name: Headphones
+    signalFlow: output
+    category: audio
+    type: headphone
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: cuQki4al
+    name: DC In 12V
+    signalFlow: input
+    category: power
+    type: power
+    connection: barrel
     maxConnections: 1
     position: Right

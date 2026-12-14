@@ -2,4 +2,4 @@
 "catalog": minor
 ---
 
-Import Studiologic (22 hardware/software entries).
+Import Studiologic (25 entries).

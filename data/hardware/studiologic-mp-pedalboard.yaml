@@ -5,9 +5,9 @@ primaryCategory: midi-controller
 categories:
   - keyboard
 url: https://www.studiologic-music.com/products/mp_pedalboard/
-description: Dynamic MIDI pedalboard with 13 or 17 notes, allowing control of
-  any MIDI device with transposition, MIDI channel selection and MIDI program
-  change from four push buttons.
+description: Dynamic MIDI pedalboard with 13 notes (C2 to C3), allowing control
+  of any MIDI device with transposition, MIDI channel selection and MIDI program
+  change from four push buttons. The MP-117 is the 17 note model.
 details: |-
   Dynamic MIDI pedalboard with 13 or 17 notes.
 
@@ -16,10 +16,13 @@ details: |-
   The MP Pedalboard control panel allows transposing, MIDI channel selection and MIDI program change through its 4 rugged, generously sized push buttons. Its design features optimize transportability and solidness both in the studio and on the stage.
 specs: |-
   - Dynamic (velocity sensitive) MIDI pedalboard
-  - Two sizes: 13 notes (MP-113) and 17 notes (MP-117)
+  - 13 notes (C2 to C3); the 17 note model is the MP-117
   - Control panel with 4 rugged, generously sized push buttons
   - Transposition, MIDI channel selection and MIDI program change
   - Controls any MIDI device
+  - Rear panel: MIDI Out and 9V DC input, power adapter included
+  - Dimensions: 54.5 x 43.5 x 14 cm (W x D x H)
+  - Weight: 5.5 kg
 io:
   - key: KQkKu7eV
     name: MIDI Out
@@ -29,6 +32,11 @@ io:
     connection: 5-pin din
     maxConnections: 1
     position: Right
-variants:
-  - name: MP-117 (17 notes)
-    slug: mp-117
+  - key: KDVCLYUl
+    name: DC In 9V
+    signalFlow: input
+    category: power
+    type: power
+    connection: barrel
+    maxConnections: 1
+    position: Right
