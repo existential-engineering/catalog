@@ -1,0 +1,167 @@
+id: sMVlY7SR8cyFufHoEiQ_L
+name: Rample
+manufacturer: squarp-instruments
+primaryCategory: sampler
+categories:
+  - modular
+capabilities:
+  - sampling
+  - bit-crush
+  - pitch-shift
+  - filter
+  - freeze
+  - overdrive
+  - compression
+  - saturation
+hp: 14
+url: https://squarp.net/rample/
+description: Low-latency 4-voice sample player with stereo support, playing .wav
+  files organized as kits on a microSD card. Each voice carries five effects
+  (bitcrusher, pitch, filter, freeze, drive) and every parameter is controllable
+  via CV inputs or MIDI In.
+specs: |-
+  - Low-latency 4-voice sample player
+  - Stereo support (up to two stereo voices)
+  - Plays .wav files organized as kits on the microSD card
+  - Up to 2600 kits (A0 to Z99)
+  - No limit on sample or layer duration (can play files several hours long)
+  - Each voice includes 5 effects: bitcrusher, pitch (6-pole interpolator), filter, freeze, drive
+  - Additional controls per voice: level, sample start, length, attack/decay, and run mode
+  - Two master effects: compressor and tape
+  - Mute groups per sample
+  - Punch FX
+  - Multilayer support: each voice can use up to 12 samples
+  - All parameters controllable via CV inputs or MIDI In
+  - Four CV inputs, assignable per kit or globally, with a switchable 0V to 5V or -5V to 5V input range
+  - MIDI input with assignable channel, per-sample trigger notes, velocity and pitchbend assignment, and program change for kit selection
+  - microSD card preloaded with artist kits
+  - Simple sample creation and import directly via microSD
+io:
+  - key: eCN8QVWG
+    name: CV Input 1
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: ZvG64XnG
+    name: CV Input 2
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: 3wW3KiFa
+    name: CV Input 3
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: lLmJKslK
+    name: CV Input 4
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: qZoExmfA
+    name: Gate Input 1
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: Ym4a79xd
+    name: Gate Input 2
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: 4ogywtrI
+    name: Gate Input 3
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: 5WX8GOhL
+    name: Gate Input 4
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: HAb94yBj
+    name: Audio Output 1
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: fyEnmW9w
+    name: Audio Output 2
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: 3MMsr4q1
+    name: Audio Output 3
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: n3TdAFI2
+    name: Audio Output 4
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: EEN4tdoO
+    name: MIDI In
+    signalFlow: input
+    category: midi
+    type: midi
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: TZSwNuWK
+    name: MIDI Thru
+    signalFlow: output
+    category: midi
+    type: midi
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: d8mUXQBG
+    name: Mix Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: TgYptCZN
+    name: Eurorack Power Input
+    signalFlow: input
+    category: power
+    type: power
+    connection: idc
+    maxConnections: 1
+    position: Bottom

@@ -1,0 +1,255 @@
+id: RHl6dYocR0vNUMwdWsNvJ
+name: Hermod
+manufacturer: squarp-instruments
+primaryCategory: sequencer
+categories:
+  - modular
+  - midi
+  - discontinued
+capabilities:
+  - sequencing
+hp: 26
+url: https://squarp.net/legacy/hermod/
+description: The 8-track sequencer and interface for your Eurorack system.
+  Hermod brings together an advanced step sequencer, a CV looper, a real-time
+  effect processor, LFO generators and a complete bi-directional MIDI-USB-CV
+  input/output interface.
+details: |-
+  Hermod brings together an advanced step sequencer, a CV looper, a real-time effect processor, LFO generators and a complete bi-directional MIDI-USB-CV input/output interface. A performance can be recorded at any time through the CV inputs, the USB HOST, the USB DEVICE and the MIDI input, quantized or not, and tracks can be created and edited in the STEP mode with its piano roll and automation view.
+
+  Hermod is polymetric, so each track can have a different length, from 1 step to 64 steps, and zooming in increases the resolution of the step sequencer up to 512 steps.
+
+  The effect system transforms input signals, whether MIDI or CV. Up to 8 real-time effects stack on each track: Quantize, Swing, Arpeggiator, Ratchet, Random, Euclid, Glide, Harmonizer, Delay, Chance, Scale and LFO. Every effect parameter can be edited in the EFFECTS mode, or with MIDI CC messages and CV inputs through the modMatrix.
+
+  A track can be a simple mono CV/GATE voice, a polyphonic track of up to 8 voices, a CV/GATE plus velocity and aftertouch track, or a modulation plus clock track. The 8 tracks are grouped into one of Hermod's 8 sequences, each sequence independent and holding a new set of tracks, for a total of 64 tracks in a single project. The number of projects is unlimited, and save and load happen without losing the tempo.
+
+  Hermod works as a MIDI hub for sequencing MIDI synthesizers, drum machines and a computer's virtual instruments, and pairs with Pyramid or another hardware or software sequencer to benefit from its CV/GATE outputs. Its clock makes the module a synchronization tool for a whole setup, and its CPU keeps latency low even when synced.
+specs: |-
+  - Number of tracks: 8
+  - Number of sequences: 8
+  - Number of projects: unlimited
+  - Number of events (notes, automation) per project: ~80000
+  - Recording resolution: 24ppqn
+  - Tempo: 1 to 250 BPM
+  - Maximum number of notes per step (polyphony): 16
+  - Maximum number of effects per track: 8
+  - Maximum number of modMatrix destinations per track: 4
+  - Automation per track: 4 (modulation, pitchbend, aftertouch, sustain)
+  - Note pitch: C0 to C10
+  - Note velocity: 0 to 127
+  - Note width: 1/24th to 16 bars
+  - Track length: 1/16th to 16 bars (64 1/4 notes)
+  - Zoom: x1 (1 step = 1 quarter note) to x8 (1 step = 1/32th note)
+  - Inputs: MIDI, USB host, USB device, 4x CV in [-5V to +5V]
+  - Outputs: MIDI, USB host, USB device, 8x CV out [-5V to +5V] (= midi range C0 to C10, with C5 = 0V), 8x GATE out [0V to +5V]
+  - 16 backlit silicon button pads
+  - Menu clickable encoder
+  - White backlit high contrast LCD screen
+  - 8x RGB LEDs to display the CV/GATE output voltages
+  - MicroSD card slot to save/load projects and upgrade the OS (SD card included)
+  - DAC (CV outputs) resolution: 16-bit (= 0,15mV precision)
+  - ADC (CV inputs) resolution: 12-bit
+  - Width: 26HP (up to 30mm in depth)
+  - Weight: 290 gr (0.64 lbs)
+  - Requires a ±12V eurorack supply (consumes 310mA from the +12V rail and 30mA from the -12V rail)
+io:
+  - key: f5INroU3
+    name: MIDI Input
+    signalFlow: input
+    category: midi
+    type: midi
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: tGs8opF9
+    name: MIDI Output
+    signalFlow: output
+    category: midi
+    type: midi
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: yZ5MrB20
+    name: USB Host
+    signalFlow: bidirectional
+    category: digital
+    type: usb
+    connection: usb-a
+    maxConnections: 1
+    position: Bottom
+  - key: bRJWfN5q
+    name: USB Device
+    signalFlow: bidirectional
+    category: digital
+    type: usb
+    connection: usb-b
+    maxConnections: 1
+    position: Bottom
+  - key: fGv3Dkfs
+    name: CV Input 1
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: 9Fjw0cbB
+    name: CV Input 2
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: 4RZRd9ll
+    name: CV Input 3
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: QUasNqa2
+    name: CV Input 4
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: cEq4XiO8
+    name: CV Output 1
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: karN9Ps3
+    name: CV Output 2
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: Mf5mu7ah
+    name: CV Output 3
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: iUFjqHyn
+    name: CV Output 4
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: dx012B5B
+    name: CV Output 5
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: e1Jkw0Gr
+    name: CV Output 6
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: Dz6aVKBd
+    name: CV Output 7
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: cBCFVX5f
+    name: CV Output 8
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: lG4Sy1dl
+    name: Gate Output 1
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: iB9s45yY
+    name: Gate Output 2
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: kfBQ5vLK
+    name: Gate Output 3
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: TaoAPofJ
+    name: Gate Output 4
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: XR8g9LC0
+    name: Gate Output 5
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: 45gwOGBt
+    name: Gate Output 6
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: 9zO587JR
+    name: Gate Output 7
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: CxTudRQq
+    name: Gate Output 8
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: n8FSXN80
+    name: Eurorack Power Input (16-pin, ±12V)
+    signalFlow: input
+    category: power
+    type: power
+    connection: idc
+    maxConnections: 1
+    position: Bottom
