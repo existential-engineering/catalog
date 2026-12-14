@@ -3,11 +3,13 @@ name: Core
 manufacturer: squarp-instruments
 primaryCategory: midi
 categories:
+  - modular
   - utility
   - routing
   - sequencer
 capabilities:
   - sequencing
+hp: 6
 url: https://squarp.net/core/
 description: With robust USB Host, USB Device, and MIDI inputs, Core
   intelligently merges all incoming signals. It is a translator between a
@@ -40,7 +42,7 @@ io:
     type: usb
     connection: usb-c
     maxConnections: 1
-    position: Right
+    position: Top
   - key: ZmJbroBC
     name: USB Host
     signalFlow: bidirectional
@@ -48,36 +50,44 @@ io:
     type: usb
     connection: usb-a
     maxConnections: 1
-    position: Right
+    position: Top
   - key: iPcWKxNj
     name: MIDI In
     signalFlow: input
     category: midi
     type: midi
-    connection: 5-pin din
+    connection: 1/8-inch
     maxConnections: 1
-    position: Right
+    position: Top
   - key: Cd6ntpQM
     name: MIDI Out
     signalFlow: output
     category: midi
     type: midi
-    connection: 5-pin din
+    connection: 1/8-inch
     maxConnections: 1
-    position: Right
+    position: Top
   - key: kJz3M9M6
     name: xp32 Expander Port 1
     signalFlow: output
     category: digital
     type: proprietary
-    connection: proprietary
+    connection: idc
     maxConnections: 1
-    position: Right
+    position: Bottom
   - key: oqq63nfr
     name: xp32 Expander Port 2
     signalFlow: output
     category: digital
     type: proprietary
-    connection: proprietary
+    connection: idc
     maxConnections: 1
-    position: Right
+    position: Bottom
+  - key: 2pI2cbs1
+    name: Eurorack Power Input (16-pin)
+    signalFlow: input
+    category: power
+    type: power
+    connection: idc
+    maxConnections: 1
+    position: Bottom

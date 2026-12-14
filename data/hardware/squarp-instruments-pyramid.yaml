@@ -50,7 +50,7 @@ specs: |-
   - Assignable touchpad (105x65mm)
   - White backlit high contrast LCD screen (15 micrometre dot gap)
   - SD card slot to save projects and upgrade the OS
-  - Power supply: mini USB bus (5V, 500mA), included
+  - Power supply: bus-powered via mini USB (5V, 500mA), supply included
   - Housing: machined aluminium 2mm, dark black
   - Size: 206x268x44mm
   - Weight: 1.6 kg (3.5 lbs)
@@ -89,7 +89,7 @@ io:
     maxConnections: 1
     position: Right
   - key: F1WQ34F8
-    name: CV Input 1
+    name: CV In
     signalFlow: input
     category: audio
     type: cv/gate
@@ -97,23 +97,7 @@ io:
     maxConnections: 1
     position: Right
   - key: KNlAGvE5
-    name: CV Input 2
-    signalFlow: input
-    category: audio
-    type: cv/gate
-    connection: 1/8-inch
-    maxConnections: 1
-    position: Right
-  - key: RG82nYZ7
-    name: CV Input 3
-    signalFlow: input
-    category: audio
-    type: cv/gate
-    connection: 1/8-inch
-    maxConnections: 1
-    position: Right
-  - key: Ceb4POq7
-    name: CV Input 4
+    name: Gate In
     signalFlow: input
     category: audio
     type: cv/gate
@@ -121,15 +105,7 @@ io:
     maxConnections: 1
     position: Right
   - key: 4wIUyNxx
-    name: Pedal Input 1
-    signalFlow: input
-    category: audio
-    type: expression
-    connection: 1/4-inch
-    maxConnections: 1
-    position: Right
-  - key: maADpniD
-    name: Pedal Input 2
+    name: Pedal Input
     signalFlow: input
     category: audio
     type: expression
@@ -158,13 +134,5 @@ io:
     category: audio
     type: cv/gate
     connection: 1/8-inch
-    maxConnections: 1
-    position: Right
-  - key: hWzJLNXr
-    name: USB Bus Power
-    signalFlow: input
-    category: power
-    type: power
-    connection: usb-b-mini
     maxConnections: 1
     position: Right
