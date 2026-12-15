@@ -1,0 +1,82 @@
+id: rZhDfhnk3Cx0ytGsguzqs
+name: MISO
+manufacturer: tiptop-audio
+primaryCategory: modular
+categories:
+  - utility
+  - mixer
+url: https://tiptopaudio.com/miso/
+description: "MISO is a multipurpose utility module that combines multiple CV
+  tools into one for making complex CV shapes at the output stage. The name
+  comes from the four main functions available: Mix, Invert, Scale, and Offset."
+details: |-
+  MISO is a laboratory for synthesizing control voltage signals and audio, combining multiple CV tools into one module for making complex CV shapes at the output stage.
+
+  MISO's 2 sections (1/2 IN and A/B IN) are identical. Each section has two inputs that can be used to Mix signals, Invert polarity and shape, Scale magnitude and Offset voltage. Each function can be used independently or simultaneously with the total shape summed to the mix output.
+
+  At the center of the module is another processor, an accurate smooth linear voltage-controlled crossfader that mixes equally between the outputs of the top and the bottom MISO sections. Feeding the MISO sections with envelopes, LFOs and sequences creates new shapes, which can then be crossfaded manually or with CV using the center section for even further complexity of shapes and animation of control signals. The crossfader can also move between the waveforms of a VCO or audio samples with CV for more motion.
+io:
+  - key: GrgzYoah
+    name: Input 1
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: IZ9kjBGC
+    name: Input 2
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: jOPrKGfV
+    name: Input A
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: hljWEhPz
+    name: Input B
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: b4VkrsfW
+    name: 1/2 Mix Output
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: HiTsfXsV
+    name: A/B Mix Output
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: aMlA0Aot
+    name: Crossfade CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: kmzEbShO
+    name: Eurorack Power
+    signalFlow: input
+    category: power
+    type: power
+    connection: idc
+    maxConnections: 1
+    position: Bottom

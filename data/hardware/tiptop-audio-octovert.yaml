@@ -1,0 +1,53 @@
+id: giVM4bBZPnHjflmGOHOJE
+name: Octovert
+manufacturer: tiptop-audio
+primaryCategory: modular
+categories:
+  - utility
+hp: 6
+url: https://tiptopaudio.com/art/modules-details/
+description: A CV processor capable of scaling, inverting and offsetting up to
+  eight polyphonic signals, which can also be controlled externally via CV.
+  Typical applications include inverting envelopes, reversing the direction of
+  CV, and scaling plus offsetting any CV source to fine-tune the modulation of a
+  target module.
+specs: |-
+  - 6 HP width
+  - Depth: 40mm
+  - +12V: 18mA
+  - -12V: 15mA
+  - Scales, inverts and offsets up to eight polyphonic signals
+  - External CV control of the processing
+io:
+  - key: uJDuGD3b
+    name: Polytip CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: proprietary
+    maxConnections: 1
+    position: Bottom
+  - key: 1D47T8jT
+    name: Polytip CV Output
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: proprietary
+    maxConnections: 1
+    position: Bottom
+  - key: Df9SQG6E
+    name: External Control CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: 5KjcqIw5
+    name: Eurorack Power
+    signalFlow: input
+    category: power
+    type: power
+    connection: idc
+    maxConnections: 1
+    position: Bottom

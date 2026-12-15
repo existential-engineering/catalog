@@ -1,0 +1,58 @@
+id: 4uQ7IWljqibk2u2zPvNuk
+name: SD808
+manufacturer: tiptop-audio
+primaryCategory: modular
+categories:
+  - percussion
+  - drums
+  - snare
+  - analog
+hp: 4
+url: https://tiptopaudio.com/808-2/
+description: The SD808 is a drum module that brings the TR-808's analog snare
+  drum sound to the Eurorack modular synth format. It includes special features
+  like independent accent levels, a high-powered gain stage, dual input
+  pulse-shaper, and an adjustable noise source, all while retaining the classic
+  1980s TR-808 sound.
+details: |-
+  The SD808's analog design ensures tight, snappy sounds, using two sine waves and a noise source. It also offers versatile front panel controls for creating various electronic percussion sounds.
+
+  The noise source is based on a later TR-808 circuit, producing a slightly darker and more realistic snare. The high-powered gain stage and dual pulse-shaper circuit ensure consistent, high-quality sound from any pulse source, making the SD808 an easy and powerful addition to any modular synth setup.
+specs: |-
+  - Depth: 14mm
+  - +12V: 18mA
+  - -12V: 16mA
+  - Two sine waves and an adjustable noise source
+io:
+  - key: jfeOLSaT
+    name: Trigger Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: EGYbf43B
+    name: Accent Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: W9R4dlJm
+    name: Audio Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: BLytPLyc
+    name: Eurorack Power
+    signalFlow: input
+    category: power
+    type: power
+    connection: idc
+    maxConnections: 1
+    position: Bottom
