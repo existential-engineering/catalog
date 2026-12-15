@@ -1,0 +1,60 @@
+id: CEiJ2bHtjqAZBuimmQlGF
+name: TDA-1 Mono Active Direct Box
+manufacturer: telefunken
+primaryCategory: di-box
+categories:
+  - utility
+url: https://www.telefunken-elektroakustik.com/products/tda-1-mono-active-direct-box
+prices:
+  - amount: 269
+    currency: USD
+    asOf: 2026-12-15
+    source: official-website
+description: Single-channel active direct box with discrete Class-A FET
+  circuitry, a custom-wound OEP/Carnhill transformer and +48V phantom powering.
+details: |-
+  The single-channel active TDA-1 is a phantom-powered direct box that pairs discrete Class-A FET circuitry with a European-made transformer in a rugged metal enclosure, aiming to retain the natural tone and character of the instrument.
+
+  The circuit is specified at plus or minus 2 dB from 20 Hz to 70 kHz with low distortion and self-noise, and each unit is manually tuned for the lowest possible distortion figure at the manufacturer's US facility. Construction is all metal, with recessed switches and connectors, 100% through-hole components, Amphenol connectors, WIMA and Nichicon capacitors and 1% metal film resistors.
+
+  A switchable -15 dB pad and ground lift are provided. Every TDA unit is assembled, tuned and tested in Connecticut, USA, and ships with a cloth drawstring bag.
+specs: |-
+  - Type: Active Direct Box
+  - Frequency Range: 20 Hz - 50 kHz, ±1 dB
+  - Power Source: +48V phantom power
+  - Transformer: Custom-wound OEP/Carnhill, made in the UK
+  - Input Impedance: > 30 kΩ
+  - Output Impedance: < 250 Ω
+  - Maximum level (for 1% THD): +3.5 dBV without pad, +18 dBV with pad
+  - Input Connections: 1/4" jack
+  - Output Connections: XLR output, 1/4" thru
+  - Switchable -15 dB pad and ground lift
+  - Dimensions: 100 mm L x 100 mm W x 50 mm H
+  - Weight: 465 g
+  - Included accessories: cloth drawstring bag
+  - Warranty: 3 years
+io:
+  - key: toSynQmo
+    name: Instrument Input
+    signalFlow: input
+    category: audio
+    type: instrument
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Left
+  - key: nloogeCK
+    name: Instrument Thru
+    signalFlow: output
+    category: audio
+    type: instrument
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Left
+  - key: jIyrnbGz
+    name: Balanced Output
+    signalFlow: output
+    category: audio
+    type: mic
+    connection: xlr
+    maxConnections: 1
+    position: Right
