@@ -1,0 +1,58 @@
+id: i8FTPWuDlRFzCca3ChyuR
+name: HATS808
+manufacturer: tiptop-audio
+primaryCategory: modular
+categories:
+  - percussion
+  - drums
+  - hi-hat
+  - analog
+hp: 8
+url: https://tiptopaudio.com/808-2/
+description: The HATS808 is a drum module that brings the classic TR-808 closed
+  and open hi-hat sounds to the Eurorack modular synth format. It includes
+  features like independent accent levels, a high-powered gain stage, dual input
+  pulse-shaper, and adjustable Filter Q and VC-Q knobs for additional tuning.
+details: |-
+  The HATS808 uses six analog square wave oscillators to create its signature sizzling sound, maintaining the unique metallic character of the original. The original "choke" circuitry is fully implemented but can be disabled if needed.
+
+  The high-powered gain stage allows for further sound harmonization through distortion and clipping. The dual pulse-shaper circuit ensures consistent sound quality from any pulse source, making the HATS808 an easy and powerful addition to any modular synth setup.
+specs: |-
+  - Depth: 14mm
+  - +12V: 30mA
+  - -12V: 25mA
+  - Six analog square wave oscillators
+  - Defeatable "choke" circuitry
+io:
+  - key: HNqdcZXs
+    name: Trigger Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: PYYYLKoh
+    name: Accent Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: Bv6onKe1
+    name: Audio Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: nJwjLd7a
+    name: Eurorack Power
+    signalFlow: input
+    category: power
+    type: power
+    connection: idc
+    maxConnections: 1
+    position: Bottom

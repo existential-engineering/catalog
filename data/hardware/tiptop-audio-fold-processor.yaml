@@ -1,0 +1,54 @@
+id: CZBIu-l7TC_kj-r9empXS
+name: Fold Processor
+manufacturer: tiptop-audio
+primaryCategory: modular
+categories:
+  - utility
+  - distortion
+capabilities:
+  - subharmonic-synthesis
+  - distortion
+url: https://tiptopaudio.com/fold-processor/
+description: The Fold Processor is a voltage-controlled wave multiplier and
+  sub-octave generator. Its circuit is based on a classic diode design that adds
+  odd harmonics by folding the incoming signal, followed by subdivided square
+  waves.
+details: |-
+  The wave folder creates new waveforms from standard sine, triangle, sawtooth, and square waves and includes a CV input with an attenuator, making it easy to create animated folding sounds. Adjustable voltage-controlled Inject alters the bias point, creating an even wider palette of sounds.
+
+  The subdivide generator squares the fold output, generating 4 more sounds spaced one octave apart, each with its own gain knob and mixed to the Subdivide output jack. Mixing the four can create anything from discordant square wave swarms to sweet harmonic oscillator stacks, from a stable square version of the folded wave to freaky PLL-like glitched slides.
+
+  Overall results can sound evil at times and sweet at others.
+io:
+  - key: 2XBNtJtz
+    name: Fold CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: OworpYMJ
+    name: Fold Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: TD7qPElT
+    name: Subdivide Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: C0nGycrc
+    name: Eurorack Power
+    signalFlow: input
+    category: power
+    type: power
+    connection: idc
+    maxConnections: 1
+    position: Bottom

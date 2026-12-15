@@ -1,0 +1,70 @@
+id: 7LgMN-zBpahklQRZrDFLy
+name: ONE
+manufacturer: tiptop-audio
+primaryCategory: modular
+categories:
+  - sampler
+  - digital
+  - discontinued
+capabilities:
+  - sampling
+hp: 4
+url: https://tiptopaudio.com/one/
+description: ONE is a 4HP Eurorack sample player that brings organic sound and
+  super-low-latency sample playback to the modular world. It differs from other
+  sample players in that it handles the digital audio bits as a continuously
+  manipulated electrical flow, a core inspired by Tiptop Audio's analog
+  know-how.
+details: |-
+  ONE offers several modes of operation, with the primary being the super-low-latency Trigger mode that retrieves audio data without adding any artificial processing such as click removal, cross-fading, EQ, or gain normalization. In this mode it is a highly transparent player capable of 24-bit 96kHz playback with no interpolation of the audio data. With a delay as low as 0.25ms from the moment the trigger hits, ONE offers harmonically dense, clear, and detailed audio with a great rhythmic feel.
+
+  ONE handles external CV through a user-selectable multi-function jack. Pitch is the main control with two modes available. Free Pitch allows for fine tuning of the playback rate, great for adding subtle vibrato or wild tape speed effects, while Quantized Pitch maps CV to the standard 12-tone system over 3.5 octaves and is ideal for melodic content. CV can also be used to sequence through files off the SD card, allowing far more varied sounds from a single source.
+
+  Although originally designed to play tightly with Tiptop Audio's analog drums and envelopes, ONE's extra headroom makes features such as Gated Playback, Looping, and Triggering with fades in and out possible, accommodating different types of sound sources from drum loops to polysynth chords to noise sources. ONE can play CV signals too, so a card of LFO signals, random CV, slopes and envelopes opens a further set of control and modulation possibilities.
+
+  ONE ships with an SD card loaded with a free set of 60 sounds designed by Glitchmachines, and further cards are available separately, each containing up to 256 sound files. Using other sample libraries or recordings is straightforward as well, as 16 or 24 bit mono WAV files copied onto the SD card are ready to play.
+specs: |-
+  - Size: 4HP
+  - Depth: 43mm
+  - +12V: 80mA
+  - -12V: 8mA
+  - SD card slot for sample cards
+  - 24-bit 96kHz playback with no interpolation of the audio data
+  - Trigger latency as low as 0.25ms
+  - Plays 16 or 24 bit mono WAV files
+  - Quantized Pitch maps CV over 3.5 octaves of the 12-tone system
+  - Ships with a VCTRS card of 60 sounds by Glitchmachines
+  - Cards hold up to 256 sound files
+io:
+  - key: ccqPgSVx
+    name: Trigger Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: cNFIM7LV
+    name: CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: ir7GUmpG
+    name: Audio Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: kWUJAdFv
+    name: Eurorack Power
+    signalFlow: input
+    category: power
+    type: power
+    connection: idc
+    maxConnections: 1
+    position: Bottom

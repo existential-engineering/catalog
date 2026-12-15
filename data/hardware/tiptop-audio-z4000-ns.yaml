@@ -1,0 +1,96 @@
+id: uiqM_M1DVNFvqz2W_CtP5
+name: Z4000 NS
+manufacturer: tiptop-audio
+primaryCategory: modular
+categories:
+  - utility
+  - modulation
+  - analog
+hp: 8
+url: https://tiptopaudio.com/z4000-ns/
+description: The Z4000 NS is a snappy voltage-controlled analog envelope
+  generator with a built-in CV processor for scaling, inverting and
+  voltage-controlled deviating of the envelope shape. It generates an envelope
+  made of the four classic segments, Attack, Decay, Sustain and Release, each of
+  which can be set manually with knobs or dynamically under voltage control.
+details: |-
+  Control knobs for the Attack, Decay and Release segments are scaled. The first 0-50% of the knob rotation is dedicated to high resolution adjustment in the millisecond range.
+
+  The output levels are fully adjustable with signals that can reach up to 10V in either polarity and can be mirrored into the opposite polarity or clipped using the voltage-controlled deviater-scaler. A bi-color LED indicates intermediate values in both polarities and their crossfade state.
+
+  The Attack slope switch allows selection of a logarithmic or exponential curve for the Attack segment. This subtle effect helps further the fine adjustment of the Attack segment slope. A Shoot button is provided to fire the envelope manually. The Z4000 also provides a retrigger input for creating legato notes when using a classic keyboard interface.
+
+  The Z4000's smoothness and snappiness is made possible by a four segment active-charge discrete circuit, an extended version of circuits found in classic two segment rise / fall transient generators.
+specs: |-
+  - 8 HP width
+  - Depth: 28mm
+  - +12V: 34mA
+  - -12V: 18mA
+  - Four envelope segments: Attack, Decay, Sustain, Release
+  - Output levels adjustable up to 10V in either polarity
+  - Logarithmic or exponential Attack slope switch
+io:
+  - key: QCMzUple
+    name: Attack CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: iLdKoynV
+    name: Decay CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: DE3mZxlu
+    name: Sustain CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: Qvv3Z1JF
+    name: Release CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: 7JvIsVVZ
+    name: Deviater-Scaler CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: gJcQDDVL
+    name: Retrigger Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: B6aoJS6j
+    name: Envelope Output
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: NFHPkjFx
+    name: Eurorack Power
+    signalFlow: input
+    category: power
+    type: power
+    connection: idc
+    maxConnections: 1
+    position: Bottom

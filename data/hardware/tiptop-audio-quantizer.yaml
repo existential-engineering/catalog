@@ -1,0 +1,94 @@
+id: piK49gqwAGM2b6oMippD8
+name: QuantiZer
+manufacturer: tiptop-audio
+primaryCategory: modular
+categories:
+  - sequencer
+  - scale-helper
+  - utility
+  - digital
+  - discontinued
+capabilities:
+  - sequencing
+hp: 10
+url: https://tiptopaudio.com/quantizer/
+description: QuantiZer is a creative melody composing module that uses analog
+  electronics and DSP to tune analog VCOs precisely into Western musical scales.
+  A free alternative firmware called ArpitiZer also turns it into a clock driven
+  complex arpeggiator and stepper.
+details: |-
+  The front panel is packed with functions that make QuantiZer very playable and intuitive to use, with a layout that innovates on typical quantizer design. At its center is a slider that can be set to play notes, add Portamento to an incoming sequence, transpose a sequence within an octave range, or transpose a sequence within a 5-octave range.
+
+  The 12-note keyboard can be set to play notes manually, add and subtract notes from scales, and transpose a sequence, as well as set up a variety of settings that define the quantizer behavior and sync with other modules. Both Major and Minor keys are built in, making it easy to switch scales and explore musical progression, and there are 24 user scales ready to be filled with custom scales.
+
+  A built-in sketch pad records and plays back keys entered manually on the keyboard and slider in sync with an external clock and reset signal, or with Tiptop's SyncBus, which chains the QuantiZer recording function to the Circadian Rhythms time line for precise recording and playback. The Scale CV input can be set to switch between changing scales or transposing pitches using CV from sequencers, and quantization can be set for free run or Trigger mode for more interesting ways to interact with external sequencers.
+
+  QuantiZer sets a performance standard for Eurorack, offering stable CV quantization with minimal glitches on input, high-precision temperature compensated 1V/Oct CV generation on output, and conversion latency of less than half a millisecond. It can be set to process a wide variety of CV voltage input ranges, from +/-5V CV from LFOs and bi-polar envelopes to the standard 0-10V and 0-5V CV ranges from sequencers. Continuing the tradition of advanced Tiptop digital modules, the firmware running the digital brain can be upgraded via a USB thumb drive interface at its back, allowing for continuous improvement of function and stability over time.
+specs: |-
+  - 10 HP width
+  - Depth: 43mm
+  - +12V: 60mA
+  - -12V: 5mA
+  - Conversion latency under 0.5ms
+  - 24 user scales
+  - 12-note keyboard
+  - CV input ranges: +/-5V, 0-10V and 0-5V
+  - 1V/Oct temperature compensated CV output
+  - Firmware upgradeable over a USB thumb drive
+io:
+  - key: AZxzWyzF
+    name: CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: sQ5Gboqv
+    name: Scale CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: BKp4jZvG
+    name: Clock Input
+    signalFlow: input
+    category: audio
+    type: clock
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: 4VBRtK98
+    name: Reset Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: dclr2pyJ
+    name: CV Output
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: 9LVfy2yP
+    name: USB Firmware Update
+    signalFlow: bidirectional
+    category: digital
+    type: usb
+    connection: usb-a
+    maxConnections: 1
+    position: Bottom
+  - key: yfq2YmY8
+    name: Eurorack Power
+    signalFlow: input
+    category: power
+    type: power
+    connection: idc
+    maxConnections: 1
+    position: Bottom

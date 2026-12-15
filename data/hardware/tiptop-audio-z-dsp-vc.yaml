@@ -1,0 +1,131 @@
+id: PwTKv5rVsjzRmVWE9RS-M
+name: Z-DSP VC
+manufacturer: tiptop-audio
+primaryCategory: modular
+categories:
+  - effect
+  - multi-effect
+  - digital
+capabilities:
+  - reverb
+  - delay
+hp: 28
+url: https://tiptopaudio.com/zdsp-ns/
+description: The Z-DSP is a cartridge-based open source digital sound processing
+  and effects generating platform for modular synthesizers. It offers lush audio
+  processing, greater stereo depth and a unique set of digital synthesis.
+details: |-
+  The Z-DSP has a stereo digital sound processor with 24-bit sampling, 15kHz of bandwidth, voltage-controlled parameters of stereo feedback, program switching, DSP parameters, equal power crossfading dry/wet mixing, as well as sequential program control switching and a clear display, all in Eurorack format. A dedicated clocking input for the DSP chip does wonders to passing sound by bending the algorithms in an unexpected way, a hardware technique computer plugins cannot do and is unique to the Z-DSP.
+
+  In a recent update, the Z-DSP (NS) got an all new design of its analog circuitry, contributing to a lower noise signal path, clearer sound of the entire frequency range, lower distortion and better immunity to noise emitted by other modules sharing the same power supply. A new analog dry/wet circuit has been implemented to remove the 3db gain drop when the mix knob passes through the center of the dial, making the use of this function more practical in a live application. A reverse polarity protection has been added as well.
+
+  The new front-panel matches Tiptop's colorful design, and a single printed circuit board and surface mount technology improve reliability during production and use. The powerful Z-DSP engine remains the same as the original Z-DSP module and all cards are compatible across both versions.
+
+  An assortment of interchangeable cards, programmed by Tiptop Audio and specialists like Valhalla DSP, provide a wide range of boutique effects algorithms. Tiptop Audio also offers blank Z-DSP cartridges and a development tool called NumberZ for developers, students and power users who want to design their own effects and cards with the FV-1 DSP chip programing language. With each card swap, the Z-DSP takes on new effect algorithms, changing like a digital chameleon.
+
+  The Z-DSP comes included with 2 cards: Halls of Valhalla and Dragonfly Delay MKII.
+specs: |-
+  - Size: 28HP
+  - Depth: 25mm
+  - +12V: 200mA
+  - -12V: 87mA
+  - 24-bit sampling
+  - 15kHz bandwidth
+  - Reverse polarity protection
+io:
+  - key: TBj6Byge
+    name: Audio Input Left
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: eUA3AzPS
+    name: Audio Input Right
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: gK4DSaii
+    name: Audio Output Left
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: LM1QK9as
+    name: Audio Output Right
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: gPCXbZRT
+    name: DSP Clock Input
+    signalFlow: input
+    category: audio
+    type: clock
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: 6Mp8RkMD
+    name: Feedback CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: gqF4gtV2
+    name: Program CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: STtTKMaa
+    name: DSP Parameter CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: yXjC17xK
+    name: Dry/Wet Mix CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: TrKQJPWy
+    name: Sequential Program Step Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: yQwAdFE7
+    name: Cartridge Slot
+    signalFlow: input
+    category: digital
+    type: proprietary
+    connection: card-slot
+    maxConnections: 1
+    position: Bottom
+  - key: dLNfLTF5
+    name: Eurorack Power
+    signalFlow: input
+    category: power
+    type: power
+    connection: idc
+    maxConnections: 1
+    position: Bottom
