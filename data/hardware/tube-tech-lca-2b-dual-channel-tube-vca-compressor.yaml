@@ -1,0 +1,109 @@
+id: zrI0dOipGSL3_0UolRK3L
+name: LCA 2B
+manufacturer: tube-tech
+primaryCategory: compressor
+categories:
+  - limiter
+  - dynamics
+  - outboard
+  - rack-mount
+  - analog
+capabilities:
+  - compression
+  - limiting
+url: https://www.tube-tech.com/lca-2b-dual-channel-tube-vca-compressor/
+description: The LCA 2B is an all-tube VCA compressor/limiter with two
+  independent, linkable channels. It uses a tube as the VCA (voltage controlled
+  amplifier), a design also known as a Vari Mu compressor.
+details: |-
+  The LCA 2B is an all-tube VCA compressor/limiter with two independent, linkable channels. It is a true tube VCA compressor, using a tube as the VCA (voltage controlled amplifier), a topology also known as a Vari Mu compressor.
+
+  Tube-Tech present the LCA 2B as one of the most versatile VCA compressors on the market, working on vocals, instruments and as a bus compressor. The page credits its fast, smooth attack for suiting drums and percussion, and describes it as suited to both inserted and parallel bus compression as well as single instrument and voice work.
+
+  The LCA 2B is designed to be the Tube-Tech equivalent of the Fairchild 670 in terms of action rather than actual electronics, delivering similar behaviour while retaining transparency and high frequencies even when pushed. The fixed attack and release constants duplicate the Fairchild constants.
+
+  The unit is a two-channel design with an independent compressor and limiter per channel, all tube based except for the power supply and side chain circuit. The VCA (one dual triode) sits between the input transformer and the output stage (two dual triodes). The audio signal is picked up after the VCA and fed to the side chain circuit, where the control signals from the compressor and the limiter are combined and sent to the link switch and the control amp, which feeds the VCA.
+
+  Two bi-directional link busses are accessible at two 1/4 inch stereo jack sockets on the rear panel. The channels can be linked for stereo applications and also linked to other LCA 2B units via the two link busses and a standard stereo jack to jack cord. The compressor offers six attack/release presets (Fairchild time constants) plus manual control, while the limiter attack/release is fixed. The audio path is fully symmetrical from input to output, with fully floating transformers on input and output, and all DC voltages are stabilized except the anode voltage for the output stage.
+specs: |-
+  - Tube VCA compressor/limiter
+  - All-tube based push-pull amplifier
+  - Frequency response @ -3 dB: 5 Hz to 50 kHz
+  - Low noise: < -85 dBU @ 10 dB gain
+  - CMRR: > 60 dB @ 10 kHz
+  - Separate compressor and limiter
+  - Output Gain: -6 dB to +10 dB
+  - Interconnection of several compressors via two busses
+  - Clickless In/Out relay
+  - Conductive plastic potentiometers
+  - Gold plated switches
+  - Inputs and outputs are transformer balanced and fully floating
+  - Linkable for stereo applications
+  - Compressor: variable ratio (1.6:1 to 20:1)
+  - Compressor: variable threshold (Off to -20 dBU)
+  - Compressor: continuously variable attack and release times
+  - Compressor: choice between 6 presets (Fairchild) and manual attack/release control
+  - Compressor: LED gain reduction display
+  - Limiter: variable threshold (Off to 0 dBU)
+  - Limiter: attack 0.8 ms, release 0.5 sec
+  - Limiter: separate On/Off switch
+  - Limiter: LED indication of limiter action
+  - Compression tube: ECC81
+  - Recommended calibration at least once a year
+io:
+  - key: ygwqkFZu
+    name: Audio Input Ch 1
+    signalFlow: input
+    category: audio
+    type: line
+    connection: xlr
+    maxConnections: 1
+    position: Right
+  - key: u6WWSmis
+    name: Audio Input Ch 2
+    signalFlow: input
+    category: audio
+    type: line
+    connection: xlr
+    maxConnections: 1
+    position: Right
+  - key: UaZFCzaj
+    name: Audio Output Ch 1
+    signalFlow: output
+    category: audio
+    type: line
+    connection: xlr
+    maxConnections: 1
+    position: Right
+  - key: ZgkkdSpM
+    name: Audio Output Ch 2
+    signalFlow: output
+    category: audio
+    type: line
+    connection: xlr
+    maxConnections: 1
+    position: Right
+  - key: 6XKqwpaR
+    name: Link Bus 1
+    signalFlow: bidirectional
+    category: audio
+    type: cv/gate
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: JPOzVCEE
+    name: Link Bus 2
+    signalFlow: bidirectional
+    category: audio
+    type: cv/gate
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: U5nRn4HS
+    name: Mains Input
+    signalFlow: input
+    category: power
+    type: power
+    connection: iec-c14
+    maxConnections: 1
+    position: Right

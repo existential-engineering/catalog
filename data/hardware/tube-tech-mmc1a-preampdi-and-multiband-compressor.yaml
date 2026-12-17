@@ -1,0 +1,87 @@
+id: AGnvsK7RAwfDAFsKR9XV1
+name: MMC 1A
+manufacturer: tube-tech
+primaryCategory: channel-strip
+categories:
+  - preamp
+  - di-box
+  - compressor
+  - multiband
+  - dynamics
+  - outboard
+  - rack-mount
+  - analog
+  - discontinued
+capabilities:
+  - compression
+url: https://www.tube-tech.com/mmc1a-preampdi-and-multiband-compressor/
+description: A high end microphone preamplifier and multiband compressor with
+  outstanding sonic properties, the MMC1A multiband recording channel.
+details: |-
+  Inspired by the success shown by the TUBE-TECH SMC 2B Stereo Multiband Compressor, the MMC1A is a recording channel combining a high end microphone preamplifier and a multiband compressor.
+
+  The MMC1A can be a big help when recording or mixing difficult sources like very dynamic voices or instruments where the tonal character changes with level, delivering automated control where it normally takes hours of work to achieve perfect results.
+
+  On bass, acoustic or electric, it helps the instrument sit in the mix, and bass instruments can be dynamically treated to get rid of frequencies that make the sound muddy.
+
+  The MMC1A also opens up creative possibilities when recording and mixing full frequency range sources such as acoustic guitars and drums, and it is often used to process vocals in sound reinforcement.
+
+  The MMC 1A encompasses a complete front-end, including an additional direct instrument input as well as a separate line input. The microphone input has switchable loading impedance, phantom power, phase reversal and a -20 dB pad, and all inputs are equipped with a low-cut filter. The 3-band optical compressor is designed to maintain optimum summing of all three bands with a remarkably flat frequency response, and a bypass switch shorts out the whole compressor. Mic input and output are balanced with fully floating transformers and a static screen, while the line input is unbalanced with an optional transformer available. The power supply and sidechain circuits are solid state, and with the exception of the output stage all DC voltages are stabilised.
+specs: |-
+  - Mic. Gain in 2 dB and 10 dB steps
+  - Selectable mic. impedance 600/1200/2400
+  - Phantom Power (+48V)
+  - Phase reversal
+  - 20 dB pad
+  - High impedance Direct Input
+  - Separate line input (gain +/- 10 dB)
+  - Lowcut filter (20 Hz / 40 Hz / off)
+  - Optical gain reduction elements
+  - Cont. variable Threshold, Attack, Release
+  - Ratio 2:1 to 10:1
+  - LED display showing gain reduction
+  - Low, Mid, High Output Gain: off to +10 dB
+  - Variable X-over frequencies
+  - Low noise < -80 dBu @ 0 dB gain
+  - Master Output Gain: off to +10 dB
+io:
+  - key: SSwLLrzY
+    name: Microphone Input
+    signalFlow: input
+    category: audio
+    type: mic
+    connection: xlr
+    maxConnections: 1
+    position: Right
+  - key: 7RXiyz9Q
+    name: Instrument Input
+    signalFlow: input
+    category: audio
+    type: instrument
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Left
+  - key: Xr6CcXNL
+    name: Line Input
+    signalFlow: input
+    category: audio
+    type: line
+    connection: xlr
+    maxConnections: 1
+    position: Right
+  - key: Ce5VRVvB
+    name: Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: xlr
+    maxConnections: 1
+    position: Right
+  - key: KpbPT6lV
+    name: Mains Power
+    signalFlow: input
+    category: power
+    type: power
+    connection: iec-c14
+    maxConnections: 1
+    position: Right

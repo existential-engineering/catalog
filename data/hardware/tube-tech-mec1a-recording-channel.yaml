@@ -1,0 +1,102 @@
+id: J1lbVpWTtN0UstvMrQR3h
+name: MEC 1A
+manufacturer: tube-tech
+primaryCategory: channel-strip
+categories:
+  - preamp
+  - equalizer
+  - compressor
+  - dynamics
+  - outboard
+  - rack-mount
+  - analog
+capabilities:
+  - compression
+  - equalization
+url: https://www.tube-tech.com/mec1a-recording-channel/
+description: "The MEC1A is an all-tube mono recording channel, combining the
+  classic TUBE-TECH designs: MP1A mic preamp, EQ 1A active EQ and CL2A
+  compressor in one powerful, 2U recording package."
+details: |-
+  The MEC 1A is a one channel, all-tube recording unit that combines a microphone preamplifier, an equalizer and a compressor in a single 2U package, drawing on the MP1A mic preamp, the EQ 1A active equalizer and the CL2A compressor.
+
+  At the heart of the shelving and bell filters sits a tube operational amplifier. The unit is all tube based except for the power supply and the sidechain circuit, and all DC voltages are stabilized apart from the anode voltage for the output stage.
+
+  Input and output are transformer balanced and fully floating. A clickless swap relay changes the order of the equalizer and compressor, and each section has its own in and out switch.
+
+  The microphone preamplifier offers +20 to +70 dB of gain (10 to 60 dB on the DI input), +48V phantom power, phase reverse, a -20 dB pad and a low cut filter. Input impedance is greater than 1.2 kOhm, and the DI input impedance is greater than 1 MOhm.
+
+  The equalizer is an active, tube based three band design with six low shelving frequencies, six high shelving frequencies and a bell-type mid band with 12 selectable frequencies and variable Q. The opto compressor uses a low distortion optical gain reduction element, with a ratio from 1.5:1 to 10:1, variable attack and release, a VU meter switchable between output and gain reduction, and stereo linking.
+specs: |-
+  - Frequency response at -3 dB: 5 Hz to 60 kHz
+  - Low noise: less than -85 dBU at 10 dB gain
+  - CMRR: greater than 60 dB at 10 kHz
+  - Output gain: Off to +10 dB
+  - Clickless swap relay (EQ to compressor order)
+  - Separate in and out switch per section
+  - Conductive plastic potentiometers
+  - Gold plated switches
+  - Fully regulated power supply with toroidal transformer
+  - All-tube design (except PSU and sidechain circuit)
+  - Input and output are transformer balanced and fully floating
+  - Mic preamp gain: +20 to +70 dB (DI: 10 to 60 dB)
+  - Mic input impedance: greater than 1.2 kOhm
+  - DI input impedance: greater than 1 MOhm
+  - +48V phantom power, phase reverse, -20 dB pad, low cut
+  - Equalizer: active, tube based, three bands
+  - 6 low shelving frequencies, 6 high shelving frequencies
+  - Bell-type mid band with 12 selectable frequencies and variable Q
+  - Compressor: low distortion optical gain reduction element
+  - Compressor ratio: 1.5:1 to 10:1, variable attack and release
+  - VU meter shows output or compression
+  - Linkable for stereo applications
+  - 2U rack format
+io:
+  - key: HuUnf1Rj
+    name: Mic Input
+    signalFlow: input
+    category: audio
+    type: mic
+    connection: xlr
+    maxConnections: 1
+    position: Right
+  - key: m96hZVRo
+    name: DI Input
+    signalFlow: input
+    category: audio
+    type: instrument
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Left
+  - key: diMDac7z
+    name: Audio Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: xlr
+    maxConnections: 1
+    position: Right
+  - key: Fp4trGbt
+    name: Side Chain Link 1
+    signalFlow: bidirectional
+    category: audio
+    type: cv/gate
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: MRv4aHYx
+    name: Side Chain Link 2
+    signalFlow: bidirectional
+    category: audio
+    type: cv/gate
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: 7kX2vHWQ
+    name: Mains Power Input
+    signalFlow: input
+    category: power
+    type: power
+    connection: iec-c14
+    maxConnections: 1
+    position: Right
