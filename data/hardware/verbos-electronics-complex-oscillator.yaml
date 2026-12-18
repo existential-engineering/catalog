@@ -1,0 +1,184 @@
+id: eb8bzedQOGP3Ui61tT-h8
+name: Complex Oscillator
+manufacturer: verbos-electronics
+primaryCategory: modular
+categories:
+  - analog
+  - synthesizer
+  - fm
+capabilities:
+  - fm-synthesis
+hp: 32
+url: https://verboselectronics.com/complex-oscillator/
+description: The Verbos Electronics Complex Oscillator is a dual analog Eurorack
+  VCO with FM, AM and voltage-controlled waveshaping inspired by West Coast
+  synthesis.
+details: |-
+  In the West Coast philosophy of synthesis, one oscillator modulating another is a classic way of creating rich timbres. Voltage control of the modulation and of the waveshape is essential for evolving the sounds from whatever CV sources.
+
+  The Complex Oscillator is configured as a master oscillator with a voltage controlled waveshaper and a modulation oscillator that can be used for FM or AM. The waveshape of the modulation can be set to triangle, square or saw, each with a dedicated output. Modulation amount can be voltage controlled with a reversing attenuator on the CV input.
+
+  The master oscillator has dedicated outputs for triangle, square and sine waves. The master output can blend from sine to square to saw to folded sine all from voltage control with reversing attenuators on all of the CV inputs.
+
+  The oscillators are analog triangle cores with discrete transistor exponential converters. Each has inputs for linear and exponential FM. Both have 1 volt/octave trimmed CV inputs as well.
+specs: |-
+  - 32 HP Eurorack module
+  - Power draw: +12V 70mA, -12V 50mA
+  - Weight: 360g
+  - Analog triangle core oscillators with discrete transistor exponential converters
+  - Master oscillator with voltage controlled waveshaper, blends sine to square to saw to folded sine
+  - Modulation oscillator usable for FM or AM, with triangle, square and saw set as the modulation waveshape
+  - Dedicated triangle, square and saw outputs on the modulation oscillator
+  - Dedicated triangle, square and sine outputs on the master oscillator
+  - Linear and exponential FM inputs on both oscillators
+  - 1 volt/octave trimmed CV inputs on both oscillators
+  - Reversing attenuators on all CV inputs
+io:
+  - key: 59KdD9yh
+    name: Master Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: UE6wnSfQ
+    name: Master Triangle Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: GmXtFzre
+    name: Master Square Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: JJH00dPr
+    name: Master Sine Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: LuL4Ju0F
+    name: Master 1V/Oct CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: Wn4b8e1i
+    name: Master Linear FM Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: PUqpmDue
+    name: Master Exponential FM Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: ZJsXxbQg
+    name: Wave Shape CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: byzqyneg
+    name: Modulation Triangle Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: McG9cIl0
+    name: Modulation Square Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: P5PTW7Mw
+    name: Modulation Saw Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: DI0i5Y8X
+    name: Modulation Amount CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: 893Q7cIU
+    name: Modulation 1V/Oct CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: kGgrIFci
+    name: Modulation Linear FM Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: gwgf7tKw
+    name: Modulation Exponential FM Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: XG0YhRIX
+    name: Eurorack Power Header
+    signalFlow: input
+    category: power
+    type: power
+    connection: idc
+    maxConnections: 1
+    position: Bottom
+links:
+  - url: https://verboselectronics.com/tech-cards/Complex+Oscillator+Tech+card.pdf
+    type: resource
+    title: Complex Oscillator Tech Card (PDF)
+videos:
+  - provider: youtube
+    videoId: ZCJh4aOl490
+    title: Complex Oscillator | CV Focus Patch
+  - provider: youtube
+    videoId: f9xeA1XZlCc
+    title: Complex Oscillator | Low End Percussion Patch
+  - provider: youtube
+    videoId: cl6DSWGaaSo
+    title: Bark Filter Processor | Complex Oscillator Processing
+  - provider: youtube
+    videoId: AOWueO1BVug
+    title: Complex Oscillator | A.S.R. - F.M. Patch
+  - provider: youtube
+    videoId: n-AWZ_VdFtE
+    title: Complex Oscillator | Simple Harmonic Shaping
