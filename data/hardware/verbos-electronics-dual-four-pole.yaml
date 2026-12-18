@@ -1,0 +1,133 @@
+id: Lq3aiDokKaKA7cRL2aaBK
+name: Dual Four Pole
+manufacturer: verbos-electronics
+primaryCategory: modular
+categories:
+  - filter
+  - analog
+  - electronic
+capabilities:
+  - filter
+hp: 21
+url: https://verboselectronics.com/dual-four-pole/
+description: Verbos Electronics Dual Four Pole pairs discrete transistor
+  highpass and lowpass filters with voltage-controlled resonance in a 21HP
+  Eurorack module.
+details: |-
+  Like a time traveler from the tape music studios in San Francisco and New York in the 1960s, this dual filter (based on the core of a classic all discrete transistor filter built way back then), arrives to your studio.
+
+  The left side is a hipass filter with two cutoff CV inputs, each with a reversing attenuator and voltage controlled resonance. The right side is a lowpass filter with two cutoff CV inputs, each with a reversing attenuator and voltage controlled resonance.
+
+  These old school filters will not self oscillate, but they will screech and growl with the best of them. No IC amplifiers anywhere in the signal path.
+specs: |-
+  - Dual filter: highpass (left side) and lowpass (right side)
+  - Two cutoff CV inputs per side, each with a reversing attenuator
+  - Voltage controlled resonance on both sides
+  - All discrete transistor filter core, no IC amplifiers in the signal path
+  - Filters do not self oscillate
+  - 21HP Eurorack panel width
+  - Power draw: +12V 40mA, -12V 10mA
+  - Weight: 218g
+io:
+  - key: 3xMYLPfp
+    name: Highpass Cutoff CV Input 1
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: MRusAuV3
+    name: Highpass Cutoff CV Input 2
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: 2dBA967e
+    name: Highpass Resonance CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: qVkPCan2
+    name: Lowpass Cutoff CV Input 1
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: yQ3b26mK
+    name: Lowpass Cutoff CV Input 2
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: FW8z0nc0
+    name: Lowpass Resonance CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: c90EQGmG
+    name: Highpass Input
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: rSueFyJq
+    name: Highpass Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: WiyGEX2C
+    name: Lowpass Input
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: DghmMqUN
+    name: Lowpass Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: xjSAWBiF
+    name: Eurorack Power Header
+    signalFlow: input
+    category: power
+    type: power
+    connection: idc
+    maxConnections: 1
+    position: Bottom
+links:
+  - url: https://verboselectronics.com/tech-cards/Dual+Four+Pole+Tech+Card.pdf
+    type: resource
+    title: Tech Card (PDF)
+  - url: https://youtube.com/playlist?list=PLmKE41CVixdxy6jT72QLiemcM1KWkoiGS
+    type: resource
+    title: Demo Videos Playlist
+videos:
+  - provider: youtube
+    videoId: JXdwFVUw86k
+    title: Dual Four Pole | All CV Inputs
+  - provider: youtube
+    videoId: SvAXb3b-YNU
+    title: Dual Four Pole | Filter Overview & CV

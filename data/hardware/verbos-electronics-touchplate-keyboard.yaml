@@ -1,0 +1,108 @@
+id: PDkTec_klk4QXW12yH03r
+name: Touchplate Keyboard
+manufacturer: verbos-electronics
+primaryCategory: modular
+categories:
+  - keyboard
+  - control-surface
+hp: 84
+url: https://verboselectronics.com/touchplate-keyboard/
+description: The Verbos Electronics Touchplate Keyboard is a Eurorack CV
+  controller with a 32-key pitch keyboard, pressure outputs, a bender and eight
+  tunable touch keys.
+details: |-
+  In the great tradition of West Coast synthesis, the Verbos Electronics Touchplate Keyboard is a gold plated controller with 3 independent sections for sending control voltage signals.
+
+  First is a 32 key volt/oct trimmed piano arrangement with 3 octave selects. It has an output for pitch CV, pressure (actually a measurement of the surface area of the finger touching the key), gate and 10ms trigger.
+
+  Second is a pressure sensitive up/down bender that can be used to bend the VCO or anything that needs bending. Finally, an 8 key tunable keyboard with CV pressure and gate outputs.
+
+  The Keyboard can be powered from normal Euro power or an external 9-15 volt positive tip DC supply, for use with unpowered skiffs.
+specs: |-
+  - 84HP Eurorack panel width
+  - Power draw: +12V 120mA, -12V 0mA
+  - Weight: 507g
+  - Gold plated touchplates
+  - 3 independent sections for sending control voltage signals
+  - 32 key volt/oct trimmed piano arrangement with 3 octave selects
+  - Keyboard outputs: pitch CV, pressure, gate and 10ms trigger
+  - Pressure sensitive up/down bender
+  - 8 key tunable keyboard with CV, pressure and gate outputs
+  - Powered from Eurorack power or an external 9-15 volt positive tip DC supply
+io:
+  - key: WHAuGrXo
+    name: Keyboard Pitch CV Output
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: nAIQRMSa
+    name: Keyboard Pressure Output
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: UjZEliPF
+    name: Keyboard Gate Output
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: v4aW6s98
+    name: Keyboard Trigger Output
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: nCMmqD55
+    name: Touch Keyboard CV Output
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: IZGGo7rO
+    name: Touch Keyboard Pressure Output
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: lYQ9ILHQ
+    name: Touch Keyboard Gate Output
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: jd4b25MA
+    name: Eurorack Power
+    signalFlow: input
+    category: power
+    type: power
+    connection: idc
+    maxConnections: 1
+    position: Bottom
+  - key: rayHAkBP
+    name: External DC Power Input (9-15V positive tip)
+    signalFlow: input
+    category: power
+    type: power
+    connection: barrel
+    maxConnections: 1
+    position: Top
+links:
+  - url: https://verboselectronics.com/tech-cards/Touchplate+Keyboard+Tech+Card.pdf
+    type: resource
+    title: Touchplate Keyboard Tech Card (PDF)

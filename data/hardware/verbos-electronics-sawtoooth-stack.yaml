@@ -1,0 +1,200 @@
+id: FijOCoX4-rPc9nnv5I29L
+name: Sawtooth Stack
+manufacturer: verbos-electronics
+primaryCategory: modular
+categories:
+  - synthesizer
+  - analog
+  - midi
+capabilities:
+  - detune
+  - harmonic-enhancement
+hp: 42
+url: https://verboselectronics.com/sawtoooth-stack/
+description: Sawtooth Stack by Verbos Electronics combines five analog
+  oscillators, waveshaping, stereo VCAs, autotuning and MIDI control in a 42HP
+  Eurorack module.
+details: |-
+  The Sawtooth Stack is a swarm of 5 triangle core discrete oscillators with the unique waveshaping from the Foundation Oscillator. The pitch Spread of the oscillators can be voltage controlled and they are stretched from left to right through a stereo VCA. The tuning and volt/octave tracking are calibrated when the autotune button is pressed.
+
+  Notes can be played with MIDI, plus all the main panel controls can be controlled by MIDI CC's, with their CC numbers shown on the panel below the controls. In the waveshaper section, Timbre crossfades from a sine wave to a saw wave, Richness multiplies the saw wave.
+
+  The Envelopes are Rise-Fall type, with a range of 2ms-10sec per stage. End pulse outputs allow looping and chaining. The output is stereo, but if only one jack is used, all 5 oscillators are included.
+
+  The Sawtooth Stack is 42HP and 16mm deep, allowing it to be used in a Black Box as a stand alone synthesizer.
+specs: |-
+  - 5 triangle core discrete oscillators
+  - Waveshaping taken from the Foundation Oscillator
+  - Voltage controlled pitch Spread across the oscillator swarm
+  - Oscillators stretched from left to right through a stereo VCA
+  - Autotune button calibrates tuning and volt/octave tracking
+  - MIDI note playback, with MIDI CC control of all main panel controls and CC numbers printed on the panel
+  - Waveshaper: Timbre crossfades from sine to saw, Richness multiplies the saw wave
+  - Rise-Fall envelopes with a 2ms to 10sec range per stage
+  - End pulse outputs for looping and chaining
+  - Stereo output, with all 5 oscillators included when only one jack is used
+  - Panel width: 42HP
+  - Depth: 15mm (the page also states 16mm in its description)
+  - Power draw: +12V 320mA, -12V 250mA
+  - Weight: 420g
+  - Shallow enough to be used in the Verbos Black Box as a stand alone synthesizer
+io:
+  - key: SXZDDgT0
+    name: Pitch CV Input (1V/Oct)
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: GBGaikmm
+    name: Spread CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: JoiB8s1k
+    name: MIDI Input
+    signalFlow: input
+    category: midi
+    type: midi
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: upocwRnR
+    name: Envelope 1 End Pulse Output
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: I69exEt0
+    name: Audio Output L
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: A232muL3
+    name: Audio Output R
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: bML9iSRo
+    name: Envelope 1 CV Output
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: fTBPiZBG
+    name: Envelope 2 CV Output
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: OUoWK8pP
+    name: Envelope 2 End Pulse Output
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: dTcKmwx3
+    name: Envelope 1 Gate Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: PqqFUCvU
+    name: Envelope 2 Gate Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: QHl6bcAw
+    name: Envelope 1 Fall CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: MsaANK9R
+    name: Envelope 2 Fall CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: sQyeiofK
+    name: Frequency CV Input 1
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: xvFXZqKs
+    name: Frequency CV Input 2
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: WvNgEXOK
+    name: Richness CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: QNK686wp
+    name: Timbre CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: RcncfINA
+    name: Amplitude CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: tkpKqKte
+    name: Eurorack Power Header
+    signalFlow: input
+    category: power
+    type: power
+    connection: idc
+    maxConnections: 1
+    position: Bottom
+links:
+  - url: https://verboselectronics.com/wp-content/uploads/2025/10/SawtoothStackTechCard.pdf
+    type: resource
+    title: Download Tech Card (PDF)
+  - url: https://www.youtube.com/playlist?list=PLmKE41CVixdzNeqfHQLrwDcGAdkFKCwgN
+    type: resource
+    title: Demo Videos

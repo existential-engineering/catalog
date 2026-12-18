@@ -1,0 +1,144 @@
+id: GW3Ne5Cxx3z6Hp9wXDiug
+name: Randoms
+manufacturer: verbos-electronics
+primaryCategory: modular
+categories:
+  - modulation
+  - sequencer
+capabilities:
+  - sequencing
+hp: 6
+url: https://verboselectronics.com/randoms/
+description: The Randoms is a bank of 8 held random voltages selected from a
+  single pulse. The voltages have a uniform probability distribution from 0-10
+  volts and are derived from a 15 bit LFSR which has a unique, 32,767 stage
+  sequence on each output.
+details: |-
+  The Randoms is a bank of 8 held random voltages selected from a single pulse. The voltages have a uniform probability distribution from 0-10 volts and are derived from a 15 bit LFSR which has a unique, 32,767 stage sequence on each output. The result is similar to noise fed to a sample & hold, but the voltages never droop.
+
+  Also included is a Sequencer that steps through the 8 stored voltages from the Stored Random section using an external pulse. A reset is also available allowing repeatability and shortened sequences.
+
+  Influences: Buchla Source of Uncertainty, Music Easel, taking the batteries out of a TB-303.
+specs: |-
+  - 6HP Eurorack panel width
+  - Power draw: +12V 30mA, -12V 10mA
+  - Weight: 60g
+  - Bank of 8 held random voltages selected from a single pulse
+  - Uniform probability distribution from 0-10 volts
+  - Derived from a 15 bit LFSR with a unique 32,767 stage sequence on each output
+  - Held voltages never droop, unlike noise fed to a sample & hold
+  - Sequencer steps through the 8 stored voltages from the Stored Random section using an external pulse
+  - Reset available for repeatability and shortened sequences
+io:
+  - key: 3RPLmNLV
+    name: Pulse Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: YA40QBxk
+    name: Random Output 1
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: MLXG4Txa
+    name: Random Output 2
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: EJDgnsAM
+    name: Random Output 3
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: bNWA4o4c
+    name: Random Output 4
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: 0wVbx18V
+    name: Random Output 5
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: iQaqc2Pk
+    name: Random Output 6
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: K7J0PSht
+    name: Random Output 7
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: dRDuLPIE
+    name: Random Output 8
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: P8PgYIis
+    name: Sequencer Pulse Input
+    signalFlow: input
+    category: audio
+    type: clock
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: dRvhynmB
+    name: Sequencer Reset Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: 1NliCNKm
+    name: Sequencer CV Output
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: OTn5TV3n
+    name: Eurorack Power
+    signalFlow: input
+    category: power
+    type: power
+    connection: idc
+    maxConnections: 1
+    position: Bottom
+links:
+  - url: https://verboselectronics.com/tech-cards/Randoms+Tech+Card.pdf
+    type: resource
+    title: Randoms Tech Card (PDF)
+videos:
+  - provider: youtube
+    videoId: uqU2N81BXC8
+    title: Introducing Randoms

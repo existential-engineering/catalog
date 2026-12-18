@@ -1,0 +1,90 @@
+id: 7nZWz7b6DxiIN_OXz77LT
+name: Amp & Tone (2020 Version)
+manufacturer: verbos-electronics
+primaryCategory: modular
+categories:
+  - filter
+  - analog
+capabilities:
+  - filter
+  - distortion
+hp: 10
+url: https://verboselectronics.com/amp-tone-2020-version/
+description: Amp & Tone by Verbos Electronics combines a discrete transistor
+  lowpass filter and VCA in a 10HP Eurorack module with voltage-controlled sound
+  shaping.
+details: |-
+  Amp & Tone is a new version of the Amplitude & Tone Controller, taking that module's functions into a smaller 10HP package and shortening the name to what Verbos Electronics has always called it. The module is a Sallen-Key lowpass filter followed by a VCA.
+
+  The signal path is still all discrete, and in this version the filter is also made from transistors. The sound shaping possibilities remain, including a balance of distortion from the input stage or the filter as well as simultaneous linear and exponential control of the VCA.
+specs: |-
+  - Sallen-Key lowpass filter followed by a VCA
+  - All-discrete signal path, with the filter built from transistors
+  - Balance of distortion from the input stage or the filter
+  - Simultaneous linear and exponential control of the VCA
+  - Width: 10HP
+  - Current draw: +12V 85mA, -12V 83mA
+  - Weight: 128g
+io:
+  - key: 086fLIDx
+    name: Signal Input
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: pZSRPShF
+    name: Filter Cutoff CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: AFpUziYN
+    name: Exponential Amplitude CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: tplJXLXx
+    name: Linear Amplitude CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: UW3XnUeK
+    name: Signal Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: S2KpP885
+    name: Eurorack Power
+    signalFlow: input
+    category: power
+    type: power
+    connection: idc
+    maxConnections: 1
+    position: Bottom
+links:
+  - url: https://verboselectronics.com/tech-cards/AMP+&+TONE+Tech+Card.pdf
+    type: resource
+    title: Tech Card (PDF)
+  - url: https://youtube.com/playlist?list=PLmKE41CVixdzNoUm-xVLQraccJwChQxv9
+    type: resource
+    title: Demo Videos
+videos:
+  - provider: youtube
+    videoId: 64EGFrEeALw
+    title: Simple Saw Processing
+  - provider: youtube
+    videoId: 1hW6SAgKTGo
+    title: Harmonic Mix Processing

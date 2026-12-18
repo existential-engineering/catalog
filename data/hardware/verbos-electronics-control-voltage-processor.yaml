@@ -1,0 +1,222 @@
+id: jQ6zk3fezes_bMykkfj0W
+name: Control Voltage Processor
+manufacturer: verbos-electronics
+primaryCategory: modular
+categories:
+  - utility
+  - analog
+  - electronic
+hp: 18
+url: https://verboselectronics.com/control-voltage-processor/
+description: Mix, invert, scale and slew control voltages with the Verbos
+  Electronics Control Voltage Processor, an 18HP Eurorack CV processor with
+  voltage-controlled rise and fall.
+details: |-
+  The Control Voltage Processor from Verbos Electronics GmbH is a suite of control voltage processing possibilities divided into 3 sections in a slim 18HP package. The lower 2 sections are DC coupled mixers that allow mixing, inverting, offsetting, scaling, multiplying, dividing, crossfading or a combination of these functions.
+
+  The top section is a voltage controlled slewing processor with independent control of Positive and Negative slew rate, with some unique tricks. The Positive and Negative slew, or Rise and Fall rates if you like, have reversing attenuators. The slopes can be blended from linear to RC curves (starting all slides fast and ending slow, like a proper "East Coast" Portamento) without a change in speed.
+
+  It can be triggered like a AD envelope and has a Gate out that goes high when the CV out is below 100mV. Of course it can loop by patching the Gate out to the Trigger in. The Bounce control adds a unique flare of overshoot to CV changes, a bit like the effect of stopping a tape reel from turning and then letting it go.
+
+  The combination of multiple voltage processors offers the user the functions of analog computer.
+specs: |-
+  - 18HP Eurorack panel width
+  - Three control voltage processing sections
+  - Lower two sections are DC coupled mixers for mixing, inverting, offsetting, scaling, multiplying, dividing and crossfading
+  - Top section is a voltage controlled slewing processor with independent Positive and Negative slew rate control
+  - Reversing attenuators on Positive and Negative slew (Rise and Fall) rates
+  - Slopes blend from linear to RC curves without a change in speed
+  - Can be triggered like an AD envelope
+  - Gate output goes high when the CV output is below 100mV
+  - Loopable by patching the Gate out to the Trigger in
+  - Bounce control adds overshoot to CV changes
+  - Power: +12V 85mA, -12V 83mA
+  - Weight: 249g
+io:
+  - key: UOCSs9dT
+    name: Slew CV Output
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: r2M3RpvU
+    name: Slew Gate Output
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: HIOMRdVJ
+    name: Slew Trigger Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: ZasaYXtU
+    name: Slew CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: ZzTOjYtD
+    name: Slew Positive CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: CrgScZVJ
+    name: Slew Negative CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: S1xcCQvF
+    name: Middle Processor Input 1
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: zcVN7GkN
+    name: Middle Processor Input 2
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: Zg48ojwD
+    name: Middle Processor Input 3
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: HNZuG4Mq
+    name: Middle Processor Input 4
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: Zc5xIbdN
+    name: Middle Processor Select CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: lSKjMYEV
+    name: Middle Processor CV Output
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Top
+  - key: rB3wM58S
+    name: Bottom Processor Input 1
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: BneCthLl
+    name: Bottom Processor Input 2
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: ptICfbDz
+    name: Bottom Processor Input 3
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: lS5MvBQR
+    name: Bottom Processor Input 4
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: 0heEE5e1
+    name: Bottom Processor Select CV Input
+    signalFlow: input
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: 9Njyte2n
+    name: Bottom Processor CV Output
+    signalFlow: output
+    category: audio
+    type: cv/gate
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Bottom
+  - key: aAzjjQlf
+    name: Eurorack Power
+    signalFlow: input
+    category: power
+    type: power
+    connection: idc
+    maxConnections: 1
+    position: Bottom
+links:
+  - url: https://verboselectronics.com/tech-cards/Control+Voltage+Processor+Manual.pdf
+    type: resource
+    title: Download Tech Card
+videos:
+  - provider: youtube
+    videoId: eqdekkG2_5I
+    title: Control Voltage Processor | Atmospheric Bounce Patch
+  - provider: youtube
+    videoId: am7MWcFXsCU
+    title: Control Voltage Processor | Complex Envelope Generation
+  - provider: youtube
+    videoId: ceTG_D42sBM
+    title: Control Voltage Processor | Harmonic Oscillator Control
+  - provider: youtube
+    videoId: 4p4WAaz78Vk
+    title: Control Voltage Processor | Multi-Envelope Control
+  - provider: youtube
+    videoId: 1Zd41wnQeLc
+    title: Control Voltage Processor | Shape Crossfade
+  - provider: youtube
+    videoId: nekiQsDDo4o
+    title: Control Voltage Processor | Bounced ATC Patch
+  - provider: youtube
+    videoId: 3E2hhyQ28GE
+    title: Verbos Electronics | Performer Configuration
+  - provider: youtube
+    videoId: SJjp6iBC0NM
+    title: Control Voltage Processor | Complex Envelope Generation
+  - provider: youtube
+    videoId: I_1eARQeHmg
+    title: Control Voltage Processor | Complex CV bus
+  - provider: youtube
+    videoId: OQ0RMeQk2_A
+    title: Control Voltage Processor | Full Multi-Envelope Control
