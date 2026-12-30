@@ -108,7 +108,15 @@ io:
     maxConnections: 1
     position: Right
   - key: Wba6xWSp
-    name: Amp Output 3 (Dual)
+    name: Amp Output 3A
+    signalFlow: output
+    category: audio
+    type: instrument
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: 6WUa27ab
+    name: Amp Output 3B
     signalFlow: output
     category: audio
     type: instrument
@@ -116,7 +124,15 @@ io:
     maxConnections: 1
     position: Right
   - key: YJwmn8Xb
-    name: Amp Output 4 (Dual)
+    name: Amp Output 4A
+    signalFlow: output
+    category: audio
+    type: instrument
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: JGQhKZOl
+    name: Amp Output 4B
     signalFlow: output
     category: audio
     type: instrument
@@ -128,6 +144,14 @@ io:
     signalFlow: output
     category: audio
     type: instrument
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: 7bNMTlRp
+    name: Mute Footswitch Input
+    signalFlow: input
+    category: audio
+    type: expression
     connection: 1/4-inch
     maxConnections: 1
     position: Right
@@ -155,32 +179,32 @@ io:
     connection: xlr
     maxConnections: 1
     position: Right
-  - key: oxCSQ8ZK
-    name: X-Amp Reamp Output
-    signalFlow: output
-    category: audio
-    type: instrument
-    connection: 1/4-inch
-    maxConnections: 1
-    position: Right
   - key: 9WoRxmIQ
-    name: SGI Loop Send
+    name: SGI Loop Send (TX)
     signalFlow: output
     category: audio
     type: line
-    connection: 1/4-inch
+    connection: xlr
     maxConnections: 1
     position: Right
   - key: 5DdDsfHr
-    name: SGI Loop Return
+    name: SGI Loop Return (RX) / X-Amp Input
     signalFlow: input
     category: audio
     type: line
-    connection: 1/4-inch
+    connection: xlr
     maxConnections: 1
     position: Right
   - key: JRmwIe4M
-    name: JR-5 Remote Control
+    name: JR-5 Remote Control (Guitars)
+    signalFlow: input
+    category: audio
+    type: expression
+    connection: xlr
+    maxConnections: 1
+    position: Right
+  - key: AH0oDEfr
+    name: JR-5 Remote Control (Amps)
     signalFlow: input
     category: audio
     type: expression

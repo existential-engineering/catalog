@@ -238,7 +238,15 @@ io:
     maxConnections: 1
     position: Right
   - key: Lqx26pGO
-    name: D-Sub Input
+    name: D-Sub Input A
+    signalFlow: input
+    category: audio
+    type: line
+    connection: db25
+    maxConnections: 8
+    position: Right
+  - key: O11mTQQe
+    name: D-Sub Input B
     signalFlow: input
     category: audio
     type: line
@@ -261,20 +269,36 @@ io:
     connection: 1/4-inch
     maxConnections: 1
     position: Right
+  - key: WYOyfhH1
+    name: Gate Monitor Output
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
   - key: UD4gQyT2
-    name: JR-2 Link In
+    name: JR2 Footswitch (XLR)
     signalFlow: input
     category: audio
     type: expression
     connection: xlr
     maxConnections: 1
     position: Right
+  - key: 0JvdcXGn
+    name: JR2-IN
+    signalFlow: input
+    category: audio
+    type: expression
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
   - key: 20Fh5GW9
-    name: JR-2 Link Out
+    name: LINK-OUT
     signalFlow: output
     category: audio
     type: expression
-    connection: xlr
+    connection: 1/4-inch
     maxConnections: 1
     position: Right
   - key: 7WNIMzyS
@@ -282,6 +306,14 @@ io:
     signalFlow: output
     category: digital
     type: gpio
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: ameLysWo
+    name: Contact Input
+    signalFlow: input
+    category: audio
+    type: expression
     connection: 1/4-inch
     maxConnections: 1
     position: Right

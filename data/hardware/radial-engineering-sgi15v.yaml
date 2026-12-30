@@ -21,6 +21,40 @@ specs: |-
   - Send signal up to 100 meters (300ft) without loss
   - 100% discrete class-A circuit with Drag control
   - Delivers natural tone to off-stage amplifiers
+  - Comes with 15VDC power supply for the SGI-TX module; the SGI-RX is passive and does not require power
+io:
+  - key: b7vWchD0
+    name: TX Input
+    signalFlow: input
+    category: audio
+    type: instrument
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: tEPUJvUx
+    name: TX XLR Out
+    signalFlow: output
+    category: audio
+    type: mic
+    connection: xlr
+    maxConnections: 1
+    position: Right
+  - key: YpTBilLI
+    name: RX XLR Input
+    signalFlow: input
+    category: audio
+    type: mic
+    connection: xlr
+    maxConnections: 1
+    position: Right
+  - key: pQ9IMZWW
+    name: RX Output
+    signalFlow: output
+    category: audio
+    type: instrument
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
 links:
   - url: https://www.radialeng.com/product-downloads#sgi-15v
     type: resource

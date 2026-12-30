@@ -295,6 +295,70 @@ io:
     connection: 1/4-inch
     maxConnections: 1
     position: Right
+  - key: 8jHFNQ9d
+    name: Channel 1 Omniport
+    signalFlow: bidirectional
+    category: audio
+    type: proprietary
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: MBmGcv24
+    name: Channel 2 Omniport
+    signalFlow: bidirectional
+    category: audio
+    type: proprietary
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: RaFN1NwF
+    name: Channel 3 Omniport
+    signalFlow: bidirectional
+    category: audio
+    type: proprietary
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: Vbv7UPiy
+    name: Channel 4 Omniport
+    signalFlow: bidirectional
+    category: audio
+    type: proprietary
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: 6jMQMAnS
+    name: Channel 5 Omniport
+    signalFlow: bidirectional
+    category: audio
+    type: proprietary
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: BP94nHcC
+    name: Channel 6 Omniport
+    signalFlow: bidirectional
+    category: audio
+    type: proprietary
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: QUSNevYX
+    name: Channel 7 Omniport
+    signalFlow: bidirectional
+    category: audio
+    type: proprietary
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: GUl89oP6
+    name: Channel 8 Omniport
+    signalFlow: bidirectional
+    category: audio
+    type: proprietary
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
   - key: YMGpOar0
     name: Channel Inputs (D-Sub)
     signalFlow: input
@@ -306,6 +370,14 @@ io:
   - key: L1DMj4HP
     name: Channel Outputs (D-Sub)
     signalFlow: output
+    category: audio
+    type: line
+    connection: db25
+    maxConnections: 8
+    position: Right
+  - key: awQH5G2C
+    name: Summing Mixer Input (D-Sub)
+    signalFlow: input
     category: audio
     type: line
     connection: db25
@@ -408,16 +480,32 @@ io:
     maxConnections: 1
     position: Left
   - key: EfDrWBfj
-    name: Expansion Bus Left
-    signalFlow: bidirectional
+    name: Expansion Bus Input Left
+    signalFlow: input
     category: audio
     type: line
     connection: 1/4-inch
     maxConnections: 1
     position: Right
   - key: FjfBIrhc
-    name: Expansion Bus Right
-    signalFlow: bidirectional
+    name: Expansion Bus Input Right
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: n6wWx4yz
+    name: Expansion Bus Output Left
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: IIzWfPJp
+    name: Expansion Bus Output Right
+    signalFlow: output
     category: audio
     type: line
     connection: 1/4-inch
@@ -428,7 +516,7 @@ io:
     signalFlow: input
     category: power
     type: power
-    connection: barrel
+    connection: 5-pin xlr
     maxConnections: 1
     position: Right
 links:

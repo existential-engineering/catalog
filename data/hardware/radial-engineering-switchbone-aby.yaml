@@ -24,6 +24,7 @@ specs: |-
   - Exclusive Drag control pickup load correction
   - Variable power booster with mid control for added cut
   - Transformer isolated output to eliminate ground loops
+  - Power: 15VDC supply, center positive
 io:
   - key: 55p7uA8N
     name: Instrument Input
@@ -55,6 +56,14 @@ io:
     category: audio
     type: instrument
     connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: y5Cxobqg
+    name: DC Power Input
+    signalFlow: input
+    category: power
+    type: power
+    connection: barrel
     maxConnections: 1
     position: Right
 links:

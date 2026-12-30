@@ -25,9 +25,18 @@ specs: |-
   - Separate outputs for stage amps and PA system
   - Drag control load correction for natural electric tone
   - Perfect switcher for those that use electric and acoustic on stage
+  - Includes 15VDC power supply
 io:
   - key: XzA9aNEw
-    name: Instrument Input (TRS)
+    name: Electric Input
+    signalFlow: input
+    category: audio
+    type: instrument
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: B2oYMznG
+    name: Acoustic Input
     signalFlow: input
     category: audio
     type: instrument
@@ -35,7 +44,15 @@ io:
     maxConnections: 1
     position: Right
   - key: Kza35n0P
-    name: Amp Output
+    name: Electric Output
+    signalFlow: output
+    category: audio
+    type: instrument
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: qllZZRL3
+    name: Acoustic Output
     signalFlow: output
     category: audio
     type: instrument

@@ -35,7 +35,7 @@ specs: |-
   - Output impedance: 110 Ohms
   - Noise: Dry: -90dB below 0dBu | Wet: -80dB below 0dBu
   - Maximum output: +17dBu
-  - Current draw: 50mA
+  - Current draw: 50mA, powered by the 500 series rack
   - Features: 180 degree polarity reverse, LPF, OmniPort
   - Input connectors: XLR
   - Output connectors: XLR
@@ -49,7 +49,7 @@ io:
     signalFlow: input
     category: audio
     type: line
-    connection: xlr
+    connection: pin
     maxConnections: 1
     position: Bottom
   - key: rCt1S4Xp
@@ -57,7 +57,7 @@ io:
     signalFlow: output
     category: audio
     type: line
-    connection: xlr
+    connection: pin
     maxConnections: 1
     position: Bottom
   - key: TVN2MsPc
@@ -65,7 +65,7 @@ io:
     signalFlow: output
     category: audio
     type: line
-    connection: proprietary
+    connection: pin
     maxConnections: 1
     position: Bottom
 links:

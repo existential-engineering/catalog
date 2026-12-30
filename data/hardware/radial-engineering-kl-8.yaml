@@ -149,7 +149,15 @@ io:
     maxConnections: 1
     position: Right
   - key: pL9IJukf
-    name: Remote Footswitch Input
+    name: Remote Footswitch Input (USB Select)
+    signalFlow: input
+    category: audio
+    type: expression
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: 49oEF4Oj
+    name: Remote Footswitch Input (Aux)
     signalFlow: input
     category: audio
     type: expression
@@ -205,7 +213,15 @@ io:
     maxConnections: 1
     position: Right
   - key: RIMuC3s9
-    name: Aux Send
+    name: Aux Send Left
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: GmwFG4iQ
+    name: Aux Send Right
     signalFlow: output
     category: audio
     type: line
@@ -213,10 +229,34 @@ io:
     maxConnections: 1
     position: Right
   - key: UY6Pvuq1
-    name: Aux Receive
+    name: Aux Receive Left
     signalFlow: input
     category: audio
     type: line
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: YpcL2nan
+    name: Aux Receive Right
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: gNfZ0BRN
+    name: Insert Send
+    signalFlow: output
+    category: audio
+    type: insert
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: OTKZt2bN
+    name: Insert Receive
+    signalFlow: input
+    category: audio
+    type: insert
     connection: 1/4-inch
     maxConnections: 1
     position: Right
@@ -225,7 +265,7 @@ io:
     signalFlow: input
     category: power
     type: power
-    connection: xlr
+    connection: 4-pin xlr
     maxConnections: 1
     position: Right
 links:

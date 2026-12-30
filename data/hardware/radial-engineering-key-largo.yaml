@@ -133,10 +133,18 @@ io:
     maxConnections: 1
     position: Right
   - key: PjRmZMJ0
-    name: Volume Pedal Jack
-    signalFlow: bidirectional
+    name: Volume Pedal Send
+    signalFlow: output
     category: audio
-    type: expression
+    type: insert
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: Kt5AR8DE
+    name: Volume Pedal Receive
+    signalFlow: input
+    category: audio
+    type: insert
     connection: 1/4-inch
     maxConnections: 1
     position: Right

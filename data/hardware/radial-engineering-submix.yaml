@@ -39,24 +39,24 @@ specs: |-
   - Omniport function: Expansion input for buss
   - Weight: 1.5 lbs. (0.7 kg)
   - Shipping size (L x W x D): 9 x 6.5 x 2 (inches)
-  - Power: +/- 16V @ 31 mA
+  - Power: +/- 16V @ 31 mA, supplied by the 500 series rack
   - Conditions: For use in dry locations only between 5°C and 40°C
   - Warranty: Radial 3-year, transferable
 io:
   - key: CaIC3ZpO
-    name: XLR Input (Channel 1)
+    name: Line Input (Channel 1)
     signalFlow: input
     category: audio
     type: line
-    connection: xlr
+    connection: pin
     maxConnections: 1
     position: Bottom
   - key: VLhFhASU
-    name: XLR Output
+    name: Line Output
     signalFlow: output
     category: audio
     type: line
-    connection: xlr
+    connection: pin
     maxConnections: 1
     position: Bottom
   - key: vuglhvRp
@@ -64,7 +64,7 @@ io:
     signalFlow: input
     category: audio
     type: line
-    connection: 1/4-inch
+    connection: pin
     maxConnections: 1
     position: Bottom
   - key: ocebgR9x

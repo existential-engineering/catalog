@@ -844,6 +844,7 @@ rear-panel diagram — assign them with `pnpm enrich-io <slug>`, not during bulk
 - `2.5mm`
 - `xlr`
 - `mini-xlr`
+- `4-pin xlr`
 - `5-pin xlr`
 - `combo jack`
 - `4-pin din`
