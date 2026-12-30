@@ -4,6 +4,7 @@ manufacturer: klark-teknik
 primaryCategory: routing
 categories:
   - audio-interface
+  - discontinued
 url: https://www.klarkteknik.com/en/products/0810-AAA
 description: The DN 30T is a compact Dante audio transmitter that takes an
   analogue source and puts it on a Dante network, connecting to any Dante
@@ -24,7 +25,15 @@ specs: |-
   - Front-panel input level knob
 io:
   - key: Mq43cRNL
-    name: Analogue Input (1/4")
+    name: Analogue Input L (1/4")
+    signalFlow: input
+    category: audio
+    type: line
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Left
+  - key: OPYDzA2Z
+    name: Analogue Input R (1/4")
     signalFlow: input
     category: audio
     type: line
@@ -32,7 +41,15 @@ io:
     maxConnections: 1
     position: Left
   - key: kCfeNwAi
-    name: Analogue Input (RCA)
+    name: Analogue Input L (RCA)
+    signalFlow: input
+    category: audio
+    type: line
+    connection: rca
+    maxConnections: 1
+    position: Left
+  - key: Rtxz3Pqv
+    name: Analogue Input R (RCA)
     signalFlow: input
     category: audio
     type: line
@@ -49,7 +66,7 @@ io:
     position: Left
   - key: UbKAvrKc
     name: Dante Network
-    signalFlow: output
+    signalFlow: bidirectional
     category: digital
     type: dante
     connection: ethernet

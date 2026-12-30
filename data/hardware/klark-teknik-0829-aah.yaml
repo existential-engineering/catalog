@@ -4,6 +4,7 @@ manufacturer: klark-teknik
 primaryCategory: routing
 categories:
   - digital
+  - discontinued
 url: https://www.klarkteknik.com/en/products/0829-AAH
 description: The DM80-DANTE is a Dante digital audio networking option for the
   DM8000 Digital Audio Processor.
@@ -13,3 +14,36 @@ details: |-
   DM8000 processing modules include: Input; Output; ULTRANET I/O digital audio transport output for use with compatible devices; AEC (Automatic Echo Cancellation) for up to 8 channels; USB In and Out; Mixers; Auto Mixer; Equalisers; Feedback Suppression; and a variety of audio filters. The processor provides a large audio toolkit for building a custom configuration per application.
 specs: |-
   - Dante digital audio networking option for the DM8000 Digital Audio Processor
+io:
+  - key: PImx5Jij
+    name: Dante Primary
+    signalFlow: bidirectional
+    category: digital
+    type: dante
+    connection: ethernet
+    maxConnections: 1
+    position: Right
+  - key: RfXLETq0
+    name: Dante Secondary
+    signalFlow: bidirectional
+    category: digital
+    type: dante
+    connection: ethernet
+    maxConnections: 1
+    position: Right
+  - key: 3XZUpH2a
+    name: Ethernet
+    signalFlow: bidirectional
+    category: digital
+    type: ethernet
+    connection: ethernet
+    maxConnections: 1
+    position: Right
+  - key: h4IyV7Zr
+    name: Ultranet Out
+    signalFlow: output
+    category: digital
+    type: proprietary
+    connection: ethernet
+    maxConnections: 1
+    position: Right

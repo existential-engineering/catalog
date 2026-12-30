@@ -9,6 +9,7 @@ categories:
   - routing
   - rack-mount
   - outboard
+  - discontinued
 capabilities:
   - equalization
   - filter
@@ -44,7 +45,7 @@ specs: |-
   - Auto-ranging universal switch-mode power supply
 io:
   - key: 67ndF0mm
-    name: Analogue Input A
+    name: Input A (Analogue / AES In A/B)
     signalFlow: input
     category: audio
     type: line
@@ -52,7 +53,7 @@ io:
     maxConnections: 1
     position: Right
   - key: ek2ZmBZv
-    name: Analogue Input B
+    name: Input B
     signalFlow: input
     category: audio
     type: line
@@ -60,7 +61,7 @@ io:
     maxConnections: 1
     position: Right
   - key: vzXLsMDA
-    name: Analogue Input C
+    name: Input C (Analogue / AES In C/D)
     signalFlow: input
     category: audio
     type: line
@@ -68,18 +69,10 @@ io:
     maxConnections: 1
     position: Right
   - key: bRrlnz2F
-    name: Analogue Input D
+    name: Input D
     signalFlow: input
     category: audio
     type: line
-    connection: xlr
-    maxConnections: 1
-    position: Right
-  - key: ThFw7QP7
-    name: AES3 Digital Input
-    signalFlow: input
-    category: digital
-    type: aes/ebu
     connection: xlr
     maxConnections: 1
     position: Right
@@ -147,6 +140,30 @@ io:
     connection: xlr
     maxConnections: 1
     position: Right
+  - key: rHoLzAzo
+    name: Ethernet 1
+    signalFlow: bidirectional
+    category: digital
+    type: ethernet
+    connection: ethercon
+    maxConnections: 1
+    position: Right
+  - key: haOFJTm7
+    name: Ethernet 2
+    signalFlow: bidirectional
+    category: digital
+    type: ethernet
+    connection: ethercon
+    maxConnections: 1
+    position: Right
+  - key: APaQgAei
+    name: PC Port (RS-232)
+    signalFlow: bidirectional
+    category: digital
+    type: proprietary
+    connection: mini-din
+    maxConnections: 1
+    position: Left
   - key: RRHQxtxW
     name: Mains Input
     signalFlow: input

@@ -27,12 +27,13 @@ details: |-
   The DN7204 is now obsolete, but it remains a reference for engineers who learned system tuning before software took over the discipline. Service documentation and legacy support remain available through Music Tribe Care.
 specs: |-
   - Two channels of digital delay with independent delay setting per channel
-  - Parametric equalisation per channel
+  - 2 inputs and 4 outputs, each output fed from either input
+  - Two bands of parametric equalisation and a variable high frequency shelf on each output
   - 1U rackmount
   - Intended for distributed loudspeaker time alignment in touring and installed systems
 io:
   - key: Yz1igm8o
-    name: Channel 1 Input
+    name: Input 1
     signalFlow: input
     category: audio
     type: line
@@ -40,7 +41,7 @@ io:
     maxConnections: 1
     position: Right
   - key: MARVD3zQ
-    name: Channel 2 Input
+    name: Input 2
     signalFlow: input
     category: audio
     type: line
@@ -48,7 +49,7 @@ io:
     maxConnections: 1
     position: Right
   - key: 1Uoshge9
-    name: Channel 1 Output
+    name: Output 1
     signalFlow: output
     category: audio
     type: line
@@ -56,7 +57,23 @@ io:
     maxConnections: 1
     position: Right
   - key: DOexnmwU
-    name: Channel 2 Output
+    name: Output 2
+    signalFlow: output
+    category: audio
+    type: line
+    connection: xlr
+    maxConnections: 1
+    position: Right
+  - key: KAHpxXG6
+    name: Output 3
+    signalFlow: output
+    category: audio
+    type: line
+    connection: xlr
+    maxConnections: 1
+    position: Right
+  - key: ZvcNI60q
+    name: Output 4
     signalFlow: output
     category: audio
     type: line

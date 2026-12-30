@@ -15,10 +15,27 @@ details: |-
 specs: |-
   - Ultranet digital audio transport output for the DM8000
   - For use with Ultranet-compatible devices
+  - Card plate carries Ultranet In and Out sockets and an Ethernet socket
 io:
+  - key: yv6Hbynb
+    name: Ultranet In
+    signalFlow: input
+    category: digital
+    type: proprietary
+    connection: ethernet
+    maxConnections: 1
+    position: Right
   - key: 6PKSsdSM
     name: Ultranet Out
     signalFlow: output
+    category: digital
+    type: proprietary
+    connection: ethernet
+    maxConnections: 1
+    position: Right
+  - key: 33rD2w6x
+    name: Ethernet
+    signalFlow: bidirectional
     category: digital
     type: ethernet
     connection: ethernet

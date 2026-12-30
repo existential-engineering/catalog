@@ -7,6 +7,7 @@ categories:
   - routing
   - rack-mount
   - outboard
+  - discontinued
 capabilities:
   - crossover
   - equalization
@@ -51,6 +52,22 @@ io:
     connection: xlr
     maxConnections: 1
     position: Right
+  - key: Z3gX8Z6q
+    name: Input A Direct Out
+    signalFlow: output
+    category: audio
+    type: line
+    connection: xlr
+    maxConnections: 1
+    position: Right
+  - key: c5fEDSAY
+    name: Input B Direct Out
+    signalFlow: output
+    category: audio
+    type: line
+    connection: xlr
+    maxConnections: 1
+    position: Right
   - key: VskcEba0
     name: Output 1
     signalFlow: output
@@ -81,6 +98,38 @@ io:
     category: audio
     type: line
     connection: xlr
+    maxConnections: 1
+    position: Right
+  - key: LKcW4iiy
+    name: MIDI In
+    signalFlow: input
+    category: midi
+    type: midi
+    connection: 5-pin din
+    maxConnections: 1
+    position: Right
+  - key: Cgzigl6T
+    name: MIDI Thru
+    signalFlow: output
+    category: midi
+    type: midi
+    connection: 5-pin din
+    maxConnections: 1
+    position: Right
+  - key: QOJY3mQ4
+    name: MIDI Out
+    signalFlow: output
+    category: midi
+    type: midi
+    connection: 5-pin din
+    maxConnections: 1
+    position: Right
+  - key: W21eDNL7
+    name: RS-232 PC Interface
+    signalFlow: bidirectional
+    category: digital
+    type: proprietary
+    connection: db9
     maxConnections: 1
     position: Right
   - key: SFsvmASb
