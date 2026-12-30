@@ -5,8 +5,6 @@ primaryCategory: preamp
 categories:
   - microphone
   - outboard
-capabilities:
-  - filter
 url: https://schoeps.de/produkte/colette/mikrofonverstaerker/cmc-1-kv.html
 description: The CMC 1 KV is a version of the CMC 1 Colette-series microphone
   amplifier with a permanently attached cable that exits sideways instead of the
@@ -33,6 +31,7 @@ specs: |-
   - Maximum cable length: over 400 m / 1300 ft
   - SCHOEPS RFI Shield: yes
   - Power supply and permissible range: P48 / 30 to 52 V, P12 / 11 to 13 V
+  - Phantom powered through the output connector, with no separate power input
   - Current consumption: 2 mA (P48), 3 mA (P12)
   - Output: XLR-3M, analogue, 1 channel, on a permanently attached side-exit cable
   - Length: 29 mm (approximately 1.1 inches)
@@ -55,14 +54,6 @@ io:
     signalFlow: output
     category: audio
     type: mic
-    connection: xlr
-    maxConnections: 1
-    position: Right
-  - key: V164FJxD
-    name: Phantom Power Input (P48 / P12)
-    signalFlow: input
-    category: power
-    type: power
     connection: xlr
     maxConnections: 1
     position: Right

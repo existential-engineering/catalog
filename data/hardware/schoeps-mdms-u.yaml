@@ -26,22 +26,22 @@ details: |-
 specs: |-
   - Matrix for the Double MS (DMS) technique, deriving the surround channels of a Double MS set
   - Fed from the Double MS set over a 7-pin XLR connector
-  - Four or five outputs, according to the page
+  - Five XLR-3 outputs for the surround signals L, R, C, LS and RS, with a switch selecting a second operating mode with only four output channels, without the centre
   - Phantom power needed on only three of the outputs, and there is no separate power input
   - Coefficients chosen for a forward-facing SCHOEPS cardioid, so substituting a supercardioid or a shotgun microphone does not give satisfactory results
   - AK DMS/3U adapter cable (XLR-7 to three XLR-3) can replace the matrix when the three channels are only recorded for later post-production
   - AK 3U DMS adapter cable (three XLR-3 to XLR-7) available for using the splitter or the matrix at the end of a multicore cable
 io:
   - key: 8QT0G0PV
-    name: Double MS Set Input
+    name: Double MS Set Input (XLR-7)
     signalFlow: input
     category: audio
     type: mic
-    connection: xlr
+    connection: 7-pin xlr
     maxConnections: 1
     position: Left
   - key: HJ8FRwmA
-    name: Matrix Output 1
+    name: Matrix Output L
     signalFlow: output
     category: audio
     type: mic
@@ -49,7 +49,7 @@ io:
     maxConnections: 1
     position: Right
   - key: u2YjnIf7
-    name: Matrix Output 2
+    name: Matrix Output R
     signalFlow: output
     category: audio
     type: mic
@@ -57,7 +57,7 @@ io:
     maxConnections: 1
     position: Right
   - key: LefbNud6
-    name: Matrix Output 3
+    name: Matrix Output C
     signalFlow: output
     category: audio
     type: mic
@@ -65,7 +65,15 @@ io:
     maxConnections: 1
     position: Right
   - key: 7vDyjqZV
-    name: Matrix Output 4
+    name: Matrix Output LS
+    signalFlow: output
+    category: audio
+    type: mic
+    connection: xlr
+    maxConnections: 1
+    position: Right
+  - key: Rs5mDq2K
+    name: Matrix Output RS
     signalFlow: output
     category: audio
     type: mic

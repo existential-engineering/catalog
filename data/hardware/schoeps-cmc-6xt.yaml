@@ -4,8 +4,6 @@ manufacturer: schoeps
 primaryCategory: preamp
 categories:
   - microphone
-capabilities:
-  - filter
 url: https://schoeps.de/produkte/colette/mikrofonverstaerker/cmc-6xt.html
 description: HiRes version of the CMC 6 microphone amplifier for the SCHOEPS
   Colette series, extending the frequency response of all axial MK capsules
@@ -30,6 +28,7 @@ specs: |-
   - Maximum cable length: over 400 m
   - SCHOEPS RFI Shield: yes
   - Power supply and permissible range: P48 above 20 V, P12 above 10 V
+  - Phantom powered through the output connector, with no separate power input
   - Current consumption: 4 mA (P48), 8 mA (P12)
   - Common-mode rejection of the outputs (CMRR) at 1 kHz: over 60 dB
   - Output: XLR-3M, analog, 1 channel
@@ -51,14 +50,6 @@ io:
     signalFlow: output
     category: audio
     type: mic
-    connection: xlr
-    maxConnections: 1
-    position: Bottom
-  - key: EFJeltix
-    name: Phantom Power Input (P48 / P12)
-    signalFlow: input
-    category: power
-    type: power
     connection: xlr
     maxConnections: 1
     position: Bottom

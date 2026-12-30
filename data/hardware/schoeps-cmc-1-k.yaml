@@ -5,8 +5,6 @@ primaryCategory: preamp
 categories:
   - microphone
   - condenser
-capabilities:
-  - filter
 url: https://schoeps.de/produkte/colette/mikrofonverstaerker/cmc-1-k.html
 description: The CMC 1 K is identical to the CMC 1 U, but carries a permanently
   attached cable instead of a built-in XLR connector. It is the shortest version
@@ -30,6 +28,7 @@ specs: |-
   - Maximum cable length: more than 400 m / 1300 ft
   - SCHOEPS RFI shield: yes
   - Power supply and permissible range: P48 / 30 V to 52 V, P12 / 11 V to 13 V
+  - Phantom powered through the output connector, with no separate power input
   - Current consumption: 2 mA with P48, 3 mA with P12
   - Output: XLR-3M, analog, 1 channel
   - Length: 29 mm / approximately 1.1 in
@@ -52,14 +51,6 @@ io:
     signalFlow: output
     category: audio
     type: mic
-    connection: xlr
-    maxConnections: 1
-    position: Bottom
-  - key: Ssgru2Vg
-    name: Phantom Power P48 / P12 (via output)
-    signalFlow: input
-    category: power
-    type: power
     connection: xlr
     maxConnections: 1
     position: Bottom

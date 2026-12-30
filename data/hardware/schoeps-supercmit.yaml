@@ -11,7 +11,6 @@ categories:
 capabilities:
   - noise-reduction
   - equalization
-  - filter
 url: https://schoeps.de/produkte/richtrohre/cmit-serie/supercmit.html
 description: The SuperCMIT defines a new class of shotgun microphone, with a
   directivity that reaches well beyond that of a conventional shotgun, even a
@@ -42,6 +41,7 @@ specs: |-
   - Maximum cable length: more than 200 m
   - SCHOEPS RFI Shield: yes, highest immunity
   - Powering and permissible range: AES42, above 6 V
+  - Digital phantom powered over AES42 through the XLR-3M output, with no separate power input
   - Current consumption: 170 mA
   - Output: XLR-3M, digital, AES42 Mode 1 at 48 kHz, with the SuperCMIT signal on channel 1 and the unprocessed shotgun signal on channel 2
   - Length: 280 mm
@@ -60,14 +60,6 @@ io:
     signalFlow: output
     category: digital
     type: aes/ebu
-    connection: xlr
-    maxConnections: 1
-    position: Bottom
-  - key: 95iCI1Wv
-    name: Digital Phantom Power Input (AES42, 10 V)
-    signalFlow: input
-    category: power
-    type: power
     connection: xlr
     maxConnections: 1
     position: Bottom
