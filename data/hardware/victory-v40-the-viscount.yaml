@@ -10,6 +10,7 @@ categories:
 capabilities:
   - reverb
   - equalization
+  - overdrive
 url: https://www.victoryamps.com/product/v40-the-viscount/
 description: A 40 watt handmade single-channel valve combo, small and light
   enough to carry from rehearsal to gig to studio.
@@ -20,7 +21,7 @@ details: |-
 
   The Viscount is the combo version of the single-channel all-valve 40 watt platform Victory also sold as The Duchess head. Power runs at 42, 7, 1.6 and 0.5 watts RMS, the valve complement is 3 x 12AX7 and 2 x EL34 as standard, and the power valves are switchable to 6L6.
 
-  Features include a two-position Voice switch, a Mid-Kick switch, footswitchable digital reverb with a hard bypass option, a series effects loop with hard bypass and a single-ended mode. A single footswitch for reverb on/off and a padded carry bag were included.
+  Features include a two-position Voice switch, a Mid-Kick switch, footswitchable digital reverb with a hard bypass option, a series effects loop with hard bypass and a single-ended mode. A single footswitch for reverb on/off and a heavy duty dust cover were included.
 specs: |-
   - Format: single-channel all-valve 40 watt combo
   - Power: 42, 7, 1.6 and 0.5 watts RMS
@@ -31,8 +32,6 @@ specs: |-
   - Footswitchable digital reverb with hard bypass option
   - Series effects loop with hard bypass
   - Single-ended mode
-  - Skeletonised metal case with rubber handle
-  - Padded carry bag included
   - Includes single footswitch for reverb on/off
   - Size: 425 (W) x 465 (H) x 255 (D) mm, 18 kg
 io:
@@ -43,7 +42,7 @@ io:
     type: instrument
     connection: 1/4-inch
     maxConnections: 1
-    position: Right
+    position: Top
   - key: 520nVkE1
     name: FX Loop Send
     signalFlow: output
@@ -69,7 +68,23 @@ io:
     maxConnections: 1
     position: Right
   - key: d5Qahj3d
-    name: Speaker Output
+    name: Speaker Output 16 ohm
+    signalFlow: output
+    category: audio
+    type: speaker-level
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: vdPGdcud
+    name: Speaker Output 8 ohm A
+    signalFlow: output
+    category: audio
+    type: speaker-level
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: Gyx2PdI2
+    name: Speaker Output 8 ohm B
     signalFlow: output
     category: audio
     type: speaker-level

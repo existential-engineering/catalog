@@ -54,7 +54,7 @@ io:
     name: FX Send
     signalFlow: output
     category: audio
-    type: line
+    type: instrument
     connection: 1/4-inch
     maxConnections: 1
     position: Right
@@ -62,15 +62,47 @@ io:
     name: FX Return
     signalFlow: input
     category: audio
-    type: line
+    type: instrument
     connection: 1/4-inch
     maxConnections: 1
     position: Right
   - key: yPRowKeY
-    name: Footswitch (Channel/Crunch and Nomod)
+    name: Footswitch (Channel/Crunch)
     signalFlow: input
     category: audio
     type: expression
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: DP3WYYJZ
+    name: Footswitch (Nomod)
+    signalFlow: input
+    category: audio
+    type: expression
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: YPIiQPlx
+    name: Speaker Output 16 ohm
+    signalFlow: output
+    category: audio
+    type: speaker-level
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: hg6K1L6H
+    name: Speaker Output 8 ohm A
+    signalFlow: output
+    category: audio
+    type: speaker-level
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: WNVeBG5o
+    name: Speaker Output 8 ohm B
+    signalFlow: output
+    category: audio
+    type: speaker-level
     connection: 1/4-inch
     maxConnections: 1
     position: Right

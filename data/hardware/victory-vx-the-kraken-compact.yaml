@@ -50,7 +50,7 @@ io:
     type: instrument
     connection: 1/4-inch
     maxConnections: 1
-    position: Right
+    position: Top
   - key: bSOQB2l8
     name: FX Loop Send
     signalFlow: output
@@ -68,7 +68,15 @@ io:
     maxConnections: 1
     position: Right
   - key: ln7JRfMB
-    name: Footswitch
+    name: Footswitch 1
+    signalFlow: input
+    category: audio
+    type: expression
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: qDsbiODh
+    name: Footswitch 2
     signalFlow: input
     category: audio
     type: expression
@@ -76,7 +84,23 @@ io:
     maxConnections: 1
     position: Right
   - key: 7W12Owxg
-    name: Speaker Output
+    name: Speaker Output 16 ohm
+    signalFlow: output
+    category: audio
+    type: speaker-level
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: kfr8eQ5Y
+    name: Speaker Output 8 ohm A
+    signalFlow: output
+    category: audio
+    type: speaker-level
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: 8kAnrDO1
+    name: Speaker Output 8 ohm B
     signalFlow: output
     category: audio
     type: speaker-level

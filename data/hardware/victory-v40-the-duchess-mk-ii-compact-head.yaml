@@ -36,7 +36,6 @@ specs: |-
   - Dual digital reverb (Vintage and Modern) with footswitch and bypass option
   - Series effects loop with hard bypass
   - Single-ended mode
-  - Skeletonised metal case with rubber handle
   - Single-button footswitch for reverb on/off included
   - Size: 222 (H) x 390 (W) x 220 (D) mm including handle, feet and controls
   - Weight: 9.2 kg (20.28 lbs)
@@ -48,7 +47,7 @@ io:
     type: instrument
     connection: 1/4-inch
     maxConnections: 1
-    position: Right
+    position: Top
   - key: V3OxmZiR
     name: FX Loop Send
     signalFlow: output
@@ -74,7 +73,23 @@ io:
     maxConnections: 1
     position: Right
   - key: Iqfro1Gk
-    name: Speaker Output
+    name: Speaker Output 16 ohm
+    signalFlow: output
+    category: audio
+    type: speaker-level
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: UCBGB1eR
+    name: Speaker Output 8 ohm A
+    signalFlow: output
+    category: audio
+    type: speaker-level
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: tyWNaTkQ
+    name: Speaker Output 8 ohm B
     signalFlow: output
     category: audio
     type: speaker-level
