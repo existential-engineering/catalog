@@ -1,0 +1,91 @@
+id: k6P1EKoaOuX5OL_kYCyKs
+name: DAN-RX2
+manufacturer: radial-engineering
+primaryCategory: audio-interface
+url: https://www.radialeng.com/product/dinet-dan-rx2
+description: The DAN-RX2 is a 2-channel 24bit/96kHz digital to analog endpoint
+  that allows you to output audio from a Dante or AES67-compliant network for
+  connection to professional audio systems.
+details: |-
+  The DAN-RX2 is a 2-channel 24bit/96kHz digital to analog endpoint that allows you to output audio from a Dante or AES67-compliant network for connection to professional audio systems.
+
+  The DAN-RX2 is a road-worthy digital receiver capable of delivering two channels of analog audio to any location from a Dante or AES-67 compliant network. Balanced XLR outputs include a ground lift and a separate headphone amp with its own level control is included for local testing or personal monitoring. The RJ45 network connection is compatible with Neutrik etherCON connector carriers to prevent accidental disconnection and protect cable terminations. Redundant powering is available for critical applications by using the included external power supply and Power over Ethernet (PoE) simultaneously, and the DAN-RX2 can be mounted in 19" equipment racks with the optional SA series rackmount adaptor kit.
+specs: |-
+  - Stereo analog output device for Dante networks
+  - Balanced XLR outputs for connection at mic or line level
+  - Built-in headphone amplifier for personal monitoring
+  - 24bit/96kHz digital to analog conversion
+  - Compliant to AES67 specifications
+  - Audio circuit type: High current balanced active output device
+  - Number of channels: 2
+  - Frequency response: 20Hz-20kHz
+  - Dynamic range: >100dB
+  - Gain: +18dBu max @ 0dBFS
+  - Total harmonic distortion: 0.007% @ -6dBFS
+  - Output Impedance: 150Ω
+  - Sample Rate: 44.1kHz, 48kHz, 88.2kHz, and 96kHz
+  - Input Connectors: 2x XLR male, 1x 3.5mm & 2x 1/4" headphone out
+  - Output Connectors: 2x XLR male, 1x 3.5mm & 2x 1/4" headphone out
+  - Extras: Bit Depth: 24 bit; Idle Channel Noise: -108dB; Channel Separation: >75dB; Power Consumption: 1.25W; Power over Ethernet (PoE): Class 1 IEEE 802.3af
+  - Construction: 14-gauge steel
+  - Finish: Durable powder coat
+  - Size (L x W x D): 4.5" x 2" x 6" (121 x 6 x 147mm)
+  - Power: 15VDC 400mA (included) or PoE
+  - Conditions: For use in dry locations only between 5°C and 40°C
+  - Warranty: Radial 3-year, transferable
+io:
+  - key: nZ17aRg4
+    name: 3.5mm Headphone Output
+    signalFlow: output
+    category: audio
+    type: headphone
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Left
+  - key: gHEcKkjT
+    name: 1/4-inch Headphone Output
+    signalFlow: output
+    category: audio
+    type: headphone
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Left
+  - key: 5eTUISgb
+    name: Ethernet (Dante Network)
+    signalFlow: bidirectional
+    category: digital
+    type: dante
+    connection: ethercon
+    maxConnections: 1
+    position: Right
+  - key: rc2Q3CVt
+    name: XLR Output Left
+    signalFlow: output
+    category: audio
+    type: line
+    connection: xlr
+    maxConnections: 1
+    position: Right
+  - key: Kxn8wydc
+    name: XLR Output Right
+    signalFlow: output
+    category: audio
+    type: line
+    connection: xlr
+    maxConnections: 1
+    position: Right
+  - key: tvNDG4Zs
+    name: DC Power Input
+    signalFlow: input
+    category: power
+    type: power
+    connection: barrel
+    maxConnections: 1
+    position: Right
+links:
+  - url: https://www.radialeng.com/product-downloads#dinet-dan-rx2
+    type: resource
+    title: User Guide
+  - url: https://www.radialeng.com/wp-content/uploads/2018/10/DAN-RX2-Smartsheet.pdf
+    type: resource
+    title: Smart Sheet

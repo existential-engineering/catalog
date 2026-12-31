@@ -1,0 +1,81 @@
+id: hbDaG30wW6YEqJe6Rhlsf
+name: Cab-Link
+manufacturer: radial-engineering
+primaryCategory: routing
+categories:
+  - utility
+url: https://www.radialeng.com/product/cab-link
+description: The Cab-Link provides a simple and compact solution for players who
+  have a single speaker output on their amplifier but want to connect two
+  cabinets simultaneously.
+details: |-
+  The Cab-Link is a completely passive audio merger that allows you to connect a single amp head with two speaker cabinets. It has a maximum power rating of 400 Watts, and can be operated in series or parallel configuration depending on the impedance ratings of the amplifier and cabinets. 14 gauge steel construction and high quality components ensure the Cab-Link will last for years, and a 1/4" line output with variable level control provides additional flexibility for signal routing.
+
+  Whether you want to wire up your cabinets in series or in a parallel configuration, the Cab-Link makes things easy. Simply connect two speaker cables from the Cab-Link outputs to each of your cabinets, and a third speaker cable from the output of the amp head to either the series or the parallel input. The Cab-Link reconfigures automatically depending on which input is used, and a handy guide on the top of the unit lets you know which input should be used to best match the impedance between your amp and the cabinets. A line output with a level control provides additional functionality and can be used to feed the input of another amplifier or an effects unit.
+
+  Connect two 8 Ohm speaker cabinets in series to use with a 16 Ohm amplifier output, or connect two 8 Ohm speaker cabinets in parallel and run both from a single 4 Ohm output on your amplifier.
+
+  Run a second amplifier from the line out for a wet/dry setup, and fine tune the output with the level control.
+specs: |-
+  - Connect one amplifier output to two speaker cabinets
+  - Can use in series or parallel configuration
+  - Compact and completely passive, no need for power
+  - Additional line output with level control
+  - Audio circuit type: 100% passive
+  - Maximum Power Rating: 400W
+  - Input Connectors: 1/4" Series or Parallel
+  - Output Connectors: 1/4" Speaker A, Speaker B, Line Out
+  - Extras: Trim Control for Line Out
+  - Construction: 14-gauge steel chassis & outer shell
+  - Size (L x W x D): 4.63" x 3.25" x 1.38" (11.8cm x 8.3cm x 3.5cm)
+  - Weight: 1.16lb (0.52kg)
+  - Power: Passive, no power required
+  - Warranty: Radial 3-year, transferable
+io:
+  - key: OA2X0KLU
+    name: From Amp (Series)
+    signalFlow: input
+    category: audio
+    type: speaker-level
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: TTIyB0zg
+    name: From Amp (Parallel)
+    signalFlow: input
+    category: audio
+    type: speaker-level
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: PBx9agcf
+    name: Speaker Output A
+    signalFlow: output
+    category: audio
+    type: speaker-level
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: xJSrNZFG
+    name: Speaker Output B
+    signalFlow: output
+    category: audio
+    type: speaker-level
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: cIOlKtT8
+    name: Line Out
+    signalFlow: output
+    category: audio
+    type: line
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+links:
+  - url: https://www.radialeng.com/product-downloads#cab-link
+    type: resource
+    title: User Guide
+  - url: https://www.radialeng.com/wp-content/uploads/2018/03/Radial-SmartSheet-CabLink.pdf
+    type: resource
+    title: Smart Sheet
