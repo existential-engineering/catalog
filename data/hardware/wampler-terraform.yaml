@@ -79,7 +79,7 @@ io:
     type: instrument
     connection: 1/4-inch
     maxConnections: 1
-    position: Right
+    position: Left
   - key: L6TdRtNd
     name: Output (Right)
     signalFlow: output
@@ -87,7 +87,7 @@ io:
     type: instrument
     connection: 1/4-inch
     maxConnections: 1
-    position: Right
+    position: Left
   - key: dTrJPu56
     name: Expression Pedal Input
     signalFlow: input
@@ -97,8 +97,16 @@ io:
     maxConnections: 1
     position: Right
   - key: 7JU85YnP
-    name: MIDI In/Thru (TRS A)
-    signalFlow: bidirectional
+    name: MIDI In
+    signalFlow: input
+    category: midi
+    type: midi
+    connection: 1/8-inch
+    maxConnections: 1
+    position: Right
+  - key: BOHJCCX7
+    name: MIDI Thru
+    signalFlow: output
     category: midi
     type: midi
     connection: 1/8-inch
