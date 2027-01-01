@@ -4,6 +4,7 @@ manufacturer: voodoo-lab
 primaryCategory: power-conditioner
 categories:
   - utility
+  - discontinued
 url: https://voodoolab.com/product/pedal-power-digital/
 description: Pedal Power Digital is a linear (analog) power supply for
   high-current DSP-based pedal effects and accessories. Its 4 completely
@@ -18,13 +19,24 @@ details: |-
   Built to meet the needs of professional users, Pedal Power Digital will provide clean, consistent power, even under the poor AC line conditions often found on stage. Completely isolated output sections eliminate ground loops and unwanted interactions between effects, resulting in lower noise and noticeably improved tone.
 specs: |-
   - Linear (analog) power supply, not a switching supply
-  - 4 completely isolated, filtered and regulated output sections
+  - 4 completely isolated, filtered and regulated output sections, 400mA each
+  - Outputs 1 and 2: paired 9V and 12V jacks sharing 400mA per pair
+  - Outputs 3 and 4: 9V 400mA
+  - Output connectors: 5.5 x 2.1mm barrel, center negative
   - Powers up to 4 high-current digital effects
   - Compact size suited to small pedalboards and rack shelves
   - Isolated output sections eliminate ground loops and interaction between effects
 io:
   - key: 2w4tMjcF
-    name: Output 1
+    name: Output 1, 9V Port (400mA)
+    signalFlow: output
+    category: power
+    type: power
+    connection: barrel
+    maxConnections: 1
+    position: Right
+  - key: z32PDWUd
+    name: Output 1, 12V Port (400mA)
     signalFlow: output
     category: power
     type: power
@@ -32,7 +44,15 @@ io:
     maxConnections: 1
     position: Right
   - key: 8gpCTxpz
-    name: Output 2
+    name: Output 2, 9V Port (400mA)
+    signalFlow: output
+    category: power
+    type: power
+    connection: barrel
+    maxConnections: 1
+    position: Right
+  - key: 0lYvHx7x
+    name: Output 2, 12V Port (400mA)
     signalFlow: output
     category: power
     type: power
@@ -40,7 +60,7 @@ io:
     maxConnections: 1
     position: Right
   - key: 45UekRgi
-    name: Output 3
+    name: Output 3 (9V, 400mA)
     signalFlow: output
     category: power
     type: power
@@ -48,7 +68,7 @@ io:
     maxConnections: 1
     position: Right
   - key: 4zfy3Z6t
-    name: Output 4
+    name: Output 4 (9V, 400mA)
     signalFlow: output
     category: power
     type: power

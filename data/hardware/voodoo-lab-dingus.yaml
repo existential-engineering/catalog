@@ -1,5 +1,5 @@
 id: he6YZlbfR19BcE3QWm7Gq
-name: Dingus 1/4" Feed-Thru Module
+name: Dingus
 manufacturer: voodoo-lab
 primaryCategory: patch-bay
 categories:
@@ -23,21 +23,38 @@ details: |-
   It installs beneath either side of a Dingbat pedalboard using the included mounting screws, which keeps the cable routing underneath the board and out of the way of the pedals on top.
 specs: |-
   - 1/4 inch feed-thru for Voodoo Lab Dingbat pedalboards
+  - Two feed-thru channels, each with a 1/4 inch jack at both ends
   - Works with mono and stereo connections
   - Installs beneath either side of a Dingbat pedalboard
   - Mounting screws included
 io:
   - key: Altgaouo
-    name: Feed-Thru In
-    signalFlow: input
+    name: Feed-Thru 1 A
+    signalFlow: bidirectional
     category: audio
     type: instrument
     connection: 1/4-inch
     maxConnections: 1
     position: Right
   - key: sE6LJKIG
-    name: Feed-Thru Out
-    signalFlow: output
+    name: Feed-Thru 1 B
+    signalFlow: bidirectional
+    category: audio
+    type: instrument
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: E3GJLn7I
+    name: Feed-Thru 2 A
+    signalFlow: bidirectional
+    category: audio
+    type: instrument
+    connection: 1/4-inch
+    maxConnections: 1
+    position: Right
+  - key: hBPNBffs
+    name: Feed-Thru 2 B
+    signalFlow: bidirectional
     category: audio
     type: instrument
     connection: 1/4-inch

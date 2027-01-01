@@ -15,7 +15,7 @@ description: AMAZING TONE STARTS WITH PEDAL POWER! Pedal Power 2 PLUS is the
 details: |-
   Pedal Power 2 PLUS is an isolated power supply for guitar effects, built around eight isolated output sections that eliminate ground loops and the hum they cause. Every output is compatible with 9V battery-operated pedals, and the range covers sensitive vintage stomp boxes through to modern DSP effects.
 
-  Four outputs deliver 100mA at a selectable 9V or 12V, covering ordinary 9V pedals as well as Boss pedals specified for the ACA adapter, which run at 12V. Two further outputs deliver 250mA each for high-current effects such as the Boss DD-20 Giga Delay or the Line 6 DL4 Delay Modeler, and can be configured individually for regulated or unregulated operation so both pedal types can run at once.
+  Four outputs deliver 100mA at 9V or 60mA when switched to 12V, covering ordinary 9V pedals as well as Boss pedals specified for the ACA adapter, which run at 12V. Two further outputs deliver 250mA each for high-current effects such as the Boss DD-20 Giga Delay or the Line 6 DL4 Delay Modeler, and can be configured individually for regulated or unregulated operation so both pedal types can run at once.
 
   The remaining two outputs supply 100mA and add a SAG control that drops the supply voltage from roughly 9V down to 4V, simulating a dying battery. The effect is most useful on transistor-based fuzz, octavia and distortion circuits, since most modern opamp designs change very little with supply voltage. Voodoo Lab recommends leaving SAG off for digital delay, chorus and reverb pedals.
 
@@ -24,7 +24,7 @@ details: |-
   A custom toroidal transformer and linear regulation keep the noise floor as low as possible and hold the output steady even under poor AC line conditions. A rear courtesy AC outlet rated at 200 watts powers additional devices, and the unit ships with a DC cable set and a detachable AC line cord.
 specs: |-
   - 8 isolated output sections
-  - Four 9V/12V 100mA outputs
+  - Four 9V/12V outputs: 100mA at 9V, 60mA at 12V
   - Two 9V/12V 250mA outputs
   - Two 9V 100mA outputs with SAG control, variable 4V to 9V
   - 18V/24V operation and currents up to 500mA using optional doubler cables
@@ -48,7 +48,7 @@ io:
     maxConnections: 1
     position: Right
   - key: lBni9EPi
-    name: Output 1 (9V/12V, 100mA)
+    name: Output 1 (9V 100mA / 12V 60mA)
     signalFlow: output
     category: power
     type: power
@@ -56,7 +56,7 @@ io:
     maxConnections: 1
     position: Left
   - key: K9LUNf4s
-    name: Output 2 (9V/12V, 100mA)
+    name: Output 2 (9V 100mA / 12V 60mA)
     signalFlow: output
     category: power
     type: power
@@ -64,7 +64,7 @@ io:
     maxConnections: 1
     position: Left
   - key: ewSV9mw8
-    name: Output 3 (9V/12V, 100mA)
+    name: Output 3 (9V 100mA / 12V 60mA)
     signalFlow: output
     category: power
     type: power
@@ -72,7 +72,7 @@ io:
     maxConnections: 1
     position: Left
   - key: PxDvxOvl
-    name: Output 4 (9V/12V, 100mA)
+    name: Output 4 (9V 100mA / 12V 60mA)
     signalFlow: output
     category: power
     type: power

@@ -19,10 +19,9 @@ prices:
     currency: USD
     asOf: 2027-01-01
     source: official-website
-description: ONE INNOVATIVE PEDAL, THREE AWE INSPIRING EFFECTS "The Wahzoo was
-  many years in the making, but props to Voodoo Lab for taking the time to make
-  it unique, inspiring, tough, and reliable, not to mention gorgeous sounding."
-  – Guitar Player Magazine
+description: Wahzoo is a treadle wah pedal with three modes, a vintage-voiced
+  wah, an envelope-driven Autowah and a programmable Stepwah that sequences up
+  to 30 wah positions.
 details: |-
   Wahzoo is a treadle wah pedal with three modes: a classic voiced wah, an Autowah, and a programmable Stepwah. Voodoo Lab calls it the most versatile wah ever, and switching is true bypass via a gold-contact relay.
 
@@ -42,6 +41,7 @@ specs: |-
   - 4 user sequences stored
   - Treadle sweeps Stepwah tempo from slow to ultra-fast
   - True bypass switching via gold-contact relay
+  - Rear-panel Tap/Mode jack for an external footswitch (tap tempo and mode switching)
 io:
   - key: Sp4klOlY
     name: Input
@@ -65,5 +65,13 @@ io:
     category: power
     type: power
     connection: barrel
+    maxConnections: 1
+    position: Right
+  - key: asE7O6bp
+    name: Tap/Mode
+    signalFlow: input
+    category: audio
+    type: expression
+    connection: 1/4-inch
     maxConnections: 1
     position: Right

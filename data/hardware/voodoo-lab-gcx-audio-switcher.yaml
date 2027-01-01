@@ -1,5 +1,5 @@
 id: KRjzD8CORDQcABO_r03ZL
-name: GCX True Bypass 8-Loop Rackmount Audio Switcher
+name: GCX Guitar Audio Switcher
 manufacturer: voodoo-lab
 primaryCategory: routing
 categories:
@@ -21,11 +21,11 @@ details: |-
 
   GCX loops have no active circuitry and use gold relays sealed in nitrogen, so the signal path stays passive and unchanged regardless of how many effects are wired into it. Paired with a Ground Control Pro it forms a complete switching system that has been a touring and recording standard for over 30 years.
 
-  Each of the eight loops presents four 1/4 inch mono jacks, In, Send, Return and Out, and optional GXS stereo upgrades convert loops to stereo operation. Two front-to-back feed-throughs carry cabling from the front of the rack to the rear panel: the Guitar In jack is buffered and the Feed Thru jack is passive, so both buffered and passive inputs are available.
+  Each of the eight loops presents four 1/4 inch mono jacks, In, Send, Return and Out, and optional GXS stereo upgrades convert loops to stereo operation. Two front-to-back feed-throughs carry cabling from the front of the rack to the rear panel: the Guitar In jack is buffered and the Feed Thru jack is passive, so both buffered and passive inputs are available. The passive feed-through is hard-wired front to rear and also works from back to front as an amp out.
 
   MIDI In accepts commands from a Voodoo Lab Ground Control Pro and MIDI Out passes commands on to other MIDI devices. GCX can also phantom power a Ground Control Pro over the MIDI cable, removing one power supply from the rack.
 
-  Eight LED function buttons on the front panel switch loops on and off directly and save programs. The unit occupies one 19 inch rack space at 1.75 inches tall and ships with a 9V multi-pin AC power supply.
+  Eight loop/switch status LEDs on the front panel show the current state of each loop, and an Active LED indicates the connection to the Ground Control and flashes with MIDI activity. The unit occupies one 19 inch rack space at 1.75 inches tall and ships with a 9V multi-pin AC power supply.
 specs: |-
   - 8 true bypass audio loops
   - Premium gold contact relays for sonic transparency
@@ -40,7 +40,7 @@ specs: |-
   - Stereo audio loops available with optional GXS stereo upgrades
   - MIDI In accepts MIDI commands from a Voodoo Lab Ground Control Pro
   - MIDI Out passes MIDI commands to other MIDI devices
-  - LED function buttons (8) switch functions on and off and save programs
+  - Loop/switch status LEDs (8) show the current state of each loop
   - 9V multi-pin AC power supply included
   - Dimensions: 19 x 6.5 x 1.75 in (483 x 165 x 44 mm)
   - Weight: 6.65 lbs (2.1 kg)
@@ -55,8 +55,8 @@ io:
     maxConnections: 1
     position: Left
   - key: EpNIPCjI
-    name: Feed Thru In
-    signalFlow: input
+    name: Feed Thru (Front)
+    signalFlow: bidirectional
     category: audio
     type: instrument
     connection: 1/4-inch
@@ -71,8 +71,8 @@ io:
     maxConnections: 1
     position: Right
   - key: YZZxNzPj
-    name: Feed Thru Out
-    signalFlow: output
+    name: Feed Thru (Rear)
+    signalFlow: bidirectional
     category: audio
     type: instrument
     connection: 1/4-inch

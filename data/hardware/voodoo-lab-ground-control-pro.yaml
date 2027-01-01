@@ -1,5 +1,5 @@
 id: JZ19R8re842lCrXYyTGPM
-name: Ground Control Pro MIDI Foot Controller
+name: Ground Control Pro
 manufacturer: voodoo-lab
 primaryCategory: midi-controller
 categories:
@@ -22,7 +22,7 @@ details: |-
 
   A bright alphanumeric display stays readable on stage and each preset can be given a custom name. Two 1/4 inch stereo TRS inputs accept volume or expression pedals for real-time control over MIDI continuous controller messages.
 
-  MIDI In accepts commands and phantom power from other MIDI devices, and MIDI Out sends commands to a GCX or any other MIDI device. The controller can run from its included 9V AC power supply or take phantom power from a Voodoo Lab GCX audio switcher over the MIDI cable.
+  MIDI Out sends commands to a GCX or any other MIDI device and is also where phantom power arrives, and MIDI In accepts commands from another controller or a computer. The controller can run from its included 9V AC power supply or take phantom power from a Voodoo Lab GCX audio switcher over the MIDI cable connected to MIDI Out.
 
   Construction is ultra-lightweight, low-profile aluminum at 17 by 11 inches and 8.7 lbs, and it is compatible with all MIDI controlled devices from a single processor to a full rack.
 specs: |-
@@ -34,9 +34,9 @@ specs: |-
   - Volume and expression pedals give real-time control via MIDI continuous controller messages
   - Ultra-lightweight, low-profile aluminum construction
   - 1/4 inch stereo TRS inputs for expression or volume pedals (2)
-  - MIDI In accepts commands and phantom power from other MIDI devices
-  - MIDI Out sends commands to a Voodoo Lab GCX or other MIDI devices
-  - LED function buttons (6) switch functions on and off and save programs
+  - MIDI In accepts commands from other MIDI devices
+  - MIDI Out (7-pin DIN) sends commands to a Voodoo Lab GCX or other MIDI devices and accepts phantom power
+  - 15 footswitches
   - 9V AC power supply included
   - Also accepts phantom power from a Voodoo Lab GCX audio switcher
   - Dimensions: 17 x 11 x 2.5 in (432 x 279 x 64 mm)
@@ -72,7 +72,7 @@ io:
     signalFlow: output
     category: midi
     type: midi
-    connection: 5-pin din
+    connection: 7-pin din
     maxConnections: 1
     position: Right
   - key: yITMY0SD

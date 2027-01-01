@@ -4,6 +4,7 @@ manufacturer: voodoo-lab
 primaryCategory: power-conditioner
 categories:
   - utility
+  - discontinued
 url: https://voodoolab.com/product/pedal-power-ac/
 description: The Pedal Power AC is a pedalboard power supply designed to operate
   high current and AC powered pedal effects. It is a professional solution for
@@ -14,8 +15,10 @@ details: |-
 
   The Pedal Power AC provides two 9VAC and two selectable 9VAC or 12VAC outputs. Features include a toroidal transformer and completely isolated outputs to insure noise free operation. It comes complete with cables and a detachable AC power cord, and like all Voodoo Lab products it is built using only the finest components and carries a 5-year warranty.
 specs: |-
-  - Two 9VAC outputs
-  - Two selectable 9VAC or 12VAC outputs
+  - Two 9VAC outputs, up to 600mA each
+  - Two selectable 9VAC or 12VAC outputs, up to 1200mA each
+  - Each selectable output has separate 9VAC and 12VAC jacks (six output jacks in all), and only one jack of a pair can be used at a time
+  - Output connectors: 5.5 x 2.5mm barrel
   - Toroidal transformer
   - Completely isolated outputs for noise free operation
   - Supplied with cables and a detachable AC power cord
@@ -38,7 +41,15 @@ io:
     maxConnections: 1
     position: Right
   - key: SGXq2OPB
-    name: 9VAC / 12VAC Output 3
+    name: Output 3, 9VAC Jack
+    signalFlow: output
+    category: power
+    type: power
+    connection: barrel
+    maxConnections: 1
+    position: Right
+  - key: i1Ak8mbJ
+    name: Output 3, 12VAC Jack
     signalFlow: output
     category: power
     type: power
@@ -46,7 +57,15 @@ io:
     maxConnections: 1
     position: Right
   - key: Ky5ojYOA
-    name: 9VAC / 12VAC Output 4
+    name: Output 4, 9VAC Jack
+    signalFlow: output
+    category: power
+    type: power
+    connection: barrel
+    maxConnections: 1
+    position: Right
+  - key: Lyt1LFOv
+    name: Output 4, 12VAC Jack
     signalFlow: output
     category: power
     type: power
